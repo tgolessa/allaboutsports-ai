@@ -1,0 +1,46 @@
+{
+  "tipo": "ultimas24h",
+  "data": "28/11",
+  "itens": [
+    {
+      "titulo_curto": "Hidalgo é o favorito em Aracaju",
+      "titulo": "Hidalgo chega como favorito ao 70.3 Sergipe",
+      "resumo": "Segundo a Tri Sport, o vencedor da WTCS Abu Dhabi encara o atual campeão Fernando Toldi neste domingo (29/11). Elite masculina larga às 5h e disputa 2 vagas para Chattanooga 2027.",
+      "numero": "2 vagas",
+      "editoria": "Provas",
+      "fonte": "Tri Sport (28/11/2026)"
+    },
+    {
+      "titulo_curto": "Brasília teve triathlon no Lago",
+      "titulo": "Metrópoles Endurance tem pódios no Lago Paranoá",
+      "resumo": "No sprint deste sábado (28/11), no Pontão do Lago Sul, venceram Rayane Cunha Alves e Guilherme Martinhon. O campeão do standard leva R$ 10 mil. Domingo tem aquathlon.",
+      "numero": "R$ 10 mil",
+      "editoria": "Resultados",
+      "fonte": "Metrópoles (28/11/2026)"
+    },
+    {
+      "titulo_curto": "Colucci conta a carreira em vídeo",
+      "titulo": "Colucci relembra a carreira na véspera da última prova",
+      "resumo": "A Tri Sport publicou hoje um podcast com Reinaldo Colucci, que se despede da elite no 70.3 Sergipe, neste domingo (29/11), depois de dois Jogos Olímpicos.",
+      "numero": "",
+      "editoria": "Bastidores",
+      "fonte": "Tri Sport (28/11/2026)"
+    },
+    {
+      "titulo_curto": "De sub-8h a 7:19 em 30 anos",
+      "titulo": "Ironman masculino: de 7:57 em 1996 a 7:19 em 2026",
+      "resumo": "Lothar Leder fez 7:57:02 em Roth em 1996, o primeiro Ironman abaixo de 8 horas. Em 7/11/2026, Magnus Ditlev fez 7:19:17 no IRONMAN Florida.",
+      "numero": "7:19:17",
+      "editoria": "Resultados",
+      "fonte": "Triathlon Magazine Canada (26/11/2026)"
+    },
+    {
+      "titulo_curto": "8 vagas para Kona em Busselton",
+      "titulo": "IRONMAN Western Australia fecha o ano pro em 6/12",
+      "resumo": "Segundo o TRI247, Jelle Geens tenta de novo a distância completa e Lotte Wilms defende o título. Wilhelm Hirsch também está na lista. São 4 vagas por gênero para Kona 2027.",
+      "numero": "8 vagas",
+      "editoria": "Provas",
+      "fonte": "TRI247 (novembro de 2026)"
+    }
+  ]
+}

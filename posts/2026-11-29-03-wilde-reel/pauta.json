@@ -1,0 +1,25 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "fonte": "Triathlon Magazine Canada, Slowtwitch",
+  "fontes": ["Triathlon Magazine Canada (27/11/2026)", "Slowtwitch (13/09/2026)", "Olimpíada Todo Dia (28/11/2026)"],
+  "capa": {
+    "prefixo": "Final do T100 · Catar, 12/12",
+    "numero": "2",
+    "unidade": "derrotas",
+    "manchete": "Wilde perdeu só 2 provas do T100 desde a estreia",
+    "dados": [
+      {"rotulo": "Pódios olímpicos", "valor": "2"},
+      {"rotulo": "Vitórias no WTCS", "valor": "6"},
+      {"rotulo": "Mundial de 70.3", "valor": "2026"}
+    ]
+  },
+  "fato": "O neozelandês estreou no T100 vencendo em Singapura, em abril de 2025. Desde então perdeu duas: Dubai, num erro de contagem de voltas, e San Francisco, onde correu doente e foi 3º.",
+  "numero": {
+    "valor": "1º",
+    "legenda": "no ranking mundial da PTO, a associação dos triatletas profissionais, segundo a Triathlon Magazine Canada. Em setembro, Wilde também ganhou o Mundial de 70.3."
+  },
+  "contexto": "Ele já tem mais vitórias no T100 do que no WTCS e na Copa do Mundo somados. Nas Olimpíadas, foi bronze em Tóquio e prata em Paris.",
+  "por_que_importa": "Segundo a revista, se levar o título no Catar, Wilde será o primeiro pro bicampeão seguido de um circuito desde a criação do T100 e do IRONMAN Pro Series, fora o WTCS.",
+  "o_que_observar": "Nos Emirados, em novembro, ele foi 3º no WTCS de Abu Dhabi, vencido pelo brasileiro Miguel Hidalgo, e depois ganhou a etapa do T100."
+}

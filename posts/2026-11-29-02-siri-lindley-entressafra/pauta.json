@@ -1,0 +1,29 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "fonte": "Triathlon Magazine Canada",
+  "fontes": ["Triathlon Magazine Canada (25/11/2026)"],
+  "capa": {
+    "prefixo": "entressafra, segundo Siri Lindley",
+    "numero": "10",
+    "unidade": "passos",
+    "manchete": "Os conselhos de Siri Lindley para a entressafra",
+    "dados": [
+      {"rotulo": "Prioridades", "valor": "2 ou 3"},
+      {"rotulo": "Ponto fraco", "valor": "1 mês"},
+      {"rotulo": "Dor antiga", "valor": "3 meses"}
+    ]
+  },
+  "fato": "Em artigo na Triathlon Magazine Canada (25/11), a técnica americana Siri Lindley diz que a entressafra é a melhor chance de evoluir. O primeiro passo é um balanço da temporada com o técnico.",
+  "numero": {
+    "valor": "40 km",
+    "legenda": "de natação por semana é onde amadores costumam chegar no pico de um bloco de natação, segundo Lindley. Ela diz que é um exemplo individual, não uma meta.",
+    "comparacao": [
+      {"rotulo": "Amadores (pico)", "valor": 40},
+      {"rotulo": "Pros de ponta (pico)", "valor": 70}
+    ]
+  },
+  "contexto": "A regra dela: pelo menos um mês com a maior parte do treino no ponto fraco, e as outras duas modalidades só em manutenção. E nada de tentar consertar 15 coisas: escolha 2 ou 3.",
+  "por_que_importa": "Com o 70.3 Aracaju, neste domingo (29/11), acaba a temporada brasileira do circuito. Para muita gente, é a hora de decidir o que muda em 2027.",
+  "o_que_observar": "Lindley também sugere check-up com exame de sangue, avaliar dor que dura uns três meses, revisar o equipamento e montar o calendário de provas com a família."
+}

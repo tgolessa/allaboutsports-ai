@@ -1,0 +1,46 @@
+{
+  "tipo": "ultimas24h",
+  "data": "29/11",
+  "itens": [
+    {
+      "titulo_curto": "Hidalgo vence o 70.3 Sergipe",
+      "titulo": "Hidalgo lidera do início ao fim e vence em Aracaju",
+      "resumo": "Duas semanas depois do título no WTCS Abu Dhabi, Miguel Hidalgo fez 3:52:07 neste domingo (29/11). André Lopes (3:55:50) e Enzo Krauss (3:56:59) completaram o pódio.",
+      "numero": "3:52:07",
+      "editoria": "Resultados",
+      "fonte": "Tri Sport (29/11/2026)"
+    },
+    {
+      "titulo_curto": "Colucci se despede em 7º",
+      "titulo": "Reinaldo Colucci encerra a carreira pro no 70.3 Sergipe",
+      "resumo": "Aos 41 anos, o bicampeão do IRONMAN Brasil fechou a última prova como profissional em 7º, com 4:06:18. Ele vai seguir competindo no age group e como técnico.",
+      "numero": "4:06:18",
+      "editoria": "Bastidores",
+      "fonte": "Bike Magazine (29/11/2026), Olimpíada Todo Dia (28/11/2026)"
+    },
+    {
+      "titulo_curto": "Knibb e Luis, atletas do ano",
+      "titulo": "Knibb e Vincent Luis são eleitos atletas do ano na Alemanha",
+      "resumo": "Na votação da revista alemã triathlon, com 10.539 votos, os dois venceram na categoria internacional. Entre os alemães, ganharam Laura Philipp e Jonas Schomburg.",
+      "numero": "10.539",
+      "editoria": "Bastidores",
+      "fonte": "tri-mag.de (29/11/2026)"
+    },
+    {
+      "titulo_curto": "Roth é a longa do ano",
+      "titulo": "Challenge Roth bate Kona como longa distância do ano",
+      "resumo": "Nos triathlon-Awards 2026, Roth teve 59,3% dos votos. O Mundial de IRONMAN no Havaí ficou em 2º (26,5%) e o IRONMAN Frankfurt em 3º (4,1%).",
+      "numero": "59,3%",
+      "editoria": "Provas",
+      "fonte": "tri-mag.de (29/11/2026)"
+    },
+    {
+      "titulo_curto": "Wilde perdeu só 2 no T100",
+      "titulo": "Hayden Wilde chega à final do T100 quase invicto",
+      "resumo": "Segundo a Triathlon Magazine Canada, o neozelandês só perdeu em Dubai, por erro na contagem de voltas, e em San Francisco, doente. A final é em Lusail, no Catar, em 12/12.",
+      "numero": "12/12",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Magazine Canada (27/11/2026)"
+    }
+  ]
+}

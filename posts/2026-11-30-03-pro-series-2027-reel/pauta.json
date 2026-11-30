@@ -1,0 +1,32 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "fonte": "IRONMAN, TRI247",
+  "fontes": [
+    "IRONMAN (comunicado, 09/09/2026)",
+    "TRI247"
+  ],
+  "capa": {
+    "prefixo": "IRONMAN Pro Series 2027",
+    "numero": "16",
+    "unidade": "provas",
+    "manchete": "O circuito pro do IRONMAN em 2027, de Omã a Kona",
+    "dados": [
+      {"rotulo": "Ironman", "valor": "6"},
+      {"rotulo": "70.3", "valor": "10"},
+      {"rotulo": "Bônus", "valor": "US$ 1,7 mi"}
+    ]
+  },
+  "fato": "O circuito pro do IRONMAN em 2027 terá 6 provas de distância completa e 10 de 70.3. Começa no 70.3 de Mascate, em Omã, em 6/2, e termina em Kona, em 9/10.",
+  "numero": {
+    "valor": "US$ 200 mil",
+    "legenda": "para o campeão e a campeã do ranking final. O bônus de US$ 1,7 milhão é dividido entre os 50 primeiros de cada gênero.",
+    "comparacao": [
+      {"rotulo": "1º do ranking", "valor": 200},
+      {"rotulo": "10º do ranking", "valor": 10}
+    ]
+  },
+  "contexto": "Segundo o IRONMAN, em 2027 homens e mulheres pro vão correr no mesmo fim de semana em todas as etapas. Com o prêmio das provas, o total para os pros chega a US$ 6 milhões.",
+  "por_que_importa": "Nenhuma etapa é na América do Sul. Entre as provas completas estão Texas (24/4), Lanzarote (15/5), Frankfurt (27/6) e Lake Placid (25/7).",
+  "o_que_observar": "Pontos: Kona vale 6.000, um Ironman comum 5.000, o Mundial de 70.3 em Chattanooga (28 e 29/8) 3.000 e um 70.3 comum 2.500."
+}

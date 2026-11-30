@@ -1,0 +1,47 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "fonte": "Frontiers in Sports and Active Living, TrainingPeaks",
+  "fontes": [
+    "Wells et al., Frontiers in Sports and Active Living (30/04/2026)",
+    "TrainingPeaks (18/05/2026)"
+  ],
+  "capa": {
+    "prefixo": "estudo com 95 triatletas amadores",
+    "numero": "34.731",
+    "unidade": "treinos",
+    "manchete": "O que 34 mil treinos revelam sobre o triatleta amador",
+    "dados": [
+      {
+        "rotulo": "Longa, por semana",
+        "valor": "615 min"
+      },
+      {
+        "rotulo": "Curta, por semana",
+        "valor": "507 min"
+      },
+      {
+        "rotulo": "Entressafra",
+        "valor": "340 min"
+      }
+    ]
+  },
+  "fato": "Pesquisadores da Deakin University, na Austrália, analisaram seis meses de treinos de 95 triatletas amadores de 25 países, registrados no TrainingPeaks. São 34.731 sessões.",
+  "numero": {
+    "valor": "615 min",
+    "legenda": "por semana, em média, para quem prefere provas longas: 171 km. Quem prefere provas curtas treinou 507 min e 118 km.",
+    "comparacao": [
+      {
+        "rotulo": "Provas longas",
+        "valor": 615
+      },
+      {
+        "rotulo": "Provas curtas",
+        "valor": 507
+      }
+    ]
+  },
+  "contexto": "Idade e sexo não mudaram a carga semanal de forma significativa. O que pesou foi a distância preferida de prova e a fase da temporada.",
+  "por_que_importa": "Na fase específica, a média foi de 556 min por semana. Na entressafra, caiu para 340 min. Dá para comparar com a sua rotina antes de planejar 2027.",
+  "o_que_observar": "O estudo tem limites: só usuários do TrainingPeaks, com 77 homens e 18 mulheres. A frequência cardíaca média semanal não variou entre os grupos."
+}

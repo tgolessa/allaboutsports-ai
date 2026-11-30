@@ -1,0 +1,26 @@
+{
+  "tipo": "resultado",
+  "editoria": "Resultado",
+  "prova": "IRONMAN 70.3 Sergipe · Aracaju",
+  "data": "29/11/2026",
+  "manchete": "Hidalgo vence o 70.3 Sergipe em pódio só de brasileiros",
+  "fonte": "PTO, Tri Sport",
+  "fontes": [
+    "Resultados PTO (29/11/2026)",
+    "Tri Sport (29/11/2026)",
+    "Triathlon Today (29/11/2026)"
+  ],
+  "categorias": [
+    {
+      "nome": "Pro masculino",
+      "podio": [
+        {"pos": "1", "atleta": "Miguel Hidalgo", "pais": "BRA", "tempo": "3:52:07", "parciais": {"natacao": "25:52", "bike": "2:02:47", "corrida": "1:20:30"}},
+        {"pos": "2", "atleta": "André Lopes", "pais": "BRA", "tempo": "3:55:50"},
+        {"pos": "3", "atleta": "Enzo Krauss", "pais": "BRA", "tempo": "3:56:59"},
+        {"pos": "4", "atleta": "Danilo Pimentel", "pais": "BRA", "tempo": "3:58:14"},
+        {"pos": "5", "atleta": "Yago Alves", "pais": "BRA", "tempo": "4:00:25"}
+      ],
+      "observacao": "André Lopes fez a corrida mais rápida do dia (1:18:13). Reinaldo Colucci foi 7º (4:06:18) na despedida da elite."
+    }
+  ]
+}

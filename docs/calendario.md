@@ -12,10 +12,11 @@ O agente diário consulta este arquivo para planejar a semana e mantém a tabela
 
 | Data | Evento | Local | Fonte |
 | --- | --- | --- | --- |
-| a confirmar (maio de 2027) | IRONMAN Brasil | Florianópolis (SC) | conferir em unlimitedsports.com.br |
+| 13/06/2027 | IRONMAN Brasil | Florianópolis (SC) | [Unlimited Sports](https://unlimitedsports.com.br/en/ironman-brasil-florianopolis-en/) |
 | 28 e 29/08/2027 | IRONMAN 70.3 World Championship | Chattanooga (EUA) | [Slowtwitch](https://www.slowtwitch.com/triathlon/its-back-to-chattanooga-2027-ironman-70-3-world-championship-host-announced/) |
-| a confirmar (outubro de 2027) | IRONMAN World Championship | Kona, Havaí (EUA) | conferir em ironman.com |
-| a confirmar | Calendário 2027 do IRONMAN Pro Series | vários | [TRI247](https://www.tri247.com/triathlon-news/elite/ironman-pro-series-2027-calendar-schedule-new-races-prize-money) |
+| 09/10/2027 | IRONMAN World Championship | Kona, Havaí (EUA) | [IRONMAN, comunicado de 09/09/2026](https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/) |
+| 24/10/2027 | IRONMAN 70.3 Florianópolis | Florianópolis (SC) | [Unlimited Sports](https://unlimitedsports.com.br/inscricoes-ironman-703-florianopolis.html) |
+| 06/02 a 09/10/2027 | IRONMAN Pro Series 2027 (16 provas: 6 Ironman e 10 70.3; abre no 70.3 Mascate, Omã) | vários | [IRONMAN, comunicado de 09/09/2026](https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/), [TRI247](https://www.tri247.com/triathlon-news/elite/ironman-pro-series-2027-calendar-schedule-new-races-prize-money) |
 | a confirmar | Calendário 2027 do Triathlon World Tour (T100 e T50) | vários | [Triathlon Magazine Canada](https://triathlonmagazine.ca/feature/2027-triathlon-world-tour-calendar-unveiled/) |
 | a confirmar | IRONMAN 70.3 no Brasil em 2027 (Rio, São Paulo, Florianópolis, Fortaleza e outras) | vários | conferir em unlimitedsports.com.br |
 

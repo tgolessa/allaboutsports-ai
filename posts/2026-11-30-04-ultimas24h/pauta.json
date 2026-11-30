@@ -1,0 +1,54 @@
+{
+  "tipo": "ultimas24h",
+  "data": "30/11",
+  "itens": [
+    {
+      "titulo_curto": "Águas-vivas no 70.3 Sergipe",
+      "titulo": "Ao menos 122 atletas atendidos no 70.3 Sergipe",
+      "resumo": "Segundo o governo de Sergipe e os Bombeiros, houve queimaduras de águas-vivas e caravelas na natação de domingo (29/11). Carlos Galvão, do IRONMAN Brasil, diz que 18% não completaram a natação.",
+      "numero": "122",
+      "editoria": "Provas",
+      "fonte": "Metrópoles, Sergipe Notícias (30/11/2026)"
+    },
+    {
+      "titulo_curto": "Pódio 100% brasileiro em Aracaju",
+      "titulo": "Hidalgo vence o 70.3 Sergipe em pódio só de brasileiros",
+      "resumo": "Miguel Hidalgo fez 3:52:07, com a natação e a bike mais rápidas do dia. André Lopes (3:55:50) e Enzo Krauss (3:56:59) completaram o pódio.",
+      "numero": "3:52:07",
+      "editoria": "Resultados",
+      "fonte": "PTO, Tri Sport (29/11/2026)"
+    },
+    {
+      "titulo_curto": "Bolbat e Iemmolo em Valdivia",
+      "titulo": "Bolbat e Iemmolo vencem o 70.3 Valdivia, no Chile",
+      "resumo": "O alemão Marcel Bolbat fez 3:36:37, à frente do uruguaio Federico Scarabino (3:38:45). Entre as mulheres, a francesa Julie Iemmolo venceu com 4:11:48; a chilena Francisca Garrido foi 2ª.",
+      "numero": "3:36:37",
+      "editoria": "Resultados",
+      "fonte": "tri-mag.de (30/11/2026), Triatlón Noticias (29/11/2026)"
+    },
+    {
+      "titulo_curto": "Sanders vai a La Quinta",
+      "titulo": "Lionel Sanders confirma o 70.3 La Quinta em 6/12",
+      "resumo": "Duas semanas depois do IRONMAN Cozumel, o canadense volta a correr na Califórnia. Segundo a Triathlon Magazine Canada, ele diz que está testando a recuperação e reforçou a alimentação.",
+      "numero": "6/12",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Magazine Canada (30/11/2026)"
+    },
+    {
+      "titulo_curto": "34 mil treinos de amadores",
+      "titulo": "Estudo mede quanto treina o triatleta amador",
+      "resumo": "A Deakin University analisou 34.731 treinos de 95 amadores. Quem prefere provas longas fez 615 min por semana; quem prefere curtas, 507 min. Só usuários do TrainingPeaks entraram.",
+      "numero": "615 min",
+      "editoria": "Treino",
+      "fonte": "Frontiers in Sports and Active Living (30/04/2026)"
+    },
+    {
+      "titulo_curto": "Pro Series 2027: 16 provas",
+      "titulo": "IRONMAN Pro Series 2027 tem 16 etapas, de Omã a Kona",
+      "resumo": "São 6 Ironman e 10 70.3, de 6/2, em Mascate, a 9/10, em Kona. O bônus final é de US$ 1,7 milhão. Nenhuma etapa é na América do Sul.",
+      "numero": "16",
+      "editoria": "Provas",
+      "fonte": "IRONMAN (09/09/2026), TRI247"
+    }
+  ]
+}

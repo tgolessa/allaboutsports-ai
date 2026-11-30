@@ -1,5 +1,5 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "publicar_em": "2026-11-30T12:30:00-03:00",
   "tipo": "noticia",
   "legenda": "Quanto treina, de verdade, o triatleta amador? Um estudo olhou 34.731 treinos para responder.\n\nPesquisadores da Deakin University, na Austrália, analisaram seis meses de dados do TrainingPeaks de 95 amadores de 25 países (77 homens e 18 mulheres). Quem prefere provas longas fez em média 615 min por semana (171 km); quem prefere provas curtas, 507 min (118 km). Idade e sexo não mudaram a carga de forma significativa: o que pesou foi a distância preferida e a fase da temporada. Na fase específica, a média foi de 556 min por semana; na entressafra, de 340 min.\n\nO limite: só entraram usuários do TrainingPeaks, e a amostra tem poucas mulheres.\n\nQuantas horas por semana você treina na fase forte? 👇\n\nFontes: Wells et al., Frontiers in Sports and Active Living (30/04/2026), TrainingPeaks (18/05/2026).\n\n#triathlon #triatlo #ironman #treinodetriathlon #triathlonbrasil #ironman703",
@@ -11,5 +11,9 @@
     "imagens/05.jpg",
     "imagens/06.jpg",
     "imagens/07.jpg"
-  ]
+  ],
+  "media_id": "18376049878246552",
+  "link": "https://www.instagram.com/p/DgXy3TpEpHA/",
+  "publicado_em": "2026-11-30T16:06:26+0000",
+  "story_id": "18149333689597198"
 }

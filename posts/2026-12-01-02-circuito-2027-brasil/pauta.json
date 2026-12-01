@@ -1,0 +1,52 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "fonte": "World Triathlon, PTO, TRI247",
+  "fontes": [
+    "World Triathlon (25/09/2026)",
+    "PTO (25/09/2026)",
+    "TRI247"
+  ],
+  "capa": {
+    "prefixo": "circuito mundial de 2027",
+    "numero": "3",
+    "unidade": "etapas",
+    "manchete": "Brasil terá 3 etapas do novo circuito mundial em 2027",
+    "dados": [
+      {
+        "rotulo": "Florianópolis",
+        "valor": "abril"
+      },
+      {
+        "rotulo": "Rio",
+        "valor": "14-15/8"
+      },
+      {
+        "rotulo": "Fortaleza",
+        "valor": "28-29/8"
+      }
+    ]
+  },
+  "fato": "A primeira versão do calendário de 2027, da World Triathlon com a PTO, tem três provas no Brasil: Florianópolis (abril), Rio de Janeiro (14 e 15/8) e Fortaleza (28 e 29/8).",
+  "numero": {
+    "valor": "48",
+    "legenda": "provas no calendário de 2027 divulgado em 25/9. Mais etapas serão anunciadas na final do T100, no Catar.",
+    "comparacao": [
+      {
+        "rotulo": "T100 Championship: 8 provas",
+        "valor": 8
+      },
+      {
+        "rotulo": "T50 Cup: 15 provas",
+        "valor": 15
+      },
+      {
+        "rotulo": "T100 Challenger: 15 provas",
+        "valor": 15
+      }
+    ]
+  },
+  "contexto": "Em 2027, a Série Mundial (WTCS) vira T50 Championship e a Copa do Mundo vira T50 Cup. Provas da Challenge Family passam a se chamar T100 Challenger.",
+  "por_que_importa": "O Rio recebe uma T50 Cup, de distância olímpica ou sprint com vácuo liberado. Florianópolis e Fortaleza recebem T100 Challenger, a porta de entrada para o T100.",
+  "o_que_observar": "O calendário ainda é rascunho. A data de Florianópolis aparece como 24 e 25/4 na World Triathlon e como 17 e 18/4 no site do T100."
+}

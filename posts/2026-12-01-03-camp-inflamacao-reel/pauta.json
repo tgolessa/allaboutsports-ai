@@ -1,0 +1,46 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "fonte": "Life (MDPI), 24/11/2026",
+  "fontes": [
+    "Bravyy et al., Life (24/11/2026)"
+  ],
+  "capa": {
+    "prefixo": "estudo com triatletas amadores",
+    "numero": "10",
+    "unidade": "dias",
+    "manchete": "O que um camp de treino faz com a inflamação",
+    "dados": [
+      {
+        "rotulo": "Atletas",
+        "valor": "42"
+      },
+      {
+        "rotulo": "Idade",
+        "valor": "30+"
+      },
+      {
+        "rotulo": "Citocinas",
+        "valor": "38"
+      }
+    ]
+  },
+  "fato": "Pesquisadores russos colheram sangue de 42 triatletas amadores antes, no meio e no fim de camps de 10 dias, em 2024 e 2025, e mediram 38 citocinas, sinais do sistema imune.",
+  "numero": {
+    "valor": "7 de 8",
+    "legenda": "atletas que foram aos dois camps tiveram alta das quimiocinas nos dois anos. Em 2025, a alta foi menor em todos os 8.",
+    "comparacao": [
+      {
+        "rotulo": "Foram aos dois camps: 8",
+        "valor": 8
+      },
+      {
+        "rotulo": "Alta nos dois anos: 7",
+        "valor": 7
+      }
+    ]
+  },
+  "contexto": "No fim do camp, um grupo de quimiocinas, citocinas que recrutam células de defesa, estava mais alto que no início. A IL-6 subiu pouco.",
+  "por_que_importa": "O estudo acompanhou amadores de age group, todos com 30 anos ou mais, e não pros, durante um bloco concentrado de treino.",
+  "o_que_observar": "Limites: não houve grupo sem treino para comparar, a maioria era homem e o sangue foi colhido 1 a 1,5 hora após o treino. O estudo é exploratório."
+}

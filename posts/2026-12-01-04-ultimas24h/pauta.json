@@ -1,0 +1,46 @@
+{
+  "tipo": "ultimas24h",
+  "data": "01/12",
+  "itens": [
+    {
+      "titulo_curto": "T100: Wilde precisa de um 12º",
+      "titulo": "Final do T100 no Catar: Wilde só precisa ser 12º",
+      "resumo": "Com 105 pontos, o neozelandês Hayden Wilde garante o título com 12º lugar ou melhor em Lusail (12/12). No feminino (11/12), Georgia Taylor-Brown tem 96 pontos e Julie Derron, 90.",
+      "numero": "12º",
+      "editoria": "Resultados",
+      "fonte": "Triathlon Magazine Canada (01/12/2026), TRI247"
+    },
+    {
+      "titulo_curto": "Brasil terá 3 etapas mundiais",
+      "titulo": "Brasil terá 3 etapas do novo circuito mundial em 2027",
+      "resumo": "No calendário da World Triathlon com a PTO, o Rio recebe uma T50 Cup (14 e 15/8). Florianópolis (abril) e Fortaleza (28 e 29/8) recebem T100 Challenger.",
+      "numero": "3",
+      "editoria": "Provas",
+      "fonte": "World Triathlon, PTO (25/09/2026)"
+    },
+    {
+      "titulo_curto": "Ultraman: bi espanhol no Havaí",
+      "titulo": "Espanhol Chamba é bicampeão do Ultraman no Havaí",
+      "resumo": "Juan Bautista Castilla venceu os 515 km em três dias (27 a 29/11). A canadense Heather Myers ganhou no feminino e foi 3ª no geral. O brasileiro Diogo Decker foi 7º entre os homens.",
+      "numero": "515 km",
+      "editoria": "Resultados",
+      "fonte": "Tri Sport (30/11/2026), 3athlon (01/12/2026)"
+    },
+    {
+      "titulo_curto": "Long x Sanders em La Quinta",
+      "titulo": "Sam Long e Lionel Sanders se reencontram no 70.3 La Quinta",
+      "resumo": "A prova de domingo (6/12), na Califórnia, fecha a temporada com US$ 40 mil em prêmios. Long venceu em 2025 com 3:36:26, cerca de três minutos à frente de Sanders. Chelsea Sodaro está no feminino.",
+      "numero": "6/12",
+      "editoria": "Provas",
+      "fonte": "tri-mag.de, Triatlón Noticias (01/12/2026)"
+    },
+    {
+      "titulo_curto": "O camp de treino e a inflamação",
+      "titulo": "Estudo mede a inflamação em camps de 10 dias",
+      "resumo": "Pesquisadores russos acompanharam 42 amadores em camps em 2024 e 2025. No fim, as quimiocinas estavam mais altas. Não houve grupo de comparação: é um estudo exploratório.",
+      "numero": "42",
+      "editoria": "Treino",
+      "fonte": "Bravyy et al., Life (24/11/2026)"
+    }
+  ]
+}

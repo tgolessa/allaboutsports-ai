@@ -1,6 +1,13 @@
 {
   "criado_em": "2026-12-01T00:05:00-03:00",
   "respostas": [
-    {"comment_id": "18130899790927995", "tipo": "elogio", "comentario": "👏👏🏻👏", "mensagem": "Valeu, @pedoimaia! 34 mil treinos analisados dão um bom retrato da rotina real do amador 👊"}
+    {
+      "comment_id": "18130899790927995",
+      "tipo": "elogio",
+      "comentario": "👏👏🏻👏",
+      "mensagem": "Valeu, @pedoimaia! 34 mil treinos analisados dão um bom retrato da rotina real do amador 👊",
+      "status": "enviado",
+      "reply_id": "18068941571534121"
+    }
   ]
 }

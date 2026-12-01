@@ -1,7 +1,19 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "publicar_em": "2026-12-01T12:30:00-03:00",
   "tipo": "noticia",
   "legenda": "Florianópolis, Rio e Fortaleza estão no calendário do novo circuito mundial de 2027.\n\nNa primeira versão divulgada pela World Triathlon e pela PTO, o Rio recebe uma T50 Cup (a antiga Copa do Mundo) em 14 e 15/8, e Fortaleza (28 e 29/8) e Florianópolis (abril) recebem T100 Challenger, o novo nome das provas da Challenge Family. A data de Florianópolis ainda diverge entre as fontes: 24 e 25/4 na World Triathlon, 17 e 18/4 no site do T100. O restante do calendário deve sair na final do T100, no Catar, em 11 e 12/12.\n\nPara quem pensa no Rio: o IRONMAN 70.3 Rio de Janeiro de 2027 está marcado para 8/8, uma semana antes da T50 Cup.\n\nQual dessas três você iria ver de perto? 👇\n\nFontes: World Triathlon (25/09/2026), PTO (25/09/2026), TRI247, Unlimited Sports.\n\n#triathlon #triatlo #ironman #t100 #triathlonbrasil #triatlobrasil",
-  "imagens": ["imagens/01.jpg", "imagens/02.jpg", "imagens/03.jpg", "imagens/04.jpg", "imagens/05.jpg", "imagens/06.jpg", "imagens/07.jpg"]
+  "imagens": [
+    "imagens/01.jpg",
+    "imagens/02.jpg",
+    "imagens/03.jpg",
+    "imagens/04.jpg",
+    "imagens/05.jpg",
+    "imagens/06.jpg",
+    "imagens/07.jpg"
+  ],
+  "media_id": "18189168478422162",
+  "link": "https://www.instagram.com/p/Dgac3OeDSif/",
+  "publicado_em": "2026-12-01T16:51:54+0000",
+  "story_id": "18157661110535952"
 }

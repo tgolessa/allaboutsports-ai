@@ -1,5 +1,5 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "plantao": true,
   "publicar_em": "2026-12-02T13:25:00-03:00",
   "tipo": "nota",
@@ -7,5 +7,9 @@
   "imagens": [
     "imagens/01.jpg",
     "imagens/02.jpg"
-  ]
+  ],
+  "media_id": "18440701174146327",
+  "link": "https://www.instagram.com/p/DgdCdfqDQ5L/",
+  "publicado_em": "2026-12-02T16:58:55+0000",
+  "story_id": "18129527851902894"
 }

@@ -1,0 +1,46 @@
+{
+  "tipo": "ultimas24h",
+  "data": "02/12",
+  "itens": [
+    {
+      "titulo_curto": "Goiânia terá 70.3 em julho",
+      "titulo": "Goiânia confirma IRONMAN 70.3 em 18 de julho de 2027",
+      "resumo": "Anúncio da Unlimited Sports com a Prefeitura. Natação de 1,9 km em lago de Senador Canedo, chegada no Autódromo Ayrton Senna. Inscrições devem abrir em até 10 dias, segundo a Tri Sport.",
+      "numero": "18/7",
+      "editoria": "Provas",
+      "fonte": "Tri Sport, Transmissão Política (02/12/2026)"
+    },
+    {
+      "titulo_curto": "Busselton: últimas vagas p/ Kona",
+      "titulo": "IRONMAN Western Australia tem as últimas vagas de 2026 para Kona",
+      "resumo": "Domingo (6/12), em Busselton: 4 vagas por gênero para o Mundial de 2027 e US$ 150 mil em prêmios. Jelle Geens busca seu primeiro Ironman completo; Lotte Wilms defende o título.",
+      "numero": "8 vagas",
+      "editoria": "Provas",
+      "fonte": "Slowtwitch, tri-mag.de (02/12/2026)"
+    },
+    {
+      "titulo_curto": "Sesc Caiobá: inscrições dia 10",
+      "titulo": "Sesc Triathlon Caiobá 2027 abre inscrições em 10 de dezembro",
+      "resumo": "A 38ª edição é em 7/3/2027, em Matinhos (PR), com 1.500 vagas, olímpico e short. Inscrição a partir de R$ 280; prioridade para o público Sesc em 7 e 8/12.",
+      "numero": "R$ 280",
+      "editoria": "Inscrições",
+      "fonte": "Sesc Paraná, via Revista Empreende (02/12/2026)"
+    },
+    {
+      "titulo_curto": "Omã estreia Ironman no sábado",
+      "titulo": "Omã estreia seu Ironman neste sábado, em Mascate",
+      "resumo": "A primeira edição, em 5/12, não tem prova pro. São 1.331 inscritos, 649 deles estreantes na distância. A natação de 3,8 km é na praia de Qurum.",
+      "numero": "1.331",
+      "editoria": "Provas",
+      "fonte": "Slowtwitch (02/12/2026), agência ONA (01/12/2026)"
+    },
+    {
+      "titulo_curto": "Troféu Brasil fecha em Santos",
+      "titulo": "Troféu Brasil de Triathlon fecha a temporada em Santos",
+      "resumo": "A 4ª e última etapa de 2026 é no domingo 13/12, às 7h, na Praia da Aparecida, com olímpico e short. Natação no mar e corrida pela orla.",
+      "numero": "13/12",
+      "editoria": "Provas",
+      "fonte": "Prefeitura de Santos (03 e 04/11/2026)"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "fonte": "Slowtwitch, Times of Oman",
+  "fontes": ["Slowtwitch (02/12/2026)", "Times of Oman / ONA (01/12/2026)"],
+  "capa": {
+    "prefixo": "IRONMAN Omã · sábado, 5/12",
+    "numero": "649",
+    "unidade": "estreantes",
+    "manchete": "Quase metade dos inscritos estreia no Ironman em Omã",
+    "dados": [
+      {"rotulo": "Natação", "valor": "3,8 km"},
+      {"rotulo": "Bike", "valor": "180 km"},
+      {"rotulo": "Corrida", "valor": "42,2 km"}
+    ]
+  },
+  "fato": "O primeiro IRONMAN de Omã é no sábado (5/12), em Mascate: natação na praia de Qurum, bike até Barka e volta, maratona plana em quatro voltas.",
+  "numero": {
+    "valor": "1.331",
+    "legenda": "inscritos, segundo a Slowtwitch; 649 fazem o primeiro Ironman da vida. A agência oficial de Omã fala em cerca de 1.300, de 98 países.",
+    "comparacao": [
+      {"rotulo": "Inscritos", "valor": 1331},
+      {"rotulo": "Estreantes", "valor": 649}
+    ]
+  },
+  "contexto": "Não há prova pro. Segundo a Slowtwitch, pouco mais de 18% dos inscritos são mulheres, e os países com mais atletas são Emirados, Índia, Reino Unido, Alemanha e Suíça.",
+  "por_que_importa": "Omã entrou de vez no calendário: Mascate abre a IRONMAN Pro Series 2027 com um 70.3 em 6/2 e, segundo a Slowtwitch, recebe o Mundial de 70.3 em 2029.",
+  "o_que_observar": "Os tempos de sábado vão mostrar se o percurso é rápido. Para quem procura um Ironman fora da temporada brasileira, é mais uma opção em dezembro."
+}

@@ -1,0 +1,47 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "fonte": "Slowtwitch, Triathlon Magazine Canada",
+  "fontes": [
+    "Slowtwitch (02/12/2026)",
+    "Triathlon Magazine Canada (02/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "domingo, 6/12 · prêmios pro",
+    "numero": "190",
+    "unidade": "mil dólares",
+    "manchete": "Domingo tem Ironman em Busselton e 70.3 em La Quinta",
+    "dados": [
+      {
+        "rotulo": "Busselton, US$",
+        "valor": "150 mil"
+      },
+      {
+        "rotulo": "La Quinta, US$",
+        "valor": "40 mil"
+      },
+      {
+        "rotulo": "Largada pro EUA",
+        "valor": "11h50"
+      }
+    ]
+  },
+  "fato": "No domingo (6/12), o IRONMAN Western Australia, em Busselton (Austrália), e o IRONMAN 70.3 La Quinta (EUA) fecham o penúltimo fim de semana de provas IRONMAN de 2026.",
+  "numero": {
+    "valor": "4",
+    "legenda": "vagas pro por gênero para o Mundial de IRONMAN em Busselton, campeonato da Ásia-Pacífico. La Quinta dá 2 por gênero para o Mundial de 70.3 de 2027.",
+    "comparacao": [
+      {
+        "rotulo": "Busselton: vagas por gênero",
+        "valor": 4
+      },
+      {
+        "rotulo": "La Quinta: vagas por gênero",
+        "valor": 2
+      }
+    ]
+  },
+  "contexto": "Em Busselton, o belga Jelle Geens, bicampeão mundial de 70.3, tenta terminar seu primeiro Ironman. Wilhelm Hirsch, campeão do IRONMAN Brasil, também larga, seis dias antes do T100.",
+  "por_que_importa": "Em La Quinta, Sam Long defende o título contra Lionel Sanders. Segundo a Triathlon Magazine Canada, Long quer correr a meia abaixo de 1:10; em 2025, fez 1:10:38.",
+  "o_que_observar": "Em La Quinta, os pros masculinos largam às 11h50 de Brasília. Em Busselton, a holandesa Lotte Wilms defende o título feminino."
+}

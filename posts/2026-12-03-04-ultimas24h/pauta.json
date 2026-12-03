@@ -1,0 +1,38 @@
+{
+  "tipo": "ultimas24h",
+  "data": "03/12",
+  "itens": [
+    {
+      "titulo_curto": "T100 2027: título em prova única",
+      "titulo": "T100 2027 terá título decidido numa final única no Catar",
+      "resumo": "Quem cruzar primeiro no Catar é campeão. Vão à final os pódios das provas Championship, quem somar 100 pontos nos três melhores resultados e campeões de Roth, Kona e Mundial de 70.3.",
+      "numero": "US$ 1,5 mi",
+      "editoria": "Provas",
+      "fonte": "Triathlon World Tour, via Challenge Family; Tri Sport; Slowtwitch (03/12/2026)"
+    },
+    {
+      "titulo_curto": "Hidalgo recebe troféu do COB",
+      "titulo": "Miguel Hidalgo recebe o prêmio de melhor do triatlo em 2026",
+      "resumo": "Troféu entregue na quarta (2), no Prêmio Brasil Olímpico, na Cidade das Artes, no Rio. No ano, venceu o WTCS de Abu Dhabi e terminou em 5º no ranking do WTCS.",
+      "numero": "",
+      "editoria": "Bastidores",
+      "fonte": "Tri Sport (03/12/2026), COB"
+    },
+    {
+      "titulo_curto": "Piracicaba decide a Copa Interior",
+      "titulo": "Piracicaba lidera e decide a Copa Interior no domingo",
+      "resumo": "Última etapa da 18ª Copa Interior de Triathlon (SP), dia 6/12, às 7h, em São Pedro, com pontuação dobrada. Piracicaba soma 2.798 pontos; São Pedro, 1.889.",
+      "numero": "2.798 pts",
+      "editoria": "Resultados",
+      "fonte": "Jornal de Piracicaba (03/12/2026)"
+    },
+    {
+      "titulo_curto": "Domingo: Busselton e La Quinta",
+      "titulo": "Domingo tem Ironman em Busselton e 70.3 em La Quinta",
+      "resumo": "Busselton (Austrália) paga US$ 150 mil e dá 4 vagas pro por gênero para o Mundial de IRONMAN. Em La Quinta (EUA), Sam Long defende o título contra Lionel Sanders.",
+      "numero": "6/12",
+      "editoria": "Provas",
+      "fonte": "Slowtwitch, Triathlon Magazine Canada (02/12/2026)"
+    }
+  ]
+}

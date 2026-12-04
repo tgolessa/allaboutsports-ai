@@ -1,5 +1,5 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "publicar_em": "2026-12-04T12:30:00-03:00",
   "tipo": "semanal",
   "legenda": "As 10 notícias do triathlon nesta semana, em 2 minutos.\n\nFoi uma semana brasileira: Miguel Hidalgo venceu o 70.3 Sergipe num pódio só de brasileiros e foi eleito pelo COB o melhor do triatlo em 2026, e Goiânia confirmou um 70.3 em julho. Lá fora, a PTO mudou o formato do título do T100 para 2027, e o fim de semana tem a estreia do Ironman em Omã, Busselton e La Quinta.\n\nQual dessas foi a maior notícia da semana para você?\n\nFontes: PTO, Tri Sport, Tribuna do Planalto, Metrópoles, Sergipe Notícias, COB, Slowtwitch, Triathlon Today, Sesc Paraná, Revista Empreende, Triathlon Magazine Canada, agência ONA, 3athlon, Life (MDPI) (24/11 a 03/12/2026).\n\n#triathlon #triatlo #ironman #ironman703 #triathlonbrasil #t100 #top10",
@@ -11,5 +11,9 @@
     "imagens/05.jpg",
     "imagens/06.jpg",
     "imagens/07.jpg"
-  ]
+  ],
+  "media_id": "18191686972410698",
+  "link": "https://www.instagram.com/p/DgiHUh8D6S2/",
+  "publicado_em": "2026-12-04T16:17:31+0000",
+  "story_id": "17981225399935681"
 }

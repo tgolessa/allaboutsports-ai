@@ -1,15 +1,18 @@
 name: Posts por hashtag
 
-# Lista posts recentes em português com hashtags de triathlon, para o Tiago
-# seguir e comentar à mão. Só leitura: não segue nem interage.
+# Todo dia às 7h (Brasília) abre uma issue com até 70 posts recentes em português
+# com hashtags de triathlon, para o Tiago seguir e comentar à mão.
+# Só leitura no Instagram: não segue, não curte e não comenta.
 
 on:
+  schedule:
+    - cron: "7 10 * * *"
   workflow_dispatch:
     inputs:
       hashtags:
         description: "Hashtags separadas por vírgula (sem #)"
         required: false
-        default: "ironman,triathlon,triatlo,ironmanbrasil,ironman703,triathlonbrasil"
+        default: "triatlo,triathlonbrasil,ironmanbrasil,ironman703,triathlon,triatleta,ironman,triathlete"
       max:
         description: "Máximo de posts na lista"
         required: false
@@ -17,6 +20,7 @@ on:
 
 permissions:
   contents: read
+  issues: write
 
 jobs:
   listar:
@@ -30,6 +34,14 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          HASHTAGS: ${{ inputs.hashtags }}
-          MAX: ${{ inputs.max }}
-        run: python publicador/hashtags.py
+          HASHTAGS: ${{ inputs.hashtags || 'triatlo,triathlonbrasil,ironmanbrasil,ironman703,triathlon,triatleta,ironman,triathlete' }}
+          MAX: ${{ inputs.max || '70' }}
+          ISSUE_FILE: lista.md
+        run: python publicador/hashtags.py > /dev/null
+      - name: Abrir issue do dia e fechar a anterior
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create seguir --color 1E6BFF --description "Lista diária de perfis para seguir" 2>/dev/null || true
+          for n in $(gh issue list --label seguir --state open --json number --jq '.[].number'); do gh issue close "$n"; done
+          gh issue create --title "Para seguir · $(TZ=America/Sao_Paulo date +%d/%m)" --label seguir --body-file lista.md

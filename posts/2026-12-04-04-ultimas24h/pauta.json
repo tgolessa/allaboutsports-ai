@@ -1,0 +1,38 @@
+{
+  "tipo": "ultimas24h",
+  "data": "04/12",
+  "itens": [
+    {
+      "titulo_curto": "T100: título pode sair por 1 ponto",
+      "titulo": "Título feminino do T100 pode ser decidido por 1 ponto no Catar",
+      "resumo": "Georgia Taylor-Brown chega com 96 pontos e Julie Derron com 90. Se Derron for 2ª e a britânica 3ª, dá 137 a 136 para Taylor-Brown. A final é na sexta (11/12).",
+      "numero": "1 ponto",
+      "editoria": "Resultados",
+      "fonte": "TRI247 (dezembro de 2026)"
+    },
+    {
+      "titulo_curto": "Busselton fecha o ano do Ironman",
+      "titulo": "Busselton fecha a temporada do Ironman com 4 vagas para Kona",
+      "resumo": "Jelle Geens, campeão mundial de 70.3 em 2025, faz sua 2ª tentativa no Ironman. Lotte Wilms defende o título (8:30:50). Pros largam no sábado, às 19h50 de Brasília.",
+      "numero": "19h50",
+      "editoria": "Provas",
+      "fonte": "Triathlon Magazine Canada (04/12/2026)"
+    },
+    {
+      "titulo_curto": "Strava: musculação cresce 50%",
+      "titulo": "Strava: treino de força cresceu 50% e é a 3ª atividade do app",
+      "resumo": "Segundo o relatório Year in Sport, foram mais de 500 milhões de treinos de força em 2026, atrás só de corrida e caminhada. Canyon passou a liderar o ranking de bikes gravel.",
+      "numero": "+50%",
+      "editoria": "Treino",
+      "fonte": "Strava, via Triathlon Today (04/12/2026)"
+    },
+    {
+      "titulo_curto": "Os campeões do Brasileiro infantil",
+      "titulo": "Campeão e vice do Brasileiro infantil viraram amigos nas provas",
+      "resumo": "Os dois melhores da categoria 10-11 anos se enfrentam desde abril. O campeão soma 6 ouros em 10 provas em 2026, segundo o Correio Braziliense.",
+      "numero": "6 ouros",
+      "editoria": "Bastidores",
+      "fonte": "Correio Braziliense (04/12/2026)"
+    }
+  ]
+}

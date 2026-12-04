@@ -1,0 +1,35 @@
+name: Posts por hashtag
+
+# Lista posts recentes em português com hashtags de triathlon, para o Tiago
+# seguir e comentar à mão. Só leitura: não segue nem interage.
+
+on:
+  workflow_dispatch:
+    inputs:
+      hashtags:
+        description: "Hashtags separadas por vírgula (sem #)"
+        required: false
+        default: "ironman,triathlon,triatlo,ironmanbrasil,ironman703,triathlonbrasil"
+      max:
+        description: "Máximo de posts na lista"
+        required: false
+        default: "70"
+
+permissions:
+  contents: read
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Listar
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          HASHTAGS: ${{ inputs.hashtags }}
+          MAX: ${{ inputs.max }}
+        run: python publicador/hashtags.py

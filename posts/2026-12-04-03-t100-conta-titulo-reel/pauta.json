@@ -1,0 +1,29 @@
+{
+  "tipo": "noticia",
+  "editoria": "Resultados",
+  "fonte": "TRI247, Triathlon Magazine Canada",
+  "fontes": ["TRI247 (dezembro de 2026)", "Triathlon Magazine Canada (01/12/2026)"],
+  "capa": {
+    "prefixo": "Final do T100 · Catar, 11 e 12/12",
+    "numero": "1",
+    "unidade": "ponto",
+    "manchete": "A conta do título do T100 pode fechar por 1 ponto",
+    "dados": [
+      {"rotulo": "Taylor-Brown", "valor": "96"},
+      {"rotulo": "Derron", "valor": "90"},
+      {"rotulo": "Wilde", "valor": "105"}
+    ]
+  },
+  "fato": "Na final feminina, sexta (11/12), em Lusail, a britânica Georgia Taylor-Brown chega com 96 pontos e a suíça Julie Derron, com 90. São 21 atletas na largada.",
+  "numero": {
+    "valor": "137 x 136",
+    "legenda": "Se Derron for 2ª e Taylor-Brown 3ª, a britânica é campeã por 1 ponto, nas contas do TRI247. Empate é decidido pela posição no Catar.",
+    "comparacao": [
+      {"rotulo": "Taylor-Brown 3ª", "valor": 137},
+      {"rotulo": "Derron 2ª", "valor": 136}
+    ]
+  },
+  "contexto": "A final vale 55 pontos para a 1ª, 46 para a 2ª, 41 para a 3ª e 37 para a 4ª. Com Derron em 2º e Taylor-Brown em 4º, a suíça leva por 136 a 133.",
+  "por_que_importa": "No masculino, sábado (12/12), o neozelandês Hayden Wilde tem 105 pontos e garante o título se terminar até em 12º. Kyle Smith, o 2º, tem 63.",
+  "o_que_observar": "A prova feminina larga às 12h05 no Catar, 6h05 em Brasília. Segundo o TRI247, a campeã da temporada leva US$ 100 mil de bônus."
+}

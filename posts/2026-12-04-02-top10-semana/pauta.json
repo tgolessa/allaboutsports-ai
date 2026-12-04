@@ -1,0 +1,17 @@
+{
+  "tipo": "semanal",
+  "semana": 49,
+  "periodo": "30 NOV–4 DEZ 2026",
+  "noticias": [
+    {"titulo_curto": "Hidalgo vence o 70.3 Sergipe", "titulo": "Hidalgo vence o 70.3 Sergipe em pódio só de brasileiros", "resumo": "Em Aracaju (29/11), Miguel Hidalgo fez 3:52:07. André Lopes (3:55:50) e Enzo Krauss (3:56:59) completaram o pódio.", "numero": "3:52:07", "editoria": "Resultados", "fonte": "PTO, Tri Sport"},
+    {"titulo_curto": "Goiânia terá 70.3 em julho", "titulo": "Goiânia confirma IRONMAN 70.3 em 18 de julho de 2027", "resumo": "Natação em Senador Canedo e chegada no Autódromo Ayrton Senna. Segundo a Tri Sport, as inscrições abrem em até 10 dias.", "numero": "18/7", "editoria": "Provas", "fonte": "Tri Sport, Tribuna do Planalto"},
+    {"titulo_curto": "Águas-vivas no 70.3 Sergipe", "titulo": "Ao menos 122 atletas atendidos no 70.3 Sergipe", "resumo": "Segundo o governo de Sergipe e os Bombeiros, houve queimaduras de águas-vivas e caravelas na natação de 29/11.", "numero": "122", "editoria": "Provas", "fonte": "Metrópoles, Sergipe Notícias"},
+    {"titulo_curto": "Hidalgo, o melhor do triatlo", "titulo": "Hidalgo é eleito pelo COB o melhor do triatlo em 2026", "resumo": "O troféu foi entregue na quarta (2), no Prêmio Brasil Olímpico, no Rio. Em novembro, ele venceu o WTCS de Abu Dhabi.", "numero": "", "editoria": "Bastidores", "fonte": "COB, Tri Sport"},
+    {"titulo_curto": "T100 2027: título em prova única", "titulo": "Em 2027, o título do T100 sai de uma final única no Catar", "resumo": "A PTO trocou o título por pontos por uma final com US$ 1,5 milhão em prêmios. Não haverá limite de vagas.", "numero": "US$ 1,5 mi", "editoria": "Provas", "fonte": "Slowtwitch, Triathlon Today"},
+    {"titulo_curto": "Sesc Caiobá abre inscrições dia 10", "titulo": "Sesc Triathlon Caiobá 2027 abre inscrições em 10 de dezembro", "resumo": "A 38ª edição é em 7/3/2027, em Matinhos (PR), com 1.500 vagas. Inscrição a partir de R$ 280.", "numero": "R$ 280", "editoria": "Inscrições", "fonte": "Sesc Paraná, via Revista Empreende"},
+    {"titulo_curto": "Busselton e La Quinta no domingo", "titulo": "Domingo tem Ironman em Busselton e 70.3 em La Quinta", "resumo": "Busselton dá 4 vagas pro por gênero para Kona 2027. Em La Quinta, Sam Long defende o título contra Lionel Sanders.", "numero": "6/12", "editoria": "Provas", "fonte": "Slowtwitch, Triathlon Magazine Canada"},
+    {"titulo_curto": "Omã estreia Ironman no sábado", "titulo": "Omã estreia seu Ironman neste sábado, em Mascate", "resumo": "São 1.331 inscritos, segundo a Slowtwitch, e 649 fazem o primeiro Ironman da vida. Não há prova pro.", "numero": "1.331", "editoria": "Provas", "fonte": "Slowtwitch, agência ONA"},
+    {"titulo_curto": "Ultraman: bi espanhol no Havaí", "titulo": "Espanhol Chamba é bicampeão do Ultraman no Havaí", "resumo": "Juan Bautista Castilla venceu os 515 km em três dias (27 a 29/11). O brasileiro Diogo Decker foi 7º entre os homens.", "numero": "515 km", "editoria": "Resultados", "fonte": "Tri Sport, 3athlon"},
+    {"titulo_curto": "O camp de treino e a inflamação", "titulo": "Estudo mede a inflamação em camps de 10 dias", "resumo": "Pesquisadores russos acompanharam 42 amadores. No fim dos camps, as quimiocinas estavam mais altas. O estudo é exploratório.", "numero": "42", "editoria": "Treino", "fonte": "Life (MDPI)"}
+  ]
+}

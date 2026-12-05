@@ -1,0 +1,47 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "05/12",
+  "itens": [
+    {
+      "titulo_curto": "Ironman de Omã estreia sem natação",
+      "titulo": "Caille e Heinonen vencem o 1º Ironman de Omã, sem natação",
+      "resumo": "O francês Alexandre Caille e a finlandesa Laura Heinonen venceram neste sábado, em Mascate. Ondas altas cancelaram os 3,8 km de natação. Largaram quase 1.300 atletas de 98 países.",
+      "numero": "98 países",
+      "editoria": "Resultados",
+      "fonte": "Times of Oman (05/12/2026)"
+    },
+    {
+      "titulo_curto": "Seringueiro de Ferro tem campeões",
+      "titulo": "Sara Castro e Marcos Passifico vencem o Seringueiro de Ferro",
+      "resumo": "A prova, neste sábado em Senador Guiomard (AC), teve 750 m de natação, 20 km de bike e 5 km de corrida. Cláudia Pinho e Thiago Amorim foram os vices.",
+      "numero": "",
+      "editoria": "Resultados",
+      "fonte": "ac24horas (05/12/2026)"
+    },
+    {
+      "titulo_curto": "T100: título vale US$ 100 mil",
+      "titulo": "Final do T100 no Catar vale 55 pontos e título de US$ 100 mil",
+      "resumo": "Vencer em Lusail dá 55 pontos, contra 35 numa etapa normal. Mulheres largam sexta (11/12), às 6h05 de Brasília; homens no sábado (12/12), às 7h05.",
+      "numero": "US$ 100 mil",
+      "editoria": "Bastidores",
+      "fonte": "Slowtwitch (04/12/2026)"
+    },
+    {
+      "titulo_curto": "Caiobá abre inscrições na segunda",
+      "titulo": "Sesc Triathlon Caiobá abre 1.500 vagas para março",
+      "resumo": "Comerciários se inscrevem dias 7 e 8/12 e o público geral no dia 10/12, sempre às 9h. Prova em 7 de março, em Matinhos (PR). A partir de R$ 280.",
+      "numero": "1.500 vagas",
+      "editoria": "Inscrições",
+      "fonte": "Sesc Paraná, via Revista Empreende (02/12/2026)"
+    },
+    {
+      "titulo_curto": "Appleton se despede na Patagônia",
+      "titulo": "Sam Appleton encerra a carreira no Patagonman, no Chile",
+      "resumo": "O australiano, com 19 vitórias em meio Ironman, faz domingo (6/12) a última prova, um triathlon extremo no sul do Chile, com natação no fiorde de Aysén.",
+      "numero": "19 vitórias",
+      "editoria": "Bastidores",
+      "fonte": "ABC News (05/12/2026)"
+    }
+  ]
+}

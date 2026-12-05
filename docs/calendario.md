@@ -14,6 +14,7 @@ O agente diário consulta este arquivo para planejar a semana e mantém a tabela
 | --- | --- | --- | --- |
 | 11 e 12/12/2026 | Final do T100 (mulheres 11/12, homens 12/12) | Lusail (Catar) | [Triathlon Today, 25/11/2026](https://tri-today.com/2026/11/championship-showdowns-in-lusail-t100-title-races-come-down-to-qatar/) |
 | abril/2027 (a confirmar: 24 e 25/4 na World Triathlon, 17 e 18/4 no site do T100) | T100 Challenger Florianópolis | Florianópolis (SC) | [World Triathlon, 25/09/2026](https://triathlon.org/news/world-triathlon-congress-welcomes-new-members-and-presents-the-2027-racing-calendar), [T100](https://t100triathlon.com/triathlon-world-tour/) |
+| 07/03/2027 | Sesc Triathlon Caiobá (38ª edição, 1.500 vagas) | Matinhos (PR) | [Sesc Paraná, via Revista Empreende, 02/12/2026](https://revistaempreende.com.br/sesc-triathlon-2027-inscricoes-caioba/) |
 | 13/06/2027 | IRONMAN Brasil | Florianópolis (SC) | [Unlimited Sports](https://unlimitedsports.com.br/en/ironman-brasil-florianopolis-en/) |
 | 08/08/2027 | IRONMAN 70.3 Rio de Janeiro | Rio de Janeiro (RJ) | [Unlimited Sports](https://unlimitedsports.com.br/en/ironman-70-3-rio-de-janeiro-en/) |
 | 14 e 15/08/2027 | T50 Cup Rio de Janeiro | Rio de Janeiro (RJ) | [World Triathlon, 25/09/2026](https://triathlon.org/news/world-triathlon-congress-welcomes-new-members-and-presents-the-2027-racing-calendar) |
@@ -29,4 +30,4 @@ O agente diário consulta este arquivo para planejar a semana e mantém a tabela
 
 | Abertura | Prova | Fonte |
 | --- | --- | --- |
-| (preencher conforme anúncios oficiais) | | |
+| 07/12/2026, 9h (comerciários, até 8/12) e 10/12/2026, 9h (público geral) | Sesc Triathlon Caiobá 2027 | [Sesc Paraná, via Revista Empreende, 02/12/2026](https://revistaempreende.com.br/sesc-triathlon-2027-inscricoes-caioba/), [Paraná Praia, 02/12/2026](https://www.paranapraia.com.br/index.php/2026/12/02/contagem-regressiva-inscricoes-para-o-sesc-triathlon-caioba-comecam-dia-7-12/) |

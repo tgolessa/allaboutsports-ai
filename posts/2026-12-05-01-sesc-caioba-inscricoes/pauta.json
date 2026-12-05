@@ -1,0 +1,51 @@
+{
+  "tipo": "inscricao",
+  "estilo": "peito",
+  "editoria": "Inscrições",
+  "prova": "Sesc Triathlon Caiobá 2027",
+  "prefixo": "Inscrições abrem segunda, para comerciários",
+  "abertura": "07/12",
+  "manchete": "Sesc Triathlon Caiobá abre 1.500 vagas para março",
+  "fonte": "Sesc Paraná, Paraná Praia",
+  "fontes": [
+    "Sesc Paraná, via Revista Empreende (02/12/2026)",
+    "Paraná Praia (02/12/2026)"
+  ],
+  "dados": [
+    {
+      "rotulo": "Natação",
+      "valor": "1,5 km"
+    },
+    {
+      "rotulo": "Bike",
+      "valor": "40 km"
+    },
+    {
+      "rotulo": "Corrida",
+      "valor": "10 km"
+    }
+  ],
+  "itens": [
+    {
+      "rotulo": "Data da prova",
+      "valor": "7 de março de 2027"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Caiobá, Matinhos (PR)"
+    },
+    {
+      "rotulo": "Comerciários",
+      "valor": "7 e 8/12, a partir das 9h"
+    },
+    {
+      "rotulo": "Público geral",
+      "valor": "10/12, às 9h"
+    },
+    {
+      "rotulo": "Inscrição",
+      "valor": "a partir de R$ 280"
+    }
+  ],
+  "observacao": "Só no site do Sesc Paraná. Depois da inscrição, são 10 dias para pagar e enviar atestado médico. Pessoa com deficiência não paga."
+}

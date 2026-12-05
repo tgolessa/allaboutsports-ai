@@ -1,0 +1,37 @@
+{
+  "tipo": "noticia",
+  "estilo": "raia",
+  "editoria": "Treino",
+  "fonte": "TRI247",
+  "fontes": [
+    "TRI247, entrevista com Julie Derron (novembro de 2026)"
+  ],
+  "capa": {
+    "prefixo": "Julie Derron, 3ª em Kona",
+    "numero": "2:58:54",
+    "unidade": "",
+    "manchete": "Julie Derron treina a corrida mais pela sensação que pelo pace",
+    "dados": [
+      {
+        "rotulo": "Kona",
+        "valor": "3ª"
+      },
+      {
+        "rotulo": "Paris 2024",
+        "valor": "prata"
+      },
+      {
+        "rotulo": "Técnico",
+        "valor": "Sutton"
+      }
+    ]
+  },
+  "fato": "A suíça Julie Derron foi 3ª na estreia em Kona, com maratona de 2:58:54. Ao TRI247, contou que treina a corrida em grande parte por sensação.",
+  "numero": {
+    "valor": "10 anos",
+    "legenda": "Cerca de uma década com o técnico Brett Sutton, hoje à frente da seleção da China, onde Derron treina boa parte do ano."
+  },
+  "contexto": "Num treino, ela sobe o esforço pela sensação; noutro, faz 15 minutos fortes no fim. Na prova, a ideia é ir o mais rápido possível naquele dia.",
+  "por_que_importa": "É o oposto de prender o treino ao relógio. Mas é o método de uma das melhores corredoras do circuito, com o técnico ao lado todo dia, não receita para todo amador.",
+  "o_que_observar": "Derron disputa o título do T100 na final do Catar, sexta (11/12). Chega com 90 pontos, contra 96 da britânica Georgia Taylor-Brown."
+}

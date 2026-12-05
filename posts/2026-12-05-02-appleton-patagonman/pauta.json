@@ -1,0 +1,38 @@
+{
+  "tipo": "noticia",
+  "estilo": "lava",
+  "editoria": "Bastidores",
+  "fonte": "ABC News, TRI247",
+  "fontes": [
+    "ABC News (05/12/2026)",
+    "TRI247 (dezembro de 2026)"
+  ],
+  "capa": {
+    "prefixo": "Patagonman · Chile, domingo, 6/12",
+    "numero": "19",
+    "unidade": "vitórias",
+    "manchete": "Sam Appleton encerra a carreira num triathlon extremo no Chile",
+    "dados": [
+      {
+        "rotulo": "Natação",
+        "valor": "3,8 km"
+      },
+      {
+        "rotulo": "Bike",
+        "valor": "180 km"
+      },
+      {
+        "rotulo": "Corrida",
+        "valor": "42,2 km"
+      }
+    ]
+  },
+  "fato": "O australiano Sam Appleton, com 19 vitórias em meio Ironman, faz no domingo (6/12) a última prova da carreira: o Patagonman, triathlon extremo no sul do Chile.",
+  "numero": {
+    "valor": "300",
+    "legenda": "Atletas que entram antes do amanhecer na água gelada do fiorde de Aysén, na 7ª edição da prova, segundo a ABC."
+  },
+  "contexto": "O apoio de Appleton é o amigo Josh Amberger, pro aposentado que foi 2º no Patagonman do ano passado. Na prova, todo atleta é obrigado a ter alguém de apoio.",
+  "por_que_importa": "Appleton disse à ABC que quer se desligar dos números e dos tempos. Vencer seria bom, mas ele não vai perder o sono por isso.",
+  "o_que_observar": "A britânica Caroline Livesey, campeã em 2022 e 2024, tenta um tri inédito no Patagonman. Em 2024, fez 11:02:24 e foi 3ª no geral, segundo o TRI247."
+}

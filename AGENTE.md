@@ -45,6 +45,12 @@ Datas e horários sempre no fuso de Brasília (America/Sao_Paulo, `-03:00`).
 
 Para cada post, crie a pasta `posts/AAAA-MM-DD-NN-<slug>/` (NN = 01, 02, 03 na ordem do dia) com:
 
+**Identidade visual (rodízio de quatro):** todo `pauta.json` leva o campo `"estilo"`. Escolha o que melhor combina com o tema, sem ordem fixa, mas **nunca repita o estilo do post publicado imediatamente antes** (confira o `pauta.json` do último post em `posts/`, plantão e resumo das 20h incluídos) e use cada estilo pelo menos uma vez a cada 5 posts. Registre o estilo também no `post.json`.
+- `split` (claro, barra azul/vermelha/preta, cara de cronômetro): resultados, tempos, inscrições, pautas com muitos dados.
+- `lava` (preto vulcânico e laranja, letra Anton): Kona, Ironman completo, pros, histórias fortes e bastidores.
+- `peito` (número de peito: cartão branco, faixa amarela, fundo azul): amadores, provas no Brasil, inscrições, conteúdo leve e de comunidade.
+- `raia` (azul de piscina, corda de raia, letra em itálico): natação, treino, estudos, equipamento.
+
 **`pauta.json`** — os campos do formato, seguindo os exemplos em `templates/exemplos/` e os limites de texto do README.
 
 **Imagens:**

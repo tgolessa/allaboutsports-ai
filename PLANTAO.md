@@ -35,6 +35,12 @@ python templates/render.py posts/<pasta>/pauta.json --out posts/<pasta>/imagens
 python agente/story.py posts/<pasta>/pauta.json
 ```
 
+**Identidade visual (rodízio de quatro):** todo `pauta.json` leva o campo `"estilo"`. Escolha o que melhor combina com o tema, sem ordem fixa, mas **nunca repita o estilo do post publicado imediatamente antes** (confira o `pauta.json` do último post em `posts/`, plantão e resumo das 20h incluídos) e use cada estilo pelo menos uma vez a cada 5 posts. Registre o estilo também no `post.json`.
+- `split` (claro, barra azul/vermelha/preta, cara de cronômetro): resultados, tempos, inscrições, pautas com muitos dados.
+- `lava` (preto vulcânico e laranja, letra Anton): Kona, Ironman completo, pros, histórias fortes e bastidores.
+- `peito` (número de peito: cartão branco, faixa amarela, fundo azul): amadores, provas no Brasil, inscrições, conteúdo leve e de comunidade.
+- `raia` (azul de piscina, corda de raia, letra em itálico): natação, treino, estudos, equipamento.
+
 - Confira cada nome, tempo e data na fonte oficial, abra as imagens e revise o texto.
 - `post.json` com `"status": "aprovado"`, `"plantao": true` e `"publicar_em"` = agora, arredondado para os próximos 5 minutos.
 - Legenda começando por "Acabou de sair:" ou equivalente, com a fonte.

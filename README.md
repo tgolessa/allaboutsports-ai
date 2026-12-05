@@ -46,7 +46,7 @@ Tempos sempre no formato `8:31:12` (ou `52:10` abaixo de 1 hora); distâncias em
 
 ### Identidade
 
-Identidade "Split": fundo claro, barra com as três modalidades (natação azul, bike vermelho, corrida preto) e números grandes de cronômetro. Cores, fontes e margens ficam em `templates/base.css`. Fontes: Barlow Condensed, Inter e JetBrains Mono (licença SIL OFL).
+Quatro identidades em rodízio, escolhidas pelo campo `"estilo"` do `pauta.json` (regras no `AGENTE.md`): `split` (padrão), `lava`, `peito` e `raia`; as três últimas ficam em `templates/estilos/`. Identidade "Split": fundo claro, barra com as três modalidades (natação azul, bike vermelho, corrida preto) e números grandes de cronômetro. Cores, fontes e margens ficam em `templates/base.css`. Fontes: Barlow Condensed, Inter e JetBrains Mono (licença SIL OFL).
 
 ## Agentes e automações
 

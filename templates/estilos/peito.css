@@ -1,0 +1,25 @@
+/* Estilo "peito": o post é o número de peito do atleta. Cartão branco com alfinetes, faixa amarela, fundo azul. */
+:root { --paper: #FFFFFF; --ink: #0E0E10; --bike: #1747E0; --swim: #1747E0; --muted: #5E6068; --line: #E1E3EA; --frame: #1747E0; --band: #FFD21F; }
+html, body { background: var(--frame); }
+.slide { width: 1000px; height: 1270px; margin: 40px; border-radius: 30px; padding: 0 64px 52px; overflow: hidden;
+  background:
+    radial-gradient(circle at 34px 190px, var(--frame) 13px, transparent 14px),
+    radial-gradient(circle at calc(100% - 34px) 190px, var(--frame) 13px, transparent 14px),
+    radial-gradient(circle at 34px calc(100% - 150px), var(--frame) 13px, transparent 14px),
+    radial-gradient(circle at calc(100% - 34px) calc(100% - 150px), var(--frame) 13px, transparent 14px),
+    #FFFFFF; }
+.top { background: var(--band); margin: 0 -64px; padding: 40px 64px 36px; font-family: var(--sans); font-weight: 800; letter-spacing: .01em; text-transform: none; font-size: 32px; }
+.top b { color: var(--ink); } .top .tag { font-family: var(--mono); color: var(--ink); font-size: 24px; text-transform: uppercase; }
+.tribar { display: none; }
+.slide.dark { background: #0E0E10; color: #FFFFFF; }
+.dark .top { background: var(--band); color: var(--ink); }
+.dark .kicker { color: var(--band); }
+.foot { background: #0E0E10; color: #FFFFFF; margin: 0 -64px -52px; padding: 30px 64px 34px; border: 0; }
+.foot strong { color: #FFFFFF; }
+.hero-num { text-align: center; } .main { text-align: left; }
+.splits div:nth-child(2) { border-color: var(--band); }
+.btn { background: var(--frame); color: #fff; }
+.note, .block .b-text { color: #3B3D45; }
+html.v .slide { height: 1840px; padding: 0 110px 52px 64px; }
+html.v .top { margin: 0 -110px 0 -64px; padding: 170px 110px 36px 64px; }
+html.v .foot { margin: 0 -110px -52px -64px; padding: 30px 110px 380px 64px; }

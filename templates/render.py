@@ -63,9 +63,14 @@ FIT_JS = """
 """
 
 
+ESTILOS = ("split", "lava", "peito", "raia")
+ESTILO = "split"
+
+
 def page(inner, cls=""):
+    extra = f'<link rel="stylesheet" href="estilos/{ESTILO}.css">' if ESTILO != "split" else ""
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
-<link rel="stylesheet" href="base.css"></head>
+<link rel="stylesheet" href="base.css">{extra}</head>
 <body><div class="slide {cls}">{inner}</div></body></html>"""
 
 
@@ -134,7 +139,7 @@ def build_noticia(d):
         mx = max(c["valor"] for c in comp) or 1
         for k, c in enumerate(comp):
             hl = " hl" if k == len(comp) - 1 else ""
-            bars += f'<div class="bar-row{hl}"><span>{e(c["rotulo"])}</span><i style="width:{round(936 * c["valor"] / mx)}px"></i></div>'
+            bars += f'<div class="bar-row{hl}"><span>{e(c["rotulo"])}</span><i style="width:{round(100 * c["valor"] / mx)}%"></i></div>'
     slides.append(page(
         top(counter(3, 7))
         + '<div class="main top-aligned"><span class="kicker">O número</span>'
@@ -291,6 +296,16 @@ def build_ultimas24h(d):
     return slides
 
 
+def build(d):
+    """Monta os slides de um pauta.json, aplicando o estilo visual ("estilo") pedido."""
+    global ESTILO
+    est = d.get("estilo", "split")
+    if est not in ESTILOS:
+        sys.exit(f'Estilo "{est}" não existe. Use um destes: ' + ", ".join(ESTILOS))
+    ESTILO = est
+    return BUILDERS[d["tipo"]](d)
+
+
 BUILDERS = {"ultimas24h": build_ultimas24h, "noticia": build_noticia, "nota": build_nota, "resultado": build_resultado,
             "inscricao": build_inscricao, "semanal": build_semanal}
 
@@ -340,7 +355,7 @@ def main():
     if d.get("tipo") not in builders:
         sys.exit('Campo "tipo" deve ser um destes: ' + ", ".join(BUILDERS))
     out_dir = Path(args.out) if args.out else ROOT / "out" / data_path.stem
-    for name, rep in render(builders[d["tipo"]](d), out_dir, "vertical" if args.vertical else "feed"):
+    for name, rep in render(build(d), out_dir, "vertical" if args.vertical else "feed"):
         flag = "  ESTOUROU" if rep["overflow"] else ""
         print(f"{out_dir.name}/{name}  ajustes={rep['shrinkSteps']}{flag}")
 

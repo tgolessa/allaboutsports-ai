@@ -1,0 +1,19 @@
+/* Estilo "lava": inspirado em Kona. Preto vulcânico, laranja de magma, letra Anton. */
+@font-face { font-family: "Anton"; src: url("../fonts/Anton-400.woff2") format("woff2"); }
+@font-face { font-family: "Anton"; src: url("../fonts/Anton-ext-400.woff2") format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF; }
+:root { --paper: #121010; --ink: #F4EDE4; --bike: #FF5C1A; --swim: #FF5C1A; --run: #FF5C1A; --muted: #A89F96; --line: #2E2826; --display: "Anton", "Arial Narrow", sans-serif; }
+.slide { background: radial-gradient(1100px 650px at 92% 112%, rgba(255, 92, 26, .42), transparent 62%), #121010; }
+.slide.dark { background: #FF5C1A; color: #121010; }
+.dark .top .tag, .dark .foot { color: #3A1A0C; } .dark .foot { border-color: rgba(18, 16, 16, .25); } .dark .foot strong { color: #121010; }
+.dark .kicker { color: #121010; } .dark .tribar i { background: #121010 !important; }
+.top { font-family: var(--sans); font-weight: 600; letter-spacing: .18em; }
+.tribar { height: 4px; } .tribar i { background: var(--bike) !important; }
+.hero-num, .big, .closing, .b-num, .res .pos { font-weight: 400; letter-spacing: 0; }
+.headline, .b-title { font-weight: 400; letter-spacing: .005em; line-height: 1.02; }
+.closing { font-size: 112px; line-height: 1; }
+.kicker { letter-spacing: .2em; }
+.note, .block .b-text { color: #CFC6BC; }
+.btn { background: var(--bike); color: #121010; } .btn.ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+.splits div, .splits div:nth-child(1), .splits div:nth-child(2) { border-color: var(--bike); }
+.bar-row i { background: #3A322E; }
+.dark .top b { color: #121010; }

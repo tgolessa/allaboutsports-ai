@@ -28,7 +28,7 @@ def main():
     out_dir = Path(a.out).resolve() if a.out else pauta_path.parent
     d = json.loads(pauta_path.read_text(encoding="utf-8"))
     builders = r.BUILDERS
-    capa = builders[d["tipo"]](d)[0]
+    capa = r.build(d)[0]
     for old in ("<strong>Arraste →</strong>", f"<strong>{r.HANDLE}</strong>"):
         capa = capa.replace(old, "<strong>Post novo no perfil ↑</strong>")
     with tempfile.TemporaryDirectory() as tmp:

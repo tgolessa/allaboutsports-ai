@@ -115,7 +115,7 @@ def main():
     else:
         d = json.loads(pauta_path.read_text(encoding="utf-8"))
         builders = r.BUILDERS
-        raw = builders[d["tipo"]](d)
+        raw = r.build(d)
     docs = [adapt_for_reel(doc) for doc in raw]
     durations = [reading_time(doc, i == len(docs) - 1) for i, doc in enumerate(docs)]
 

@@ -1,0 +1,17 @@
+/* Estilo "raia": piscina olímpica. Azul de água, corda de raia vermelha e branca, letra condensada em itálico. */
+:root { --paper: #0B5CAD; --ink: #FFFFFF; --bike: #FFE14D; --swim: #FFE14D; --muted: #BFD8F2; --line: rgba(255, 255, 255, .22); }
+.slide { background:
+    repeating-linear-gradient(90deg, transparent 0 268px, rgba(0, 0, 0, .14) 268px 272px),
+    linear-gradient(180deg, #0D67BF 0%, #0A4E96 100%); }
+.tribar { height: 12px; } .tribar i { background: repeating-linear-gradient(90deg, #E8452C 0 34px, #FFFFFF 34px 68px) !important; }
+.hero-num, .headline, .big, .closing, .b-num, .b-title, .res .pos { font-style: italic; }
+.top b { color: var(--bike); }
+.slide.dark { background: #FFFFFF; color: #0A4E96; }
+.dark .top .tag, .dark .foot { color: #4C6E92; } .dark .foot { border-color: #D7E3F0; } .dark .foot strong { color: #0A4E96; }
+.dark .kicker { color: #E8452C; }
+.note, .block .b-text { color: #DCEAF8; }
+.btn { background: var(--bike); color: #0A3C73; } .btn.ghost { background: transparent; color: #fff; border-color: #fff; }
+.splits div, .splits div:nth-child(1), .splits div:nth-child(2) { border-color: var(--bike); }
+.bar-row i { background: rgba(255, 255, 255, .25); }
+.res:nth-child(1) .pos { color: var(--bike); }
+.dark .top b { color: #E8452C; }

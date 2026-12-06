@@ -1,0 +1,55 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "lava",
+  "data": "06/12",
+  "itens": [
+    {
+      "titulo_curto": "Geens e Hollioake vencem em Busselton",
+      "titulo": "Geens ganha seu 1º IRONMAN; Hollioake vence em casa",
+      "resumo": "No IRONMAN Western Australia, neste domingo, o belga Jelle Geens fez 7:33:09 e a australiana Regan Hollioake, 8:30:59. Os dois garantiram vaga para Kona 2027.",
+      "numero": "7:33:09",
+      "editoria": "Resultados",
+      "fonte": "Triatlón Noticias, Triathlon Inside (06/12/2026)"
+    },
+    {
+      "titulo_curto": "Sam Long e Lydia Russell em La Quinta",
+      "titulo": "Sam Long e Lydia Russell vencem o 70.3 La Quinta",
+      "resumo": "Long fez 3:40:55 e Russell, 4:06:03, segundo a Tri-Today. Lionel Sanders ficou fora do pódio, em 4º. É a terceira vitória de Long em 2026.",
+      "numero": "3:40:55",
+      "editoria": "Resultados",
+      "fonte": "Tri-Today, TRI247 (06/12/2026)"
+    },
+    {
+      "titulo_curto": "Veracruz estreia 70.3 com 1.640",
+      "titulo": "1º IRONMAN 70.3 de Veracruz tem 1.640 inscritos",
+      "resumo": "A prova no México, marcada para este domingo, tem inscritos de 38 países e distribui 50 vagas para o Mundial de 70.3 de 2027, segundo a organização local.",
+      "numero": "1.640",
+      "editoria": "Provas",
+      "fonte": "Maya Comunicación (05/12/2026)"
+    },
+    {
+      "titulo_curto": "IRONMAN no Brasil: datas de 2027",
+      "titulo": "IRONMAN Brasil 2027 será em 13/6, em Florianópolis",
+      "resumo": "Os 70.3 vão de Curitiba (21/3) a Florianópolis (24/10), com estreia de Goiânia (18/7). Inscrições e preços de 2027 ainda não saíram.",
+      "numero": "13/6",
+      "editoria": "Provas",
+      "fonte": "Unlimited Sports, Tri Sport"
+    },
+    {
+      "titulo_curto": "Pelotense de 50 anos vai ao Mundial",
+      "titulo": "Pelotense de 50 anos tira vaga para o Mundial do Challenge",
+      "resumo": "Virgílio Ramires foi 3º na faixa de 50 a 54 anos no Challenge Florianópolis, em 4:46:56. O Mundial é em Samorin, na Eslováquia, em 23 de maio.",
+      "numero": "4:46:56",
+      "editoria": "Resultados",
+      "fonte": "A Hora do Sul (04/12/2026)"
+    },
+    {
+      "titulo_curto": "Força é a 3ª atividade no Strava",
+      "titulo": "Treino de força vira a 3ª atividade mais registrada no Strava",
+      "resumo": "Foram mais de 500 milhões de treinos de força no último ano, 50% a mais que no anterior. Só corrida e caminhada aparecem à frente.",
+      "numero": "+50%",
+      "editoria": "Treino",
+      "fonte": "Strava, Year in Sport 2026"
+    }
+  ]
+}

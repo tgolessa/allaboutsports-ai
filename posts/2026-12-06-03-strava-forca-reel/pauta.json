@@ -1,0 +1,32 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "Strava",
+  "fontes": [
+    "Strava, Year in Sport 2026 (comunicado de 01/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Strava · relatório anual 2026",
+    "numero": "+50%",
+    "unidade": "treinos de força",
+    "manchete": "Força vira a 3ª atividade mais registrada no Strava",
+    "dados": [
+      {"rotulo": "Treinos de força", "valor": "500 mi"},
+      {"rotulo": "Dia preferido", "valor": "segunda"},
+      {"rotulo": "Por semana", "valor": "2"}
+    ]
+  },
+  "fato": "No relatório anual do Strava, treino de força ficou atrás só de corrida e caminhada entre os tipos de atividade. Foram mais de 500 milhões de treinos de força registrados no último ano.",
+  "numero": {
+    "valor": "50%",
+    "legenda": "foi o crescimento no número de atividades de força em relação ao ano anterior, segundo o Strava.",
+    "comparacao": [
+      {"rotulo": "Ano anterior", "valor": 100},
+      {"rotulo": "Último ano", "valor": 150}
+    ]
+  },
+  "contexto": "No app Runna, do mesmo grupo, a segunda-feira concentra 20% dos treinos de força, e dois treinos por semana é a frequência mais comum entre os usuários.",
+  "por_que_importa": "Mesmo quem mantém sequência de treinos há cinco anos ou mais tira, em média, dois dias de descanso por semana, segundo o Strava.",
+  "o_que_observar": "O relatório soma bilhões de atividades no Strava e no Runna e uma pesquisa com mais de 12 mil usuários. O tênis de corrida mais popular foi o ASICS Novablast."
+}

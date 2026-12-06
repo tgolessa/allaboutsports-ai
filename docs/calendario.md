@@ -15,16 +15,20 @@ O agente diário consulta este arquivo para planejar a semana e mantém a tabela
 | 11 e 12/12/2026 | Final do T100 (mulheres 11/12, homens 12/12) | Lusail (Catar) | [Triathlon Today, 25/11/2026](https://tri-today.com/2026/11/championship-showdowns-in-lusail-t100-title-races-come-down-to-qatar/) |
 | abril/2027 (a confirmar: 24 e 25/4 na World Triathlon, 17 e 18/4 no site do T100) | T100 Challenger Florianópolis | Florianópolis (SC) | [World Triathlon, 25/09/2026](https://triathlon.org/news/world-triathlon-congress-welcomes-new-members-and-presents-the-2027-racing-calendar), [T100](https://t100triathlon.com/triathlon-world-tour/) |
 | 07/03/2027 | Sesc Triathlon Caiobá (38ª edição, 1.500 vagas) | Matinhos (PR) | [Sesc Paraná, via Revista Empreende, 02/12/2026](https://revistaempreende.com.br/sesc-triathlon-2027-inscricoes-caioba/) |
+| 21/03/2027 | IRONMAN 70.3 Curitiba | Curitiba (PR) | [Unlimited Sports, página inicial, consultada em 05/12/2026](https://unlimitedsports.com.br/) |
+| 18/04/2027 | IRONMAN 70.3 Brasília | Brasília (DF) | [Unlimited Sports, página inicial, consultada em 05/12/2026](https://unlimitedsports.com.br/) |
 | 13/06/2027 | IRONMAN Brasil | Florianópolis (SC) | [Unlimited Sports](https://unlimitedsports.com.br/en/ironman-brasil-florianopolis-en/) |
+| 18/07/2027 | IRONMAN 70.3 Goiânia (estreia) | Goiânia (GO) | [Tri Sport, 02/12/2026](https://www.trisportmagazine.com/) |
 | 08/08/2027 | IRONMAN 70.3 Rio de Janeiro | Rio de Janeiro (RJ) | [Unlimited Sports](https://unlimitedsports.com.br/en/ironman-70-3-rio-de-janeiro-en/) |
 | 14 e 15/08/2027 | T50 Cup Rio de Janeiro | Rio de Janeiro (RJ) | [World Triathlon, 25/09/2026](https://triathlon.org/news/world-triathlon-congress-welcomes-new-members-and-presents-the-2027-racing-calendar) |
 | 28 e 29/08/2027 | T100 Challenger Fortaleza | Fortaleza (CE) | [World Triathlon, 25/09/2026](https://triathlon.org/news/world-triathlon-congress-welcomes-new-members-and-presents-the-2027-racing-calendar) |
 | 28 e 29/08/2027 | IRONMAN 70.3 World Championship | Chattanooga (EUA) | [Slowtwitch](https://www.slowtwitch.com/triathlon/its-back-to-chattanooga-2027-ironman-70-3-world-championship-host-announced/) |
+| 19/09/2027 | IRONMAN 70.3 São Paulo | São Paulo (SP), USP | [Unlimited Sports](https://unlimitedsports.com.br/?p=10256), [Unlimited Sports, página inicial, consultada em 05/12/2026](https://unlimitedsports.com.br/) |
 | 09/10/2027 | IRONMAN World Championship | Kona, Havaí (EUA) | [IRONMAN, comunicado de 09/09/2026](https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/) |
 | 24/10/2027 | IRONMAN 70.3 Florianópolis | Florianópolis (SC) | [Unlimited Sports](https://unlimitedsports.com.br/inscricoes-ironman-703-florianopolis.html) |
 | 06/02 a 09/10/2027 | IRONMAN Pro Series 2027 (16 provas: 6 Ironman e 10 70.3; abre no 70.3 Mascate, Omã) | vários | [IRONMAN, comunicado de 09/09/2026](https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/), [TRI247](https://www.tri247.com/triathlon-news/elite/ironman-pro-series-2027-calendar-schedule-new-races-prize-money) |
 | a confirmar | Calendário 2027 do Triathlon World Tour (T100 e T50) | vários | [Triathlon Magazine Canada](https://triathlonmagazine.ca/feature/2027-triathlon-world-tour-calendar-unveiled/) |
-| a confirmar | IRONMAN 70.3 no Brasil em 2027 (Rio, São Paulo, Florianópolis, Fortaleza e outras) | vários | conferir em unlimitedsports.com.br |
+| a confirmar | IRONMAN 70.3 Sergipe e IRONMAN 70.3 Fortaleza em 2027 | Aracaju (SE), Fortaleza (CE) | [Unlimited Sports, página inicial, consultada em 05/12/2026](https://unlimitedsports.com.br/) |
 
 ## Inscrições
 

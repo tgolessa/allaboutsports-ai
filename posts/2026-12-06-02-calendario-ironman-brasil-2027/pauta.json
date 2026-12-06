@@ -1,0 +1,33 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "split",
+  "fonte": "Unlimited Sports, Tri Sport",
+  "fontes": [
+    "Unlimited Sports (site, consultado em 05/12/2026)",
+    "Tri Sport (02/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "temporada 2027 · IRONMAN no Brasil",
+    "numero": "7",
+    "unidade": "provas com data",
+    "manchete": "IRONMAN no Brasil em 2027: as datas que já saíram",
+    "dados": [
+      {"rotulo": "Abre: Curitiba", "valor": "21/3"},
+      {"rotulo": "IRONMAN Brasil", "valor": "13/6"},
+      {"rotulo": "Fecha: Floripa", "valor": "24/10"}
+    ]
+  },
+  "fato": "Os 70.3 de 2027: Curitiba (21/3), Brasília (18/4), Goiânia (18/7), Rio de Janeiro (8/8), São Paulo (19/9) e Florianópolis (24/10). O IRONMAN Brasil, em Florianópolis, é em 13/6.",
+  "numero": {
+    "valor": "13/6",
+    "legenda": "IRONMAN Brasil, em Jurerê Internacional (Florianópolis), a única prova de distância completa na lista da Unlimited Sports para 2027.",
+    "comparacao": [
+      {"rotulo": "IRONMAN (km)", "valor": 226},
+      {"rotulo": "IRONMAN 70.3 (km)", "valor": 113}
+    ]
+  },
+  "contexto": "Goiânia é estreia: natação em Senador Canedo e corrida no Autódromo Ayrton Senna. O 70.3 Sergipe ainda aparece como \"a confirmar\", e Fortaleza não tem data de 2027.",
+  "por_que_importa": "Em 2026, o 1º lote esgotou: US$ 950 no IRONMAN Brasil e US$ 650 nos 70.3 do Rio, de São Paulo e de Florianópolis. Com a data, dá para montar a temporada.",
+  "o_que_observar": "O site da Unlimited ainda não mostra abertura de inscrições nem preços de 2027. O 70.3 Rio de 2027 já classifica para o Mundial de 70.3 de 2028."
+}

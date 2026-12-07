@@ -1,0 +1,31 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "peito",
+  "fonte": "Tri Sport, Jornal Opção",
+  "fontes": ["Tri Sport (02/12/2026)", "Jornal Opção (03/12/2026)", "Brasil em Folhas (03/12/2026)"],
+  "capa": {
+    "prefixo": "IRONMAN 70.3 Goiânia · 18/07/2027",
+    "numero": "8h30",
+    "unidade": "de tempo limite",
+    "manchete": "70.3 Goiânia: os cortes e as vagas da estreia",
+    "dados": [
+      {"rotulo": "Vagas", "valor": "1.400"},
+      {"rotulo": "Mundial", "valor": "52"},
+      {"rotulo": "Previsão de abertura", "valor": "10/12"}
+    ]
+  },
+  "fato": "Segundo a Tri Sport, o 70.3 de Goiânia, em 18/7/2027, terá 1.400 vagas para amadores e 30 para a elite, e dará 52 vagas para o Mundial de 70.3, em Chattanooga.",
+  "numero": {
+    "valor": "1h10",
+    "legenda": "é o corte da natação de 1,9 km no lago da Emgopa, em Senador Canedo. A bike tem de terminar até 5h30 de prova; a chegada, até 8h30.",
+    "comparacao": [
+      {"rotulo": "Natação", "valor": 70},
+      {"rotulo": "Fim da bike", "valor": 330},
+      {"rotulo": "Chegada", "valor": 510}
+    ]
+  },
+  "contexto": "Ao Jornal Opção, Carlos Galvão, CEO da Unlimited Sports, disse que Goiânia ficou à frente de Salvador, Niterói e Foz do Iguaçu na escolha da nova etapa.",
+  "por_que_importa": "Segundo Galvão, as inscrições abrem em 10/12 e vão até acabarem as 1,4 mil vagas, limite definido por segurança. O preço ainda não foi divulgado.",
+  "o_que_observar": "A corrida de 21,1 km tem três voltas dentro do Autódromo Ayrton Senna, onde ficam a T2 e a chegada. Confira data e valor no site da Unlimited Sports."
+}

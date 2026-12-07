@@ -1,0 +1,33 @@
+{
+  "tipo": "resultado",
+  "editoria": "Resultado",
+  "estilo": "split",
+  "prova": "IRONMAN Western Australia · Busselton",
+  "data": "06/12/2026",
+  "manchete": "Geens ganha seu primeiro Ironman; Hollioake vence em casa",
+  "fonte": "PTO, Sportzhub, Triatlón Noticias",
+  "fontes": [
+    "Estatísticas PTO (06/12/2026)",
+    "Sportzhub (06/12/2026)",
+    "Triatlón Noticias (06/12/2026)"
+  ],
+  "categorias": [
+    {
+      "nome": "Pro masculino",
+      "podio": [
+        {"pos": "1", "atleta": "Jelle Geens", "pais": "BEL", "tempo": "7:33:09", "parciais": {"natacao": "46:30", "bike": "4:03:08", "corrida": "2:38:13"}},
+        {"pos": "2", "atleta": "Nick Thompson", "pais": "AUS", "tempo": "7:34:34"}
+      ],
+      "observacao": "Jackson Laundry (CAN) foi 3º, com a bike mais rápida do dia: 3:58:54."
+    },
+    {
+      "nome": "Pro feminino",
+      "podio": [
+        {"pos": "1", "atleta": "Regan Hollioake", "pais": "AUS", "tempo": "8:30:59", "parciais": {"natacao": "51:23", "bike": "4:26:29", "corrida": "3:06:13"}},
+        {"pos": "2", "atleta": "Leana Bissig", "pais": "SUI", "tempo": "8:36:13"},
+        {"pos": "3", "atleta": "Lisa Becharas", "pais": "USA", "tempo": "8:38:42"}
+      ],
+      "observacao": "Os dois campeões garantiram vaga para o Mundial de Kona, em 2027."
+    }
+  ]
+}

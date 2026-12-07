@@ -1,0 +1,56 @@
+{
+  "tipo": "noticia",
+  "editoria": "Resultados",
+  "estilo": "lava",
+  "fonte": "Slowtwitch, SWIMBIKERUN",
+  "fontes": [
+    "Slowtwitch (04/12/2026)",
+    "SWIMBIKERUN (01/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Final do T100 · Catar, sábado (12/12)",
+    "numero": "12º",
+    "unidade": "ou melhor",
+    "manchete": "O que Wilde precisa para ganhar o bi no T100",
+    "dados": [
+      {
+        "rotulo": "Wilde",
+        "valor": "105"
+      },
+      {
+        "rotulo": "Smith",
+        "valor": "63"
+      },
+      {
+        "rotulo": "Birtwhistle",
+        "valor": "59"
+      }
+    ]
+  },
+  "fato": "O neozelandês Hayden Wilde, campeão de 2025, chega à final masculina do T100, sábado (12/12), em Lusail, com 105 pontos e três vitórias na temporada.",
+  "numero": {
+    "valor": "42",
+    "legenda": "pontos separam Wilde do compatriota Kyle Smith, 2º colocado. Vencer a final vale 55 pontos; uma etapa normal vale 35.",
+    "comparacao": [
+      {
+        "rotulo": "Koolhaas",
+        "valor": 57
+      },
+      {
+        "rotulo": "Birtwhistle",
+        "valor": 59
+      },
+      {
+        "rotulo": "Smith",
+        "valor": 63
+      },
+      {
+        "rotulo": "Wilde",
+        "valor": 105
+      }
+    ]
+  },
+  "contexto": "Segundo o Slowtwitch, Smith só leva o título se vencer e Wilde terminar em 13º ou pior. O australiano Jake Birtwhistle precisa vencer com Wilde em 15º ou pior.",
+  "por_que_importa": "É a última vez que o título sai da soma de pontos. Em 2027, o campeão do T100 será quem vencer a final única no Catar.",
+  "o_que_observar": "A largada é às 13h05 no Catar, 7h05 em Brasília: 2 km de natação, 80 km de bike e 18 km de corrida. As mulheres correm na sexta (11/12), às 6h05."
+}

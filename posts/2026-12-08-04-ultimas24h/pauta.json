@@ -1,0 +1,55 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "08/12",
+  "itens": [
+    {
+      "titulo_curto": "T100: quem vencer no Catar é campeã",
+      "titulo": "Final do T100: Taylor-Brown e Derron decidem o título na sexta",
+      "resumo": "A britânica Georgia Taylor-Brown (96 pontos) e a suíça Julie Derron (90) largam na sexta (11/12), em Lusail. Quem vencer leva o título. No masculino, Hayden Wilde lidera com 105.",
+      "numero": "96 x 90",
+      "editoria": "Provas",
+      "fonte": "Tri Sport (08/12/2026), Slowtwitch (04/12/2026)"
+    },
+    {
+      "titulo_curto": "Mikelle Coelho vence o Patagonman",
+      "titulo": "Brasileira Mikelle Coelho vence o Patagonman, no Chile",
+      "resumo": "Ela fez 11:15:43 no domingo (06/12) e impediu o tri da britânica Caroline Livesey, que ficou a 9:11. A prova virou na corrida, segundo o Slowtwitch.",
+      "numero": "11:15:43",
+      "editoria": "Resultados",
+      "fonte": "Slowtwitch (07/12/2026)"
+    },
+    {
+      "titulo_curto": "Troféu Brasil fecha 2026 em Santos",
+      "titulo": "Troféu Brasil Triathlon fecha a temporada em Santos no domingo",
+      "resumo": "A 4ª etapa é no domingo (13/12), na Ponta da Praia, com distâncias olímpica e short. O circuito comemora 35 anos. Retirada de kit no sábado (12/12).",
+      "numero": "13/12",
+      "editoria": "Provas",
+      "fonte": "Portal R3 (08/12/2026)"
+    },
+    {
+      "titulo_curto": "Appleton perde a despedida por 15 s",
+      "titulo": "Appleton perde a última prova por 15 s; Menuci é 3º",
+      "resumo": "O espanhol Pello Osoro venceu o Patagonman em 9:10:54. Sam Appleton, na despedida da carreira, foi 2º. O brasileiro Thiago Menuci fechou o pódio, em 10:02:58.",
+      "numero": "15 s",
+      "editoria": "Resultados",
+      "fonte": "Slowtwitch (07/12/2026)"
+    },
+    {
+      "titulo_curto": "PTO contrata ex-executivo do IRONMAN",
+      "titulo": "PTO contrata ex-executivo do IRONMAN para o circuito de 2027",
+      "resumo": "O alemão Oliver Schiek, que comandou o IRONMAN na Alemanha, Áustria e Suíça, assume em 1º/1 as provas licenciadas do Triathlon World Tour, segundo o Triatlón Noticias.",
+      "numero": "",
+      "editoria": "Bastidores",
+      "fonte": "Triatlón Noticias (08/12/2026)"
+    },
+    {
+      "titulo_curto": "Aos 85 anos, recorde no Caribe",
+      "titulo": "Triatleta de 85 anos vira a mais velha a nadar de Nevis a St. Kitts",
+      "resumo": "A americana Peggy McDowell-Cramer nadou 4,1 km em 2:48:36, em 3/12, segundo a organização. Em 2026, foi campeã mundial da faixa 85-89 anos, em Pontevedra.",
+      "numero": "2:48:36",
+      "editoria": "Bastidores",
+      "fonte": "Triatlón Noticias (08/12/2026)"
+    }
+  ]
+}

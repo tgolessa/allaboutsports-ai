@@ -1,0 +1,26 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "peito",
+  "fonte": "Slowtwitch, Triathlon Magazine Canada",
+  "fontes": ["Slowtwitch (07/12/2026)", "Triathlon Magazine Canada (07/12/2026)", "TRI247 (06/12/2026)"],
+  "capa": {
+    "prefixo": "IRONMAN 70.3 La Quinta · EUA, 6/12",
+    "numero": "3:40:55",
+    "unidade": "",
+    "manchete": "Sam Long vira 'Samta' e vence o 70.3 La Quinta",
+    "dados": [
+      {"rotulo": "Long", "valor": "3:40:55"},
+      {"rotulo": "Klau", "valor": "3:42:29"},
+      {"rotulo": "Riele", "valor": "3:45:29"}
+    ]
+  },
+  "fato": "O americano Sam Long venceu o 70.3 La Quinta, na Califórnia, no domingo (6/12). Correu como 'Samta': nome na bike vermelha e 'ho ho ho' na roda de disco.",
+  "numero": {
+    "valor": "15º",
+    "legenda": "Posição de Long ao sair da água, 2:48 atrás do líder. Ele assumiu a ponta no km 36,6 da bike, segundo a Triathlon Magazine Canada."
+  },
+  "contexto": "Foi a 3ª vitória de Long em 70.3 no ano, segundo o Slowtwitch. O americano Ari Klau foi 2º, 1:34 atrás, e o canadense Lionel Sanders, 4º.",
+  "por_que_importa": "No feminino, a alemã Anna Buettner cruzou em 2º, em 4:08:18, mas foi desclassificada por erro de percurso, segundo o Slowtwitch.",
+  "o_que_observar": "A americana Lydia Russell venceu em 4:06:03, recorde do percurso. A canadense Amelie Kretz herdou o 2º lugar, com 4:11:46."
+}

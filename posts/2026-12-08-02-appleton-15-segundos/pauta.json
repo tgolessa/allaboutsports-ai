@@ -1,0 +1,26 @@
+{
+  "tipo": "noticia",
+  "editoria": "Resultados",
+  "estilo": "split",
+  "fonte": "Slowtwitch, ABC News",
+  "fontes": ["Slowtwitch (07/12/2026)", "ABC News (05/12/2026)"],
+  "capa": {
+    "prefixo": "Patagonman · Chile, domingo, 6/12",
+    "numero": "15",
+    "unidade": "segundos",
+    "manchete": "Appleton perde a última prova da carreira por 15 segundos",
+    "dados": [
+      {"rotulo": "Osoro", "valor": "9:10:54"},
+      {"rotulo": "Appleton", "valor": "9:11:09"},
+      {"rotulo": "Menuci", "valor": "10:02:58"}
+    ]
+  },
+  "fato": "O espanhol Pello Osoro venceu o Patagonman no domingo (6/12) em 9:10:54. O australiano Sam Appleton, na despedida da carreira, foi 2º, 15 segundos atrás.",
+  "numero": {
+    "valor": "9:17",
+    "legenda": "Diferença na corrida: Osoro fez 3:27:30 e Appleton, 3:36:47, segundo os parciais do Slowtwitch."
+  },
+  "contexto": "Appleton saiu da água à frente, com 49:00 contra 57:51 de Osoro, e também pedalou mais rápido: 4:39:28 contra 4:41:53.",
+  "por_que_importa": "Era a última prova de Appleton, dono de 19 vitórias em meio Ironman. Antes da largada, ele disse à ABC que não perderia o sono pelo resultado.",
+  "o_que_observar": "O brasileiro Thiago Menuci fechou o pódio, em 10:02:58. No feminino, a brasileira Mikelle Coelho venceu em 11:15:43 e impediu o tri de Caroline Livesey."
+}

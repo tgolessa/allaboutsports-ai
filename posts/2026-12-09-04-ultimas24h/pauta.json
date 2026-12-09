@@ -1,0 +1,47 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "lava",
+  "data": "09/12",
+  "itens": [
+    {
+      "titulo_curto": "T100 decide os títulos no Catar",
+      "titulo": "Final do T100 começa na sexta em Lusail, no Catar",
+      "resumo": "Georgia Taylor-Brown (96 pontos) e Julie Derron (90) decidem o título na sexta (11/12), às 6h05 de Brasília. Hayden Wilde (105) corre no sábado e precisa ser 12º.",
+      "numero": "96 x 90",
+      "editoria": "Provas",
+      "fonte": "endurance.biz (09/12/2026), Slowtwitch (04/12/2026)"
+    },
+    {
+      "titulo_curto": "Laidlow paga 23 mil euros do bolso",
+      "titulo": "Sem prêmio em Kona, Sam Laidlow banca 23 jovens atletas",
+      "resumo": "O francês prometeu doar o prêmio de Kona a jovens atletas. Abandonou na maratona, ficou sem prêmio e cumpriu a promessa: 1.000 euros para cada um de 23 jovens.",
+      "numero": "23 mil €",
+      "editoria": "Bastidores",
+      "fonte": "Tri Today (09/12/2026)"
+    },
+    {
+      "titulo_curto": "Caiobá abre ao público geral amanhã",
+      "titulo": "Sesc Triathlon Caiobá abre inscrições ao público nesta quinta",
+      "resumo": "A partir das 9h de quinta (10/12), no site do Sesc Paraná. São 1.500 vagas para a prova de 7 de março de 2027, em Matinhos (PR), a partir de R$ 280.",
+      "numero": "1.500",
+      "editoria": "Inscrições",
+      "fonte": "Sesc Paraná, via Revista Empreende (02/12/2026)"
+    },
+    {
+      "titulo_curto": "Lahna cruza os EUA em documentário",
+      "titulo": "Documentário mostra Mohamed Lahna cruzando os EUA em triathlon",
+      "resumo": "Prata na Paralimpíada de Paris 2024, o paratriatleta nadou 45,9 km em Manhattan, pedalou 4.828 km até Las Vegas e correu 837 km até Los Angeles. Estreou hoje no YouTube da World Triathlon.",
+      "numero": "50 dias",
+      "editoria": "Bastidores",
+      "fonte": "World Triathlon (09/12/2026)"
+    },
+    {
+      "titulo_curto": "Best Bike Split ganha app e modo rolo",
+      "titulo": "Best Bike Split lança app de iPhone e modo rolo",
+      "resumo": "A plataforma de plano de potência para a bike da prova agora deixa pedalar no rolo o percurso da sua prova. Parte das novidades exige assinatura Premium.",
+      "numero": "",
+      "editoria": "Treino",
+      "fonte": "Best Bike Split, via Endurance Sportswire (08/12/2026)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "Best Bike Split, via Endurance Sportswire",
+  "fontes": [
+    "Best Bike Split, via Endurance Sportswire (08/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Equipamento · anúncio de 7/12",
+    "numero": "150 mil",
+    "unidade": "usuários",
+    "manchete": "Best Bike Split ganha app de iPhone e modo rolo",
+    "dados": [
+      {
+        "rotulo": "App iPhone",
+        "valor": "grátis"
+      },
+      {
+        "rotulo": "Percursos",
+        "valor": "GPX/FIT"
+      },
+      {
+        "rotulo": "Rolo",
+        "valor": "ERG"
+      }
+    ]
+  },
+  "fato": "A plataforma que monta plano de potência para a bike da prova, usada por mais de 150 mil atletas e técnicos segundo a empresa, anunciou app para iPhone e modo rolo.",
+  "numero": {
+    "valor": "6",
+    "legenda": "campos de dados do plano de prova na tela do Karoo, da Hammerhead, com o novo app, entre eles a meta de potência do trecho."
+  },
+  "contexto": "No Course Builder, você desenha o percurso no mapa ou importa GPX e FIT. O modo rolo funciona no Chrome ou no Edge, no computador e no Android.",
+  "por_que_importa": "Dá para pedalar no rolo o percurso da sua prova trecho a trecho, com inclinação e vento, e testar o plano de potência antes do dia.",
+  "o_que_observar": "Parte das novidades exige assinatura Premium, como o assistente de IA e o piso por trecho. A empresa não divulgou preços no anúncio."
+}

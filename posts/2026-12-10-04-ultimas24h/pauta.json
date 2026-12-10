@@ -1,0 +1,47 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "peito",
+  "data": "10/12",
+  "itens": [
+    {
+      "titulo_curto": "Campeã do T100 sai amanhã às 6h05",
+      "titulo": "Taylor-Brown ou Derron: o título do T100 sai amanhã",
+      "resumo": "A britânica (96 pontos) e a suíça (90) decidem o título em Lusail, no Catar, às 6h05 de Brasília. Jonny Brownlee aposta no lado \"implacável\" de Taylor-Brown.",
+      "numero": "96 x 90",
+      "editoria": "Provas",
+      "fonte": "TRI247 (10/12/2026)"
+    },
+    {
+      "titulo_curto": "Troféu Brasil fecha 2026 em Santos",
+      "titulo": "Final do Troféu Brasil de Triathlon é domingo em Santos",
+      "resumo": "A 4ª e última etapa da 35ª edição larga às 7h de domingo (13/12), na praia da Aparecida, com provas olímpica e short. Ruas bloqueadas das 2h às 14h.",
+      "numero": "13/12",
+      "editoria": "Provas",
+      "fonte": "Prefeitura de Santos (10/12/2026)"
+    },
+    {
+      "titulo_curto": "Horseau se aposenta: corpo cansado",
+      "titulo": "Campeão do IRONMAN Cozumel, Arthur Horseau se aposenta",
+      "resumo": "O francês, vencedor do IRONMAN Lanzarote 2023 e de Cozumel 2025, encerra a carreira pro: diz que o corpo está cansado. Vai treinar atletas ao lado de Richard Laidlow.",
+      "numero": "",
+      "editoria": "Bastidores",
+      "fonte": "TRI247 (09/12/2026), Tri Today (10/12/2026)"
+    },
+    {
+      "titulo_curto": "Blue Long terá 2 etapas em 2027",
+      "titulo": "Blue Long Distance terá duas etapas em Pirassununga",
+      "resumo": "Na Academia da Força Aérea (SP), com bike na pista de voo: 4 de abril e 24 de outubro. A 1ª etapa vale pelo Brasileiro de Triathlon Long. Inscrições abertas.",
+      "numero": "04/04",
+      "editoria": "Inscrições",
+      "fonte": "Tri Sport (09/12/2026)"
+    },
+    {
+      "titulo_curto": "Derron sonha mesmo é com Kona",
+      "titulo": "Julie Derron diz que Kona é a prova que mais quer vencer",
+      "resumo": "A suíça, prata olímpica em Paris 2024, foi 3ª na estreia em Kona, em outubro, mesmo com 3 minutos de punição por vácuo. Sobre Los Angeles 2028, ainda não decidiu.",
+      "numero": "3ª",
+      "editoria": "Bastidores",
+      "fonte": "TRI247 (08/12/2026)"
+    }
+  ]
+}

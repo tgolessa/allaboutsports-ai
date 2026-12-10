@@ -1,0 +1,28 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "TRI247",
+  "fontes": [
+    "TRI247 (08/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Julie Derron · Suíça",
+    "numero": "3ª",
+    "unidade": "em Kona na estreia",
+    "manchete": "Derron disputa o título do T100, mas sonha com Kona",
+    "dados": [
+      {"rotulo": "Paris 2024", "valor": "Prata"},
+      {"rotulo": "Mundial 70.3", "valor": "2ª"},
+      {"rotulo": "Kona 2026", "valor": "3ª"}
+    ]
+  },
+  "fato": "A suíça Julie Derron disputa nesta sexta (11/12) o título do T100, no Catar. Ao TRI247, disse que a prova que mais quer vencer é Kona.",
+  "numero": {
+    "valor": "3 min",
+    "legenda": "de punição por vácuo na bike em Kona. Mesmo assim, Derron começou a maratona em 8º e terminou em 3º na estreia no Mundial de Ironman."
+  },
+  "contexto": "Prata olímpica em Paris 2024, atrás da francesa Cassandre Beaugrand, ela foi vice no Mundial de 70.3, em Nice, um mês antes de Kona.",
+  "por_que_importa": "Em 2026, Derron venceu a etapa do T100 em Vancouver, foi 2ª no Mundial de 70.3 e 3ª em Kona: pódio em três distâncias na mesma temporada.",
+  "o_que_observar": "Sobre os Jogos de Los Angeles 2028, ela diz que ainda não decidiu e só vai pensar nisso no fim da temporada. A final do T100 larga às 6h05 de Brasília."
+}

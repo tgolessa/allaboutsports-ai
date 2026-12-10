@@ -1,0 +1,35 @@
+{
+  "tipo": "noticia",
+  "editoria": "Resultados",
+  "estilo": "split",
+  "fonte": "TRI247, Slowtwitch, 220 Triathlon",
+  "fontes": [
+    "TRI247 (08/12/2026)",
+    "Slowtwitch (04/12/2026)",
+    "220 Triathlon (01/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Final do T100 · Catar, sexta (11/12)",
+    "numero": "6h05",
+    "unidade": "de Brasília",
+    "manchete": "Taylor-Brown ou Derron: o título do T100 sai amanhã",
+    "dados": [
+      {"rotulo": "Taylor-Brown", "valor": "96"},
+      {"rotulo": "Derron", "valor": "90"},
+      {"rotulo": "Van der Kaay", "valor": "63"}
+    ]
+  },
+  "fato": "A final feminina do T100 é nesta sexta (11/12), em Lusail, no Catar. A britânica Georgia Taylor-Brown lidera com 96 pontos; a suíça Julie Derron tem 90.",
+  "numero": {
+    "valor": "US$ 150 mil",
+    "legenda": "para quem vencer a final e levar o título: US$ 50 mil pela prova e US$ 100 mil de bônus da temporada, segundo o TRI247.",
+    "comparacao": [
+      {"rotulo": "Vitória na final", "valor": 50},
+      {"rotulo": "Título da temporada", "valor": 100},
+      {"rotulo": "Os dois", "valor": 150}
+    ]
+  },
+  "contexto": "Se Taylor-Brown ou Derron vencer, é campeã. A vitória vale 55 pontos, o 2º lugar 46 e o 3º 41. Com Derron em 2º e a britânica em 3º, dá Taylor-Brown por 137 a 136.",
+  "por_que_importa": "A atual campeã, a britânica Kate Waugh, também larga. Em 2025, ela venceu em Lusail 20 segundos à frente de Taylor-Brown. Derron chegou cerca de um minuto atrás.",
+  "o_que_observar": "São 2 km de natação no mar, em duas voltas, 80 km de bike plana em quatro voltas e 18 km de corrida em três. Transmissão grátis no TriathlonLive.io."
+}

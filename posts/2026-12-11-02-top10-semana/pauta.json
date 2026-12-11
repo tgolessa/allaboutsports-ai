@@ -1,0 +1,18 @@
+{
+  "tipo": "semanal",
+  "estilo": "raia",
+  "semana": 50,
+  "periodo": "7–11 DEZ 2026",
+  "noticias": [
+    {"titulo_curto": "Geens e Hollioake vencem em Busselton", "titulo": "Geens ganha seu 1º Ironman; Hollioake vence em casa", "resumo": "No IRONMAN Western Australia (6/12), o belga Jelle Geens fez 7:33:09 e a australiana Regan Hollioake, 8:30:59. Os dois vão a Kona em 2027.", "numero": "7:33:09", "editoria": "Resultados", "fonte": "PTO, Slowtwitch"},
+    {"titulo_curto": "Mikelle Coelho vence o Patagonman", "titulo": "Brasileira Mikelle Coelho vence o Patagonman, no Chile", "resumo": "No domingo (6/12), ela fez 11:15:43 no triathlon extremo da Patagônia chilena e impediu o tri da britânica Caroline Livesey.", "numero": "11:15:43", "editoria": "Resultados", "fonte": "Slowtwitch"},
+    {"titulo_curto": "Appleton perde a despedida por 15 s", "titulo": "Appleton perde a última prova da carreira por 15 segundos", "resumo": "O espanhol Pello Osoro venceu o Patagonman em 9:10:54. Sam Appleton foi 2º, e o brasileiro Thiago Menuci fechou o pódio, em 10:02:58.", "numero": "15 s", "editoria": "Resultados", "fonte": "Slowtwitch"},
+    {"titulo_curto": "Long e Russell vencem em La Quinta", "titulo": "Sam Long vence de 'Samta'; Lydia Russell bate recorde", "resumo": "No 70.3 La Quinta (6/12), o americano correu como 'Samta' e fez 3:40:55. A americana Lydia Russell venceu em 4:06:03, recorde do percurso.", "numero": "3:40:55", "editoria": "Resultados", "fonte": "Slowtwitch, Triathlon Magazine Canada"},
+    {"titulo_curto": "70.3 Goiânia abre inscrições dia 16", "titulo": "IRONMAN 70.3 Goiânia abre inscrições em 16 de dezembro", "resumo": "Segundo a Unlimited Sports, há pré-venda em 15/12 para clientes Nubank Ultravioleta e abertura geral em 16/12. A estreia é em 18/7/2027.", "numero": "16/12", "editoria": "Inscrições", "fonte": "Unlimited Sports"},
+    {"titulo_curto": "Wilde precisa de 12º no T100", "titulo": "Final do T100: Wilde garante o bi com 12º ou melhor", "resumo": "O neozelandês chega à final de Lusail, no sábado (12/12), com 105 pontos, 42 à frente de Kyle Smith. Largada às 7h05 de Brasília.", "numero": "12º", "editoria": "Provas", "fonte": "Slowtwitch, TRI247"},
+    {"titulo_curto": "Caiobá abre ao público geral", "titulo": "Sesc Triathlon Caiobá abriu inscrições ao público na quinta", "resumo": "Na quinta (10/12), a inscrição abriu a todos no site do Sesc Paraná. São 1.500 vagas para 7/3/2027, em Matinhos (PR), a partir de R$ 280.", "numero": "1.500", "editoria": "Inscrições", "fonte": "Sesc Paraná, via Revista Empreende"},
+    {"titulo_curto": "Blue Long terá 2 etapas em 2027", "titulo": "Blue Long Distance terá duas etapas em Pirassununga", "resumo": "Na Academia da Força Aérea (SP), com bike na pista de voo, em 4/4 e 24/10/2027. A 1ª etapa vale pelo Brasileiro de Triathlon Long.", "numero": "4/4", "editoria": "Provas", "fonte": "Tri Sport"},
+    {"titulo_curto": "Horseau se aposenta aos 33", "titulo": "Campeão em Lanzarote e Cozumel, Arthur Horseau se aposenta", "resumo": "O francês de 33 anos diz que o corpo está cansado e que não perdeu o amor pelo esporte. Vai treinar atletas ao lado de Richard Laidlow.", "numero": "33", "editoria": "Bastidores", "fonte": "TRI247"},
+    {"titulo_curto": "Best Bike Split ganha app e rolo", "titulo": "Best Bike Split lança app de iPhone e modo rolo", "resumo": "A plataforma de plano de potência para a bike agora deixa pedalar no rolo o percurso da sua prova. Parte das novidades exige assinatura Premium.", "numero": "", "editoria": "Treino", "fonte": "Best Bike Split"}
+  ]
+}

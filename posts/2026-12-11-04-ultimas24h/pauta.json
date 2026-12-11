@@ -1,0 +1,55 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "lava",
+  "data": "11/12",
+  "itens": [
+    {
+      "titulo_curto": "Derron vence no Catar e leva o T100",
+      "titulo": "Julie Derron vence a final no Catar e é campeã do T100",
+      "resumo": "A suíça fez 3:18:04 em Lusail, 1:57 à frente da alemã Caroline Pohle, e fechou com 145 pontos. Leva US$ 150 mil: 50 mil pela prova e 100 mil pelo título.",
+      "numero": "3:18:04",
+      "editoria": "Resultados",
+      "fonte": "TRI247 (11/12/2026)"
+    },
+    {
+      "titulo_curto": "Wilde precisa de 12º amanhã no Catar",
+      "titulo": "Final masculina do T100: Wilde é campeão com 12º ou melhor",
+      "resumo": "O neozelandês tem 105 pontos, 42 à frente de Kyle Smith. A largada em Lusail é amanhã (12/12), às 7h05 de Brasília, com transmissão grátis no TriathlonLive.",
+      "numero": "12º",
+      "editoria": "Provas",
+      "fonte": "TRI247 (09/12/2026)"
+    },
+    {
+      "titulo_curto": "Taylor-Brown é 6ª e fica com o vice",
+      "titulo": "Taylor-Brown chega líder, é 6ª e termina vice do T100",
+      "resumo": "A britânica largou com 6 pontos de vantagem e fez 3:22:46. Disse que foi o que o corpo conseguiu dar no dia e que precisa voltar no ano que vem.",
+      "numero": "6ª",
+      "editoria": "Bastidores",
+      "fonte": "TRI247 (11/12/2026)"
+    },
+    {
+      "titulo_curto": "Fila vende 77% mais no Ironman Brasil",
+      "titulo": "Fila vende 77% mais nas provas do circuito Ironman Brasil",
+      "resumo": "Segundo a Máquina do Esporte, a alta compara as seis etapas que estavam nos calendários de 2025 e 2026 e superou a meta em 10%. Em Florianópolis, foram 84%.",
+      "numero": "77%",
+      "editoria": "Bastidores",
+      "fonte": "Máquina do Esporte (11/12/2026)"
+    },
+    {
+      "titulo_curto": "Troféu Brasil fecha 2026 domingo",
+      "titulo": "Última etapa do Troféu Brasil é domingo (13/12), em Santos",
+      "resumo": "A 4ª etapa da 35ª edição é na orla, entre os canais 5 e 6. O short larga a partir das 7h e o olímpico, às 8h22. Kit no sábado, no Clube Sírio-Libanês.",
+      "numero": "13/12",
+      "editoria": "Provas",
+      "fonte": "Portal R3 (08/12/2026)"
+    },
+    {
+      "titulo_curto": "70.3 Goiânia abre inscrições quarta",
+      "titulo": "70.3 Goiânia abre inscrições ao público na quarta (16/12)",
+      "resumo": "Segundo a Unlimited Sports, na terça (15/12) há pré-venda só para clientes Nubank Ultravioleta. A prova estreia em 18 de julho de 2027.",
+      "numero": "16/12",
+      "editoria": "Inscrições",
+      "fonte": "Unlimited Sports (10/12/2026)"
+    }
+  ]
+}

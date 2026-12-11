@@ -1,0 +1,30 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "peito",
+  "fonte": "Portal R3, Costa Norte",
+  "fontes": ["Portal R3 (08/12/2026)", "Costa Norte (17/11/2026)", "Turismo Santos (calendário 2026)"],
+  "capa": {
+    "prefixo": "Troféu Brasil de Triathlon · Santos, domingo, 13/12",
+    "numero": "35",
+    "unidade": "anos de circuito",
+    "manchete": "Troféu Brasil fecha a temporada domingo, em Santos",
+    "dados": [
+      {"rotulo": "Short", "valor": "7h"},
+      {"rotulo": "Olímpico", "valor": "8h22"},
+      {"rotulo": "Etapa", "valor": "4ª de 4"}
+    ]
+  },
+  "fato": "A 4ª e última etapa do 35º Troféu Brasil de Triathlon é no domingo (13/12), na orla de Santos, na Av. Bartholomeu de Gusmão, entre os canais 5 e 6.",
+  "numero": {
+    "valor": "8h22",
+    "legenda": "é a largada do olímpico (1,5 km, 40 km e 10 km). O short (750 m, 20 km e 5 km) larga a partir das 7h.",
+    "comparacao": [
+      {"rotulo": "Short (km)", "valor": 25.75},
+      {"rotulo": "Olímpico (km)", "valor": 51.5}
+    ]
+  },
+  "contexto": "Na categoria profissional, a etapa decide o título geral do circuito, com premiação em dinheiro. Há também revezamento, em duplas ou trios, e categoria militar.",
+  "por_que_importa": "A retirada de kit é no sábado (12/12), das 10h às 19h, no Clube Sírio-Libanês, na Av. Ana Costa, 473, 2º andar.",
+  "o_que_observar": "As etapas anteriores foram em abril, junho e setembro. Em 2027, o Sesc Triathlon Caiobá (7/3) e o 70.3 Curitiba (21/3) já têm data."
+}

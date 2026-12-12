@@ -1,0 +1,55 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "lava",
+  "data": "12/12",
+  "itens": [
+    {
+      "titulo_curto": "Wilde vence no Catar e é bi do T100",
+      "titulo": "Hayden Wilde vence a final no Catar e é bicampeão do T100",
+      "resumo": "O neozelandês fez 2:57:04 em Lusail, 1:33 à frente do compatriota Kyle Smith, e fechou a temporada com 160 pontos. Smith termina vice, com 109.",
+      "numero": "2:57:04",
+      "editoria": "Resultados",
+      "fonte": "TRI247 (12/12/2026)"
+    },
+    {
+      "titulo_curto": "Priester faz a corrida recorde do T100",
+      "titulo": "Priester faz a corrida mais rápida da história do T100",
+      "resumo": "O alemão Lasse Nygaard Priester correu os 18 km em 54:16, a corrida mais rápida da história da liga, e terminou a final em 3º, com 3:00:12.",
+      "numero": "54:16",
+      "editoria": "Resultados",
+      "fonte": "TRI247 (12/12/2026)"
+    },
+    {
+      "titulo_curto": "Holm e Neubert vencem o 70.3 Bahrain",
+      "titulo": "Holm e Neubert vencem a 10ª edição do 70.3 Bahrain",
+      "resumo": "O dinamarquês Emil Holm venceu em 3:43:47. A alemã Tanja Neubert fez 4:11:31, mais de 13 minutos à frente da segunda, e levou seu primeiro título de 70.3.",
+      "numero": "3:43:47",
+      "editoria": "Resultados",
+      "fonte": "News of Bahrain (12/12/2026)"
+    },
+    {
+      "titulo_curto": "Derron leva o T100 feminino",
+      "titulo": "Julie Derron vence a final feminina e é campeã do T100",
+      "resumo": "Na véspera, a suíça fez 3:18:04 em Lusail, 1:57 à frente da alemã Caroline Pohle, e fechou com 145 pontos. Leva US$ 150 mil no total.",
+      "numero": "3:18:04",
+      "editoria": "Resultados",
+      "fonte": "TRI247 (11/12/2026)"
+    },
+    {
+      "titulo_curto": "Brasileiro faz Ironman em 6 continentes",
+      "titulo": "Brasileiro de 23 anos entra para o Guinness com Ironman",
+      "resumo": "Giovanni Junqueira Garotti, de Campinas (SP), somou 65:19:56 em Ironmans nos seis continentes, o menor tempo masculino. Fechou a série em Florianópolis.",
+      "numero": "65:19:56",
+      "editoria": "Bastidores",
+      "fonte": "Guinness World Records (07/12/2026)"
+    },
+    {
+      "titulo_curto": "Troféu Brasil fecha 2026 amanhã",
+      "titulo": "Final do Troféu Brasil de Triathlon é amanhã, em Santos",
+      "resumo": "A 4ª e última etapa da 35ª edição tem olímpico e short, com largadas a partir das 7h na orla. A retirada de kits vai até 19h de hoje.",
+      "numero": "13/12",
+      "editoria": "Provas",
+      "fonte": "Prefeitura de Santos (10/12/2026)"
+    }
+  ]
+}

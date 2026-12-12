@@ -1,0 +1,74 @@
+{
+  "tipo": "resultado",
+  "editoria": "Resultado",
+  "estilo": "split",
+  "prova": "T100 · Final feminina · Lusail (Catar)",
+  "data": "11/12/2026",
+  "manchete": "Derron vence a final no Catar e é campeã do T100",
+  "fonte": "TRI247, World Triathlon",
+  "fontes": [
+    "TRI247 (11/12/2026)",
+    "World Triathlon (11/12/2026)"
+  ],
+  "categorias": [
+    {
+      "nome": "Pro feminino",
+      "podio": [
+        {
+          "pos": "1",
+          "atleta": "Julie Derron",
+          "pais": "SUI",
+          "tempo": "3:18:04",
+          "parciais": {
+            "natacao": "26:19",
+            "bike": "1:46:43",
+            "corrida": "1:02:24"
+          }
+        },
+        {
+          "pos": "2",
+          "atleta": "Caroline Pohle",
+          "pais": "GER",
+          "tempo": "3:20:01"
+        },
+        {
+          "pos": "3",
+          "atleta": "Imogen Simmonds",
+          "pais": "SUI",
+          "tempo": "3:20:26"
+        },
+        {
+          "pos": "4",
+          "atleta": "Sara Pérez Sala",
+          "pais": "ESP",
+          "tempo": "3:21:14"
+        },
+        {
+          "pos": "5",
+          "atleta": "Kate Waugh",
+          "pais": "GBR",
+          "tempo": "3:22:17"
+        },
+        {
+          "pos": "6",
+          "atleta": "Georgia Taylor-Brown",
+          "pais": "GBR",
+          "tempo": "3:22:46"
+        },
+        {
+          "pos": "7",
+          "atleta": "Nicole van der Kaay",
+          "pais": "NZL",
+          "tempo": "3:23:19"
+        },
+        {
+          "pos": "8",
+          "atleta": "Jess Fullagar",
+          "pais": "GBR",
+          "tempo": "3:23:49"
+        }
+      ],
+      "observacao": "Derron fecha a temporada com 145 pontos; Taylor-Brown é vice, com 126."
+    }
+  ]
+}

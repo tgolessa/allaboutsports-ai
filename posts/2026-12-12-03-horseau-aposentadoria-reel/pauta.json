@@ -1,0 +1,27 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "raia",
+  "fonte": "TRI247",
+  "fontes": ["TRI247 (09/12/2026)"],
+  "capa": {
+    "prefixo": "Arthur Horseau · França · 33 anos",
+    "numero": "33",
+    "unidade": "anos",
+    "manchete": "Horseau se aposenta: \"Hoje, meu corpo está cansado\"",
+    "dados": [
+      {"rotulo": "Lanzarote", "valor": "2023"},
+      {"rotulo": "Embrunman", "valor": "2023"},
+      {"rotulo": "Cozumel", "valor": "2025"}
+    ]
+  },
+  "fato": "O francês Arthur Horseau, 33 anos, anunciou a aposentadoria. Disse que ficou cada vez mais difícil treinar com regularidade no nível que achava necessário.",
+  "numero": {
+    "valor": "7:48:18",
+    "legenda": "foi o tempo da última vitória, no IRONMAN Cozumel, em novembro de 2025, na volta depois de mais de um ano sem correr.",
+    "comparacao": []
+  },
+  "contexto": "Venceu o IRONMAN Lanzarote e o Embrunman em 2023 e foi 6º no Mundial de Nice. Um problema nas costas o tirou de quase toda a temporada de 2025.",
+  "por_que_importa": "Em 2026, abandonou Lanzarote e Challenge Roth. Diz que não perdeu o amor pelo esporte: só sentiu que era a hora de começar um novo capítulo.",
+  "o_que_observar": "Amigo e parceiro de treino de Sam Laidlow, ele vai trabalhar como técnico com Richard Laidlow, no Team Laidlow."
+}

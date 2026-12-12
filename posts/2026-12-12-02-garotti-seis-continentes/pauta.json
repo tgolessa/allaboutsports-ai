@@ -1,0 +1,30 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "peito",
+  "fonte": "Guinness World Records",
+  "fontes": ["Guinness World Records (07/12/2026)"],
+  "capa": {
+    "prefixo": "Guinness World Records · recorde masculino",
+    "numero": "6",
+    "unidade": "continentes",
+    "manchete": "Brasileiro de 23 anos faz Ironman em seis continentes",
+    "dados": [
+      {"rotulo": "Tempo somado", "valor": "65:19:56"},
+      {"rotulo": "Recorde anterior", "valor": "69:27:24"},
+      {"rotulo": "Km somados", "valor": "1.357,6"}
+    ]
+  },
+  "fato": "Giovanni Junqueira Garotti, 23 anos, estudante de Campinas (SP), entrou para o Guinness com o menor tempo somado em Ironmans nos seis continentes: 65:19:56.",
+  "numero": {
+    "valor": "4:07:28",
+    "legenda": "a menos que o recorde anterior, do canadense Hayden Canavan: 69:27:24, em 2025.",
+    "comparacao": [
+      {"rotulo": "Garotti (h)", "valor": 65.33},
+      {"rotulo": "Canavan (h)", "valor": 69.46}
+    ]
+  },
+  "contexto": "Começou na Espanha, em 14/7/2024, e passou por EUA (Califórnia), Malásia, Nova Zelândia e África do Sul. Fechou no IRONMAN Brasil, em Florianópolis, em 31 de maio.",
+  "por_que_importa": "Ironman é 3,8 km de natação, 180 km de bike e 42,2 km de corrida. Somadas as seis provas, foram 1.357,6 km, perto de 10h53 por prova, em média.",
+  "o_que_observar": "Ele dedicou o recorde à mãe. Em outubro, ainda correu o Mundial em Kona, seu sétimo Ironman, que fica fora da conta do recorde."
+}

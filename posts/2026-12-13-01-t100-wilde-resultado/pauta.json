@@ -1,0 +1,30 @@
+{
+  "tipo": "resultado",
+  "editoria": "Resultado",
+  "estilo": "split",
+  "prova": "T100 · Final masculina · Lusail (Catar)",
+  "data": "12/12/2026",
+  "manchete": "Wilde vence no Catar e é bicampeão do T100",
+  "fonte": "TRI247, Triathlon Today",
+  "fontes": [
+    "TRI247 (12/12/2026)",
+    "Triathlon Today (12/12/2026)"
+  ],
+  "categorias": [
+    {
+      "nome": "Pro masculino",
+      "podio": [
+        {"pos": "1", "atleta": "Hayden Wilde", "pais": "NZL", "tempo": "2:57:04",
+         "parciais": {"natacao": "24:48", "bike": "1:33:06", "corrida": "56:40"}},
+        {"pos": "2", "atleta": "Kyle Smith", "pais": "NZL", "tempo": "2:58:37"},
+        {"pos": "3", "atleta": "Lasse Nygaard Priester", "pais": "GER", "tempo": "3:00:12"},
+        {"pos": "4", "atleta": "Rico Bogen", "pais": "GER", "tempo": "3:01:02"},
+        {"pos": "5", "atleta": "Mika Noodt", "pais": "GER", "tempo": "3:01:38"},
+        {"pos": "6", "atleta": "Henry Räppo", "pais": "EST", "tempo": "3:02:38"},
+        {"pos": "7", "atleta": "Menno Koolhaas", "pais": "NED", "tempo": "3:04:24"},
+        {"pos": "8", "atleta": "Gregor Payet", "pais": "LUX", "tempo": "3:05:07"}
+      ],
+      "observacao": "Wilde fecha a temporada com 160 pontos; Smith é vice, com 109, e Bogen, 3º, com 92."
+    }
+  ]
+}

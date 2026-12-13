@@ -1,0 +1,27 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "TRI247",
+  "fontes": ["TRI247 (12/12/2026)"],
+  "capa": {
+    "prefixo": "Hayden Wilde · Nova Zelândia · bicampeão do T100",
+    "numero": "LA 2028",
+    "unidade": "",
+    "manchete": "Wilde troca o foco do T100 pelos Jogos de LA",
+    "dados": [
+      {"rotulo": "Tóquio 2020", "valor": "Bronze"},
+      {"rotulo": "Paris 2024", "valor": "Prata"},
+      {"rotulo": "T100", "valor": "2 títulos"}
+    ]
+  },
+  "fato": "Depois do bi no Catar, Hayden Wilde disse ao TRI247 que o foco agora são os Jogos de Los Angeles e que vai mudar a cabeça para a série T50.",
+  "numero": {
+    "valor": "4",
+    "legenda": "vitórias no T100 em 2026: Singapura, Riviera Francesa, Dubai e a final no Catar. A única derrota foi em San Francisco.",
+    "comparacao": []
+  },
+  "contexto": "T50 é o novo nome do Mundial de triathlon olímpico (WTCS) no Triathlon World Tour, que estreia em 2027. Wilde tem bronze em Tóquio e prata em Paris.",
+  "por_que_importa": "O dono da distância de 100 km vai priorizar a distância curta. Ele ainda quer fazer \"algumas provas do T100\" no ano, mas não disse quantas.",
+  "o_que_observar": "Em setembro, ele também venceu o Mundial de 70.3. O calendário de 2027 tem um T50 Cup no Rio de Janeiro, em 14 e 15 de agosto."
+}

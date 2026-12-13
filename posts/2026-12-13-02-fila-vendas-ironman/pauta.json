@@ -1,0 +1,52 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "peito",
+  "fonte": "Máquina do Esporte",
+  "fontes": [
+    "Máquina do Esporte (11/12/2026)",
+    "Máquina do Esporte (02/03/2026)"
+  ],
+  "capa": {
+    "prefixo": "Circuito IRONMAN Brasil · balanço de 2026",
+    "numero": "77%",
+    "unidade": "a mais em vendas",
+    "manchete": "Fila vende 77% mais nas provas do IRONMAN Brasil",
+    "dados": [
+      {
+        "rotulo": "Florianópolis",
+        "valor": "+84%"
+      },
+      {
+        "rotulo": "70.3 Brasília",
+        "valor": "+82%"
+      },
+      {
+        "rotulo": "Acima da meta",
+        "valor": "10%"
+      }
+    ]
+  },
+  "fato": "Segundo a Máquina do Esporte, as vendas da Fila nas provas do IRONMAN Brasil cresceram 77% em 2026. A conta usa as seis etapas dos calendários de 2025 e 2026.",
+  "numero": {
+    "valor": "+84%",
+    "legenda": "foi a alta no IRONMAN Brasil, em Florianópolis, a maior entre as etapas citadas. No 70.3 Brasília, 82%.",
+    "comparacao": [
+      {
+        "rotulo": "Circuito",
+        "valor": 77
+      },
+      {
+        "rotulo": "70.3 Brasília",
+        "valor": 82
+      },
+      {
+        "rotulo": "Florianópolis",
+        "valor": 84
+      }
+    ]
+  },
+  "contexto": "A marca entrou no circuito em 2024, em só duas provas (Rio e São Paulo). Em 2026 virou o tênis oficial, presente nas sete etapas realizadas no país.",
+  "por_que_importa": "Mostra o peso da feira da prova no consumo do triatleta. No 70.3 Brasília, o modelo Speedrocker Skyfoam ficou com cerca de 30% das vendas de tênis da marca.",
+  "o_que_observar": "A Fila patrocina 15 triatletas, 9 pros e 6 amadores. Em Kona, Ana Augusta e Fellipe Santos foram vice-campeões mundiais em suas faixas etárias."
+}

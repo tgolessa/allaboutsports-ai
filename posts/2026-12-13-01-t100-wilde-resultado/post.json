@@ -1,8 +1,16 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "publicar_em": "2026-12-13T06:30:00-03:00",
   "tipo": "resultado",
   "estilo": "split",
   "legenda": "Hayden Wilde ganhou a final do T100 no Catar em 2:57:04 e levou o título pela segunda vez seguida.\n\nNo sábado (12/12), em Lusail, o neozelandês saiu da água na frente (24:48 nos 2 km), fez 1:33:06 de bike e correu os 18 km em 56:40. Chegou 1:33 à frente do compatriota Kyle Smith (2:58:37). O alemão Lasse Nygaard Priester foi 3º (3:00:12), com a corrida mais rápida do dia: 54:16. Na tabela da temporada, Wilde terminou com 160 pontos, contra 109 de Smith e 92 do alemão Rico Bogen.\n\nQuem você acha que consegue parar o Wilde em 2027? 👇\n\nFontes: TRI247 (12/12/2026), Triathlon Today (12/12/2026), 1News (13/12/2026).\n\n#triathlon #triatlo #ironman #t100 #haydenwilde #protriathlon",
-  "imagens": ["imagens/01.jpg", "imagens/02.jpg", "imagens/03.jpg"]
+  "imagens": [
+    "imagens/01.jpg",
+    "imagens/02.jpg",
+    "imagens/03.jpg"
+  ],
+  "media_id": "18145120549723640",
+  "link": "https://www.instagram.com/p/Dg5aLK9GC9m/",
+  "publicado_em": "2026-12-13T17:24:52+0000",
+  "story_id": "18139588534664647"
 }

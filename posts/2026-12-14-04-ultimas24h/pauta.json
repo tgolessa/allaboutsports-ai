@@ -1,0 +1,63 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "lava",
+  "data": "14/12",
+  "itens": [
+    {
+      "titulo_curto": "Wilde é o 1º com dois títulos do T100",
+      "titulo": "Wilde é o primeiro atleta com mais de um título do T100",
+      "resumo": "No balanço da temporada, a World Triathlon destaca o feito do neozelandês. Kyle Smith, vice na final do Catar, teve o melhor tempo de bike do dia: 1:33:01.",
+      "numero": "2x",
+      "editoria": "Resultados",
+      "fonte": "World Triathlon (14/12/2026)"
+    },
+    {
+      "titulo_curto": "Pohle ajudou Simmonds com o zíper na T1",
+      "titulo": "Simmonds agradece Pohle pela ajuda com o zíper na T1",
+      "resumo": "Na final do T100, a alemã Caroline Pohle ajudou a suíça Imogen Simmonds a abrir a roupa de borracha a caminho da T1. Pohle foi 2ª; Simmonds, 3ª, 25 segundos atrás.",
+      "numero": "3:20:26",
+      "editoria": "Bastidores",
+      "fonte": "TRI247 (14/12/2026)"
+    },
+    {
+      "titulo_curto": "Mato-grossense é campeã do Troféu Brasil",
+      "titulo": "Atleta de Alta Floresta (MT) leva o Troféu Brasil 40-44",
+      "resumo": "Carolina Corona Junqueira Franco garantiu o título da temporada 2026 na categoria amadora 40 a 44 anos na etapa final, domingo (13), na Ponta da Praia, em Santos.",
+      "numero": "",
+      "editoria": "Resultados",
+      "fonte": "MT Esporte (14/12/2026)"
+    },
+    {
+      "titulo_curto": "Taylor-Brown fecha o T100 como vice",
+      "titulo": "Taylor-Brown é vice do T100 mesmo fora do pódio da final",
+      "resumo": "O 6º lugar no Catar bastou para a britânica Georgia Taylor-Brown ficar com o 2º lugar geral. Simmonds subiu de 4ª para 3ª, com 103 pontos. Pohle ganhou sua primeira medalha no T100.",
+      "numero": "",
+      "editoria": "Resultados",
+      "fonte": "World Triathlon e TRI247 (14/12/2026)"
+    },
+    {
+      "titulo_curto": "Pré-venda do 70.3 Goiânia é amanhã",
+      "titulo": "70.3 Goiânia abre a pré-venda amanhã, às 14h",
+      "resumo": "Clientes Nubank Ultravioleta compram a partir de 15/12, com até 25% das vagas. Público geral em 16/12, às 15h. 1º lote: R$ 3.650 + taxas. Prova em 18/07/2027.",
+      "numero": "R$ 3.650",
+      "editoria": "Inscrições",
+      "fonte": "Unlimited Sports (10/12/2026)"
+    },
+    {
+      "titulo_curto": "Kyle Smith pensou em parar",
+      "titulo": "Kyle Smith pensou em parar e fechou 2026 como vice",
+      "resumo": "Depois de quebrar a clavícula em 2025 e do diagnóstico de doença celíaca, o neozelandês disse ao TRI247 que pensou em se aposentar. Terminou o T100 com 109 pontos.",
+      "numero": "109",
+      "editoria": "Bastidores",
+      "fonte": "TRI247 (13/12/2026)"
+    },
+    {
+      "titulo_curto": "Pro britânico nada guiado por watts",
+      "titulo": "Kieran Lindars treina a natação pela potência",
+      "resumo": "O 17º de Kona 2026 acompanha potência propulsiva e frequência de braçada no ZWIM, aparelho que ajudou a desenvolver. Foi do 122º ao 31º lugar no ranking de natação da PTO.",
+      "numero": "122 → 31",
+      "editoria": "Treino",
+      "fonte": "TRI247 (13/12/2026)"
+    }
+  ]
+}

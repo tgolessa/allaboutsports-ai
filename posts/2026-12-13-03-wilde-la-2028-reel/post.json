@@ -1,9 +1,10 @@
 {
-  "status": "aprovado",
+  "status": "erro",
   "publicar_em": "2026-12-13T18:30:00-03:00",
   "tipo": "reel",
   "estilo": "lava",
   "legenda": "Acabou de ganhar o T100 pela segunda vez e já avisou: o alvo agora é Los Angeles 2028.\n\nHayden Wilde disse ao TRI247 que vai mudar a cabeça para a série T50, o novo nome do Mundial de distância olímpica a partir de 2027. O neozelandês tem bronze em Tóquio e prata em Paris. Ainda quer fazer \"algumas\" provas do T100, sem dizer quantas. Em 2026, venceu quatro etapas do T100 (só perdeu em San Francisco) e o Mundial de 70.3.\n\nVocê prefere ver o Wilde na distância curta ou nos 100 km? 👇\n\nFontes: TRI247 (12/12/2026).\n\n#triathlon #triatlo #ironman #t100 #haydenwilde #la28",
   "video": "reel.mp4",
-  "capa": "reel_capa.jpg"
+  "capa": "reel_capa.jpg",
+  "erro": "POST 17841438504846156/media -> HTTP 500: OAuthException: An unknown error has occurred. (code 1, subcode None)"
 }

@@ -1,0 +1,38 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "TRI247",
+  "fontes": [
+    "TRI247 (13/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Kieran Lindars · Grã-Bretanha · 17º em Kona 2026",
+    "numero": "watts",
+    "unidade": "na natação",
+    "manchete": "Pro britânico treina a natação pela potência",
+    "dados": [
+      {
+        "rotulo": "Kona 2026",
+        "valor": "17º"
+      },
+      {
+        "rotulo": "Natação PTO",
+        "valor": "122º → 31º"
+      },
+      {
+        "rotulo": "Ranking PTO",
+        "valor": "37º"
+      }
+    ]
+  },
+  "fato": "Kieran Lindars, britânico de 30 anos, contou ao TRI247 que treina natação guiado por dados: potência propulsiva, frequência de braçada e equilíbrio entre os lados.",
+  "numero": {
+    "valor": "31º",
+    "legenda": "é a posição dele hoje no ranking de natação da PTO. Quatro anos atrás, era o 122º.",
+    "comparacao": []
+  },
+  "contexto": "Os dados vêm do ZWIM, aparelho de natação em casa com palmares inteligentes. Lindars faz parte da equipe que desenvolveu o produto, que começa a ser entregue no fim de 2026.",
+  "por_que_importa": "O critério dele é a eficiência: se o índice cai durante a série, ele descansa mais ou encerra o treino mais cedo.",
+  "o_que_observar": "Ele diz que acompanhar as métricas permite decisões mais detalhadas no treino. É o relato de um atleta ligado à marca, não um estudo."
+}

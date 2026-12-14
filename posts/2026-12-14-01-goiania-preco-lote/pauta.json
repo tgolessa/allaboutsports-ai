@@ -1,0 +1,24 @@
+{
+  "tipo": "inscricao",
+  "editoria": "Inscrições",
+  "estilo": "peito",
+  "prova": "IRONMAN 70.3 Goiânia · 18/07/2027",
+  "prefixo": "Inscrições abrem",
+  "abertura": "16/12",
+  "manchete": "70.3 Goiânia sai a R$ 3.650 no 1º lote",
+  "fonte": "Unlimited Sports",
+  "fontes": ["Unlimited Sports (10/12/2026)"],
+  "dados": [
+    {"rotulo": "Natação", "valor": "1,9 km"},
+    {"rotulo": "Bike", "valor": "90 km"},
+    {"rotulo": "Corrida", "valor": "21,1 km"}
+  ],
+  "itens": [
+    {"rotulo": "Data da prova", "valor": "18 de julho de 2027"},
+    {"rotulo": "Pré-venda Nubank", "valor": "15/12, às 14h"},
+    {"rotulo": "Público geral", "valor": "16/12, às 15h"},
+    {"rotulo": "1º lote", "valor": "R$ 3.650 + taxas"},
+    {"rotulo": "2º lote (22/12, 15h)", "valor": "R$ 3.750 + taxas"}
+  ],
+  "observacao": "Pré-venda para clientes Nubank Ultravioleta, limitada a 25% das vagas. Em reais, até 10x no cartão; em dólares, US$ 650 no 1º lote. Vagas podem esgotar antes da virada."
+}

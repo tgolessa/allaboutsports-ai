@@ -1,0 +1,54 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "split",
+  "fonte": "TRI247",
+  "fontes": [
+    "TRI247 (12/12/2026)",
+    "TRI247 (13/12/2026)",
+    "TRI247 (21/09/2026)",
+    "TRI247 (29/11/2025)"
+  ],
+  "capa": {
+    "prefixo": "Kyle Smith · Nova Zelândia · vice do T100 2026",
+    "numero": "2:58:37",
+    "unidade": "2º lugar na final",
+    "manchete": "Kyle Smith pensou em parar e fechou 2026 como vice",
+    "dados": [
+      {
+        "rotulo": "Riviera Francesa",
+        "valor": "3º"
+      },
+      {
+        "rotulo": "Dubai",
+        "valor": "2º"
+      },
+      {
+        "rotulo": "Final no Catar",
+        "valor": "2º"
+      }
+    ]
+  },
+  "fato": "O neozelandês Kyle Smith foi 2º na final do T100 no Catar, em 12/12, com 2:58:37, 1:33 atrás de Hayden Wilde. Terminou a temporada como vice, com 109 pontos.",
+  "numero": {
+    "valor": "109",
+    "legenda": "pontos de Smith na classificação final do T100 2026. Wilde fez 160 e o alemão Rico Bogen, 92.",
+    "comparacao": [
+      {
+        "rotulo": "Bogen",
+        "valor": 92
+      },
+      {
+        "rotulo": "Smith",
+        "valor": 109
+      },
+      {
+        "rotulo": "Wilde",
+        "valor": 160
+      }
+    ]
+  },
+  "contexto": "Em novembro de 2025, ele quebrou a clavícula numa queda de bike e perdeu o fim da temporada. Em 2026 veio o diagnóstico de doença celíaca e problemas de estômago.",
+  "por_que_importa": "Ele chegou a ser internado e disse ao TRI247 que pensou em se aposentar. Depois de três meses sem competir, voltou em setembro com o 3º lugar na Riviera Francesa.",
+  "o_que_observar": "Foram três pódios seguidos no T100. Na final, Smith foi o primeiro a atacar na corrida e fechou os 18 km em 58:15."
+}

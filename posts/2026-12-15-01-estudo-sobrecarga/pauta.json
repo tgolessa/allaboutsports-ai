@@ -1,0 +1,15 @@
+{
+  "tipo": "nota",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "Frontiers in Physiology",
+  "fontes": [
+    "Frontiers in Physiology, Talsnes e outros, NTNU (01/12/2026)"
+  ],
+  "prefixo": "Estudo · NTNU, Noruega · 26 atletas",
+  "numero": "+7%",
+  "unidade": "no tempo até a exaustão",
+  "manchete": "Mais volume ou mais intensidade? Estudo norueguês compara sobrecargas",
+  "contexto": "Pesquisadores da NTNU deram a 26 atletas homens duas semanas com carga 50% a 70% maior: metade subindo volume, metade subindo intensidade. Depois, uma semana leve.",
+  "por_que_importa": "Só o grupo do volume melhorou o tempo até a exaustão (+7%) após a semana leve. Os autores alertam: amostra pequena e pouca diferença estatística entre grupos."
+}

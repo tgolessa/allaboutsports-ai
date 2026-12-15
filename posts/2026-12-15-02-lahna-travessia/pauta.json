@@ -1,0 +1,36 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "peito",
+  "fonte": "World Triathlon, TRI247, USA Triathlon",
+  "fontes": [
+    "World Triathlon (09/12/2026)",
+    "TRI247 (10/12/2026 e 31/07/2026)",
+    "USA Triathlon (05/08/2026)",
+    "Team USA (06/08/2026)"
+  ],
+  "capa": {
+    "prefixo": "Mohamed Lahna · prata em Paris 2024",
+    "numero": "5.300",
+    "unidade": "km em 47 dias",
+    "manchete": "Sem o fêmur direito, ele cruzou os EUA em triathlon",
+    "dados": [
+      {"rotulo": "Natação", "valor": "45,9 km"},
+      {"rotulo": "Bike", "valor": "4.800 km"},
+      {"rotulo": "Corrida", "valor": "483 km"}
+    ]
+  },
+  "fato": "Nascido em Casablanca e hoje atleta dos EUA, Mohamed Lahna saiu de Nova York em 13/06 e chegou a Venice Beach, em Los Angeles, em 29/07.",
+  "numero": {
+    "valor": "4.800 km",
+    "legenda": "de bike, pedalando com uma perna só, por 16 estados, de Nova York a Las Vegas, com mais de 30 mil metros de subida.",
+    "comparacao": [
+      {"rotulo": "Natação", "valor": 46},
+      {"rotulo": "Corrida", "valor": 483},
+      {"rotulo": "Bike", "valor": 4800}
+    ]
+  },
+  "contexto": "Ele nasceu sem o fêmur direito (deficiência femoral focal proximal). Ganhou a primeira prótese funcional aos 20 anos e andou de bike pela primeira vez aos 25.",
+  "por_que_importa": "É o primeiro atleta com prótese a fazer a travessia, segundo a Team USA. Tem bronze no Rio 2016, pelo Marrocos, e prata em Paris 2024, pelos EUA.",
+  "o_que_observar": "A travessia virou o documentário \"Triathlon Across America\", da World Triathlon, lançado em 9/12 no YouTube da entidade e no TriathlonLive. Lahna mira o ouro em LA 2028."
+}

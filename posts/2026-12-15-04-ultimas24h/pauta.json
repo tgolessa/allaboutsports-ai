@@ -1,0 +1,55 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "15/12",
+  "itens": [
+    {
+      "titulo_curto": "Triathlon a caminho de Brisbane 2032",
+      "titulo": "COI recomenda o triathlon para os Jogos de Brisbane 2032",
+      "resumo": "O triathlon está entre as 38 primeiras modalidades recomendadas pelo Comitê Executivo do COI. A confirmação final deve sair na Sessão do COI, em abril de 2027.",
+      "numero": "38",
+      "editoria": "Provas",
+      "fonte": "World Triathlon (15/12/2026)"
+    },
+    {
+      "titulo_curto": "Troféu Brasil 2026 define os campeões",
+      "titulo": "Penatti e Campos Correa são campeões do Troféu Brasil",
+      "resumo": "Mariana Penatti (543 pontos) e Matheus Campos Correa (488) ficaram com o título profissional de 2026. A etapa final, domingo (13), em Santos, foi de Giovanna Opipari e Henrique Marques Domingues.",
+      "numero": "543",
+      "editoria": "Resultados",
+      "fonte": "Go! Running (15/12/2026)"
+    },
+    {
+      "titulo_curto": "Tulsa ganha um 70.3 em outubro de 2027",
+      "titulo": "IRONMAN 70.3 Oklahoma estreia em Tulsa em 3/10/2027",
+      "resumo": "Segundo a FOX23, terá natação no Zink Lake e 90 km de bike com trecho da Route 66. Inscrições gerais abrem em 17/12. A prova dá vagas para o Mundial de 70.3 de 2028.",
+      "numero": "03/10",
+      "editoria": "Inscrições",
+      "fonte": "FOX23 (15/12/2026)"
+    },
+    {
+      "titulo_curto": "Código antidoping 2027 reduz punições",
+      "titulo": "Novo código da WADA corta 25% da pena de quem admitir",
+      "resumo": "Pelo código da Agência Mundial Antidoping que vale a partir de 1º/01/2027, quem admitir a infração em até 20 dias tem 25% de redução em penas abaixo de quatro anos.",
+      "numero": "-25%",
+      "editoria": "Bastidores",
+      "fonte": "Slowtwitch (15/12/2026)"
+    },
+    {
+      "titulo_curto": "Sem fêmur, cruzou os EUA em triathlon",
+      "titulo": "Mohamed Lahna cruzou os EUA em 47 dias com uma perna",
+      "resumo": "O paratriatleta, prata em Paris 2024, nadou 45,9 km, pedalou cerca de 4.800 km com uma perna só e correu 483 km. A travessia virou documentário da World Triathlon.",
+      "numero": "5.300 km",
+      "editoria": "Bastidores",
+      "fonte": "World Triathlon e TRI247"
+    },
+    {
+      "titulo_curto": "Volume ou intensidade? Estudo compara",
+      "titulo": "Estudo norueguês compara subir volume ou intensidade",
+      "resumo": "Em 26 atletas, com duas semanas de carga 50% a 70% maior, só o grupo do volume melhorou o tempo até a exaustão (+7%). Os autores alertam: amostra pequena.",
+      "numero": "+7%",
+      "editoria": "Treino",
+      "fonte": "Frontiers in Physiology (01/12/2026)"
+    }
+  ]
+}

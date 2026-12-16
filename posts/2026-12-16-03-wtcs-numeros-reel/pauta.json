@@ -1,0 +1,38 @@
+{
+  "tipo": "noticia",
+  "editoria": "Resultados",
+  "estilo": "split",
+  "fonte": "World Triathlon",
+  "fontes": [
+    "World Triathlon (14/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "WTCS · balanço de 2026",
+    "numero": "20",
+    "unidade": "provas na última temporada",
+    "manchete": "Adeus à WTCS: a última temporada em números",
+    "dados": [
+      {
+        "rotulo": "Largadas",
+        "valor": "977"
+      },
+      {
+        "rotulo": "Atletas",
+        "valor": "298"
+      },
+      {
+        "rotulo": "Países",
+        "valor": "53"
+      }
+    ]
+  },
+  "fato": "A World Triathlon fechou a última temporada da WTCS, seu circuito de distância olímpica: 20 provas e 11 vencedores diferentes. Em 2027, começa o Triathlon World Tour.",
+  "numero": {
+    "valor": "5 de 5",
+    "legenda": "A francesa Cassandre Beaugrand venceu todas as provas da WTCS que largou. Na final, em Pontevedra, ganhou por 65 segundos.",
+    "comparacao": []
+  },
+  "contexto": "Entre os homens, o australiano Matthew Hauser venceu quatro etapas, mais que qualquer outro. O português Vasco Vilaca ganhou pela primeira vez e subiu ao pódio em todas as provas que fez.",
+  "por_que_importa": "O brasileiro Miguel Hidalgo fechou o ano com a segunda vitória dele na WTCS, em Abu Dhabi, na última etapa da temporada.",
+  "o_que_observar": "Gwen Jorgensen voltou ao pódio em Abu Dhabi, com o 3º lugar: 3.079 dias depois da medalha anterior, o maior intervalo da história do circuito."
+}

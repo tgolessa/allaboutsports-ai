@@ -1,0 +1,40 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "TRI247",
+  "fontes": [
+    "TRI247 (15/12/2026 e 08/11/2026)",
+    "Slowtwitch (05/07/2026)",
+    "Bluewin (08/11/2026)"
+  ],
+  "capa": {
+    "prefixo": "Alanis Siffert · Suíça · 25 anos",
+    "numero": "8:07:37",
+    "unidade": "no IRONMAN Florida",
+    "manchete": "Cinco vitórias e vaga em Kona: o ano de Siffert",
+    "dados": [
+      {
+        "rotulo": "Roth",
+        "valor": "8:09:09"
+      },
+      {
+        "rotulo": "Florida",
+        "valor": "8:07:37"
+      },
+      {
+        "rotulo": "Mundial 70.3",
+        "valor": "3ª"
+      }
+    ]
+  },
+  "fato": "A suíça Alanis Siffert fechou 2026 com cinco vitórias, entre elas Challenge Roth e IRONMAN Florida, sua primeira em Ironman. Ao TRI247, disse que o ano superou tudo o que esperava.",
+  "numero": {
+    "valor": "44 s",
+    "legenda": "foi quanto ela tirou do recorde suíço não oficial de Daniela Ryf (8:08:21, Roth 2023), segundo o Bluewin.",
+    "comparacao": []
+  },
+  "contexto": "Em Roth, passou Lucy Charles-Barclay na bike e venceu com 2:45:00 de maratona. Na Flórida, fez 2:45:03 na corrida e ganhou por mais de 16 minutos.",
+  "por_que_importa": "A vitória na Flórida deu a ela a primeira vaga para Kona, em outubro de 2027. Antes, foi bronze no Mundial de 70.3, em Nice.",
+  "o_que_observar": "Ela treina no grupo de Brett Sutton, com Taylor Knibb e Julie Derron. Fechou a temporada na final do T100, no Catar, brigando pelo 12º lugar."
+}

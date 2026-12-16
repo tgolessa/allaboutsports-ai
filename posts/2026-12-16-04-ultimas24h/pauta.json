@@ -1,0 +1,55 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "raia",
+  "data": "16/12",
+  "itens": [
+    {
+      "titulo_curto": "70.3 Goiânia: pré-venda esgotou",
+      "titulo": "Pré-venda do 70.3 Goiânia esgota; público geral abriu às 15h",
+      "resumo": "A pré-venda Nubank Ultravioleta, com até 25% das vagas, esgotou. O público geral abriu hoje às 15h: 1º lote a R$ 3.650 mais taxas, até 22/12.",
+      "numero": "R$ 3.650",
+      "editoria": "Inscrições",
+      "fonte": "Unlimited Sports (16/12/2026)"
+    },
+    {
+      "titulo_curto": "Hidalgo fecha a última WTCS",
+      "titulo": "WTCS se despede com 20 provas e vitória de Hidalgo",
+      "resumo": "No balanço da World Triathlon, Cassandre Beaugrand venceu as 5 provas que largou. Miguel Hidalgo ganhou em Abu Dhabi, a última etapa. Em 2027, entra o Triathlon World Tour.",
+      "numero": "20",
+      "editoria": "Resultados",
+      "fonte": "World Triathlon (14/12/2026)"
+    },
+    {
+      "titulo_curto": "Siffert: cinco vitórias e Kona",
+      "titulo": "Alanis Siffert fecha 2026 com cinco vitórias e vaga em Kona",
+      "resumo": "A suíça venceu Roth em 8:09:09 e o IRONMAN Florida em 8:07:37, que deu a primeira vaga para Kona, em 2027. Ao TRI247, disse que o ano superou o que esperava.",
+      "numero": "8:07:37",
+      "editoria": "Bastidores",
+      "fonte": "TRI247 (15/12/2026)"
+    },
+    {
+      "titulo_curto": "Brisbane 2032 pode cortar esportes",
+      "titulo": "Brisbane 2032: hóquei e hipismo em risco, triathlon fica",
+      "resumo": "Segundo o Triathlon Today, hóquei, hipismo e polo aquático podem ficar fora. O triathlon está entre as 38 modalidades já recomendadas pelo COI. A decisão sai em abril de 2027.",
+      "numero": "38",
+      "editoria": "Provas",
+      "fonte": "Triathlon Today (16/12/2026)"
+    },
+    {
+      "titulo_curto": "Sete triathlons longos, 7 continentes",
+      "titulo": "Spencer Matthews leva o Project Se7en ao Disney+",
+      "resumo": "O documentário mostra o britânico em sete triathlons de distância Ironman em sete continentes, Antártida incluída. Segundo o TRI247, o Guinness registrou 21 dias, 9 horas e 18 minutos.",
+      "numero": "7",
+      "editoria": "Bastidores",
+      "fonte": "TRI247 (16/12/2026)"
+    },
+    {
+      "titulo_curto": "EUA criam ranking de provas com vácuo",
+      "titulo": "USA Triathlon lança série e ranking nacional para 2027",
+      "resumo": "A USA TRI Cup Series reúne provas com vácuo liberado num ranking: contam os 2 melhores resultados em 365 dias. O ranking dá prioridade de vaga em Copas Continentais.",
+      "numero": "2027",
+      "editoria": "Provas",
+      "fonte": "USA Triathlon (16/12/2026)"
+    }
+  ]
+}

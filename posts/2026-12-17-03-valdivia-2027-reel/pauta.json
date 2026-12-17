@@ -1,0 +1,39 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "peito",
+  "fonte": "Publimetro Chile",
+  "fontes": [
+    "Publimetro Chile (15/12/2026)",
+    "BioBioChile (27/11/2026)"
+  ],
+  "capa": {
+    "prefixo": "Chile · Valdivia, região de Los Ríos",
+    "numero": "3.000",
+    "unidade": "atletas em Valdivia em 2026",
+    "manchete": "Valdivia confirma o Ironman completo em 2027",
+    "dados": [
+      {
+        "rotulo": "Natação",
+        "valor": "3,8 km"
+      },
+      {
+        "rotulo": "Bike",
+        "valor": "180 km"
+      },
+      {
+        "rotulo": "Corrida",
+        "valor": "42,2 km"
+      }
+    ]
+  },
+  "fato": "O IRONMAN Valdivia, primeiro de distância completa do Chile, estreou em 29/11/2026. Volta em novembro de 2027, junto com a 4ª edição do 70.3 de Valdivia.",
+  "numero": {
+    "valor": "30+",
+    "legenda": "países tiveram atletas em Valdivia em 2026, somando Ironman e 70.3 (cerca de 3.000 atletas), segundo a BioBioChile.",
+    "comparacao": []
+  },
+  "contexto": "Segundo o Publimetro, as inscrições das duas provas abriram em 15/12, com uma primeira janela de 24 horas. O dia exato da prova de 2027 ainda não foi divulgado.",
+  "por_que_importa": "Para o brasileiro, é mais uma opção de Ironman completo na América do Sul, além de Florianópolis, em 13/6/2027. Preço e número de vagas não foram divulgados.",
+  "o_que_observar": "O calendário chileno de 2027 também tem o IRONMAN 70.3 Puerto Varas, em 4 de abril, segundo a BioBioChile. A organizadora no Chile é a World Centric Group."
+}

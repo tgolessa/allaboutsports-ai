@@ -1,0 +1,47 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Slowtwitch",
+  "fontes": [
+    "Slowtwitch Podcast, entrevista a Kevin Mackinnon (15/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Rosie Wild · Grã-Bretanha · major do Exército",
+    "numero": "1ª",
+    "unidade": "mulher aprovada no P Company",
+    "manchete": "A militar paraquedista que virou pro de Ironman",
+    "dados": [
+      {
+        "rotulo": "P Company",
+        "valor": "2020"
+      },
+      {
+        "rotulo": "IM Wales 2025",
+        "valor": "2ª"
+      },
+      {
+        "rotulo": "IM Lanzarote",
+        "valor": "4ª"
+      }
+    ]
+  },
+  "fato": "A britânica Rosie Wild, major do Exército, foi em fevereiro de 2020 a primeira mulher aprovada no P Company, a seleção das tropas paraquedistas britânicas. Depois, virou triatleta pro.",
+  "numero": {
+    "valor": "34",
+    "legenda": "Pelas contas dela, ao Slowtwitch, 177 militares começaram a seleção do P Company e só 34 terminaram.",
+    "comparacao": [
+      {
+        "rotulo": "Começaram",
+        "valor": 177
+      },
+      {
+        "rotulo": "Terminaram",
+        "valor": 34
+      }
+    ]
+  },
+  "contexto": "Em 2023, foi 3ª no Campeonato Britânico de meia distância, ainda sem ser pro, e o resultado lhe deu a licença. Na segunda prova como pro, o IRONMAN Lanzarote, foi 4ª.",
+  "por_que_importa": "No IRONMAN Wales 2025, saiu da água em 11º e terminou em 2º, com recorde do percurso de bike. O resultado deu a ela a vaga para Kona.",
+  "o_que_observar": "Ela estava na lista de largada de Kona em outubro de 2026, mas não largou. Desde janeiro de 2026, voltou a trabalhar em tempo integral no Exército."
+}

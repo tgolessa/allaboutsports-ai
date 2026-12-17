@@ -1,0 +1,39 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "17/12",
+  "itens": [
+    {
+      "titulo_curto": "Morre Núbio, criador do Troféu Brasil",
+      "titulo": "Morre Núbio de Almeida, criador do Troféu Brasil",
+      "resumo": "Núbio de Almeida Lima morreu na segunda-feira (14/12), aos 68 anos, informou a CBTri. Ele idealizou o Troféu Brasil e o Triathlon Internacional de Santos.",
+      "numero": "",
+      "editoria": "Provas",
+      "fonte": "CBTri (15/12/2026)"
+    },
+    {
+      "titulo_curto": "Wilde lidera os prêmios de 2026",
+      "titulo": "Hayden Wilde é o pro que mais faturou em prêmios em 2026",
+      "resumo": "Segundo o Triathlon Today, o neozelandês somou US$ 502.750, sendo US$ 330 mil no T100. Mulheres ocupam 4 dos 6 primeiros lugares; Georgia Taylor-Brown é 2ª, com US$ 391.900.",
+      "numero": "US$ 502 mil",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Today (17/12/2026)"
+    },
+    {
+      "titulo_curto": "Valdivia confirma Ironman em 2027",
+      "titulo": "IRONMAN Valdivia, no Chile, volta em novembro de 2027",
+      "resumo": "O primeiro Ironman completo do Chile estreou em 29/11/2026. Segundo o Publimetro, as inscrições abriram em 15/12; dia exato, preço e vagas ainda não foram divulgados.",
+      "numero": "",
+      "editoria": "Provas",
+      "fonte": "Publimetro Chile (15/12/2026)"
+    },
+    {
+      "titulo_curto": "70.3 Oklahoma abre inscrições",
+      "titulo": "IRONMAN 70.3 Oklahoma abre inscrições gerais para 2027",
+      "resumo": "A prova estreia em Tulsa (EUA) em 3/10/2027 e dá vagas para o Mundial de 70.3 de 2028. Segundo a IRONMAN, as inscrições gerais abrem hoje, 17/12.",
+      "numero": "3/10",
+      "editoria": "Inscrições",
+      "fonte": "IRONMAN (14/12/2026)"
+    }
+  ]
+}

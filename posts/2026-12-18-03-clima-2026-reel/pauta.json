@@ -1,0 +1,31 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "raia",
+  "fonte": "Triathlete, TRI247",
+  "fontes": [
+    "Triathlete (17/12/2026)",
+    "TRI247 (26/06, 07/07 e 03/10/2026)",
+    "Marathon Handbook (27/06/2026)"
+  ],
+  "capa": {
+    "prefixo": "Temporada 2026 · clima",
+    "numero": "125 km",
+    "unidade": "de bike no Ironman Frankfurt",
+    "manchete": "Calor, tempestade e esgoto: quando o clima mandou em 2026",
+    "dados": [
+      {"rotulo": "Frankfurt", "valor": "encurtado"},
+      {"rotulo": "Nice", "valor": "cancelado"},
+      {"rotulo": "Calella", "valor": "cancelado"}
+    ]
+  },
+  "fato": "Em 28/6, a onda de calor encurtou o IRONMAN Frankfurt: a bike caiu de 180 para 125 km e a corrida, de 42,2 para 21,1 km. A natação de 3,8 km foi mantida.",
+  "numero": {
+    "valor": "3.000",
+    "legenda": "Mais de 3.000 atletas ficaram sem o IRONMAN Calella-Barcelona, cancelado na véspera (3/10) por alerta de tempestade das autoridades da Catalunha.",
+    "comparacao": []
+  },
+  "contexto": "No mesmo 28/6, as autoridades dos Alpes-Marítimos cancelaram o IRONMAN e o 70.3 de Nice, com mais de 40 °C. Eram cerca de 4.500 inscritos, e a prova não foi remarcada.",
+  "por_que_importa": "Em Nice, a IRONMAN ofereceu transferência para outra prova, adiamento para 2027 ou reembolso. Para quem viaja para prova lá fora, as regras de cancelamento contam tanto quanto o percurso.",
+  "o_que_observar": "Nos EUA, o 70.3 Western Massachusetts virou duathlon em 7/6, sem natação por causa de esgoto no rio após chuva forte. A prova não terá edição em 2027."
+}

@@ -1,0 +1,18 @@
+{
+  "tipo": "semanal",
+  "estilo": "lava",
+  "semana": 51,
+  "periodo": "14–18 DEZ 2026",
+  "noticias": [
+    {"titulo_curto": "Pré-venda do 70.3 Goiânia esgota", "titulo": "Pré-venda do 70.3 Goiânia esgota; público geral entra no 1º lote", "resumo": "A pré-venda Nubank Ultravioleta, com até 25% das vagas, esgotou. Para o público geral, o 1º lote custa R$ 3.650 mais taxas e vale até 22/12, às 15h.", "numero": "R$ 3.650", "editoria": "Inscrições", "fonte": "Unlimited Sports"},
+    {"titulo_curto": "Morre Núbio, criador do Troféu Brasil", "titulo": "Morre Núbio de Almeida, criador do Troféu Brasil de Triathlon", "resumo": "Núbio de Almeida Lima morreu na segunda (14/12), aos 68 anos, informou a CBTri. Ele idealizou o Troféu Brasil e o Triathlon Internacional de Santos.", "numero": "", "editoria": "Provas", "fonte": "CBTri"},
+    {"titulo_curto": "Penatti e Campos Correa campeões", "titulo": "Mariana Penatti e Matheus Campos Correa vencem o Troféu Brasil", "resumo": "Ficaram com o título profissional de 2026, com 543 e 488 pontos. A etapa final, no domingo (13/12), em Santos, foi de Giovanna Opipari e Henrique Marques Domingues.", "numero": "543", "editoria": "Resultados", "fonte": "Go! Running"},
+    {"titulo_curto": "Wilde lidera os prêmios de 2026", "titulo": "Hayden Wilde é o pro que mais ganhou em prêmios em 2026", "resumo": "Segundo o Triathlon Today, o neozelandês somou US$ 502.750, sendo US$ 330 mil no T100. Mulheres ocupam 4 dos 6 primeiros lugares da lista.", "numero": "US$ 502 mil", "editoria": "Bastidores", "fonte": "Triathlon Today"},
+    {"titulo_curto": "Triathlon recomendado para Brisbane 2032", "titulo": "COI recomenda o triathlon para os Jogos de Brisbane 2032", "resumo": "O triathlon está entre as 38 primeiras modalidades recomendadas pelo Comitê Executivo do COI. A confirmação final deve sair em abril de 2027.", "numero": "38", "editoria": "Provas", "fonte": "World Triathlon"},
+    {"titulo_curto": "A WTCS se despede em números", "titulo": "Última temporada da WTCS teve 20 provas e vitória de Hidalgo", "resumo": "Foram 977 largadas. Cassandre Beaugrand venceu as 5 provas que largou, e o brasileiro Miguel Hidalgo ganhou em Abu Dhabi, sua 2ª vitória no circuito.", "numero": "20", "editoria": "Resultados", "fonte": "World Triathlon"},
+    {"titulo_curto": "Siffert: cinco vitórias e Kona", "titulo": "Alanis Siffert fecha 2026 com cinco vitórias e vaga em Kona", "resumo": "A suíça venceu Roth em 8:09:09 e o IRONMAN Florida em 8:07:37, sua primeira vitória em Ironman, que garantiu a vaga para Kona em 2027.", "numero": "5", "editoria": "Bastidores", "fonte": "TRI247"},
+    {"titulo_curto": "Travessia de Lahna vira documentário", "titulo": "Mohamed Lahna cruzou os EUA em 47 dias com uma perna", "resumo": "O paratriatleta, prata em Paris 2024, nadou 45,9 km, pedalou cerca de 4.800 km com uma perna só e correu 483 km. O filme saiu no YouTube da World Triathlon.", "numero": "47 dias", "editoria": "Bastidores", "fonte": "World Triathlon, TRI247"},
+    {"titulo_curto": "Código antidoping muda em 2027", "titulo": "Novo código da WADA reduz pena de quem admitir a infração", "resumo": "A partir de 1º/1/2027, quem admitir a infração em até 20 dias tem 25% de redução em penas abaixo de quatro anos.", "numero": "25%", "editoria": "Bastidores", "fonte": "Slowtwitch"},
+    {"titulo_curto": "Volume ou intensidade? Estudo compara", "titulo": "Estudo norueguês compara subir volume ou intensidade", "resumo": "Com 26 atletas e duas semanas de carga 50% a 70% maior, só o grupo que subiu o volume melhorou o tempo até a exaustão (+7%). A amostra é pequena.", "numero": "+7%", "editoria": "Treino", "fonte": "Frontiers in Physiology"}
+  ]
+}

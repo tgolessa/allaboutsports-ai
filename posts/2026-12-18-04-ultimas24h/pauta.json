@@ -1,0 +1,47 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "18/12",
+  "itens": [
+    {
+      "titulo_curto": "Ironman no Brasil: R$ 411 mi em 2026",
+      "titulo": "Provas Ironman no Brasil movimentaram R$ 411,4 mi em 2026",
+      "resumo": "Segundo estudo da Unlimited Sports, as 7 provas em 6 cidades tiveram 11,6 mil inscrições. Florianópolis lidera, com R$ 207 milhões somando Ironman e 70.3.",
+      "numero": "R$ 411 mi",
+      "editoria": "Bastidores",
+      "fonte": "Máquina do Esporte (17/12/2026)"
+    },
+    {
+      "titulo_curto": "Hidalgo segue na Bianchi em 2027",
+      "titulo": "Miguel Hidalgo segue na Bianchi Pro Tri Team em 2027",
+      "resumo": "A equipe belga, sucessora da BMC, anunciou 4 reforços, entre eles Nicole van der Kaay e Audrey Merle, e 3 saídas. O brasileiro fica, com Laura Madsen e Cameron Main.",
+      "numero": "",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Today (18/12/2026)"
+    },
+    {
+      "titulo_curto": "Prêmio não é o maior salário do pro",
+      "titulo": "Slowtwitch: patrocínio pesa mais que prêmio na conta dos pros",
+      "resumo": "Pela estimativa, Hayden Wilde ganhou cerca de US$ 504,6 mil em prêmios em 2026. Agentes ouvidos apostam que, com patrocínios, Lucy Charles-Barclay e Blummenfelt faturam mais.",
+      "numero": "US$ 504 mil",
+      "editoria": "Bastidores",
+      "fonte": "Slowtwitch (18/12/2026)"
+    },
+    {
+      "titulo_curto": "70.3 Goiânia: 1º lote até 22/12",
+      "titulo": "70.3 Goiânia: 1º lote vai até 22/12, às 15h",
+      "resumo": "A estreia é em 18/7/2027. O 1º lote custa R$ 3.650 mais taxas; depois sobe para R$ 3.750. O limite é de 1,4 mil atletas, segundo o Atleta Pro.",
+      "numero": "R$ 3.650",
+      "editoria": "Inscrições",
+      "fonte": "Unlimited Sports; Atleta Pro (18/12/2026)"
+    },
+    {
+      "titulo_curto": "Quando o clima mandou em 2026",
+      "titulo": "Calor e tempestade encurtaram e cancelaram Ironmans em 2026",
+      "resumo": "O calor cortou a bike de Frankfurt para 125 km e cancelou Nice. Um alerta de tempestade cancelou Calella na véspera, com mais de 3.000 atletas.",
+      "numero": "125 km",
+      "editoria": "Provas",
+      "fonte": "Triathlete (17/12/2026)"
+    }
+  ]
+}

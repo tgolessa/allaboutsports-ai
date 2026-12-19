@@ -1,0 +1,13 @@
+{
+  "tipo": "nota",
+  "editoria": "Provas",
+  "estilo": "peito",
+  "fonte": "Sesc Paraná, O2 Corre",
+  "fontes": ["Sesc Paraná (site do Sesc Triathlon Caiobá, consultado em 19/12/2026)", "O2 Corre (30/07/2026 e calendário da prova)", "Costa Norte (28/07/2026)"],
+  "prefixo": "Domingo, 7 de março de 2027",
+  "numero": "7/3",
+  "unidade": "duas olímpicas no mesmo domingo",
+  "manchete": "Caiobá e Santos caem no mesmo domingo em 2027",
+  "contexto": "O Sesc Triathlon Caiobá (PR), 38ª edição, e o Triathlon Internacional de Santos (SP), 35ª, estão marcados para 7/3. Os dois têm a olímpica: 1,5 km, 40 km e 10 km.",
+  "por_que_importa": "São duas das provas mais tradicionais do país, e quem queria fazer as duas vai ter de escolher. Caiobá tem 1.500 vagas, com inscrições abertas desde dezembro; Santos teve 1.111 atletas em 2026."
+}

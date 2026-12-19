@@ -1,0 +1,40 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "lava",
+  "fonte": "Ôxe Eventos, via Tribuna do Sertão e AL1",
+  "fontes": [
+    "Ôxe Eventos, via Tribuna do Sertão e AL1 (24/11/2026)",
+    "Ôxe Triatlo (site oficial)",
+    "running.life"
+  ],
+  "capa": {
+    "prefixo": "Circuito Ôxe de Triatlo · 2027",
+    "numero": "5",
+    "unidade": "etapas no Nordeste",
+    "manchete": "Circuito nordestino chega à 10ª temporada com 5 etapas",
+    "dados": [
+      {
+        "rotulo": "Maceió",
+        "valor": "28/2"
+      },
+      {
+        "rotulo": "Aracaju",
+        "valor": "11/4"
+      },
+      {
+        "rotulo": "João Pessoa",
+        "valor": "30/5"
+      }
+    ]
+  },
+  "fato": "Segundo a organização, 2027 tem Maceió (28/2, Long Distance), Aracaju (11/4), João Pessoa (30/5), Natal (12/9) e de novo Maceió (12/12).",
+  "numero": {
+    "valor": "13 mil",
+    "legenda": "Inscrições somadas em nove temporadas, desde a 1ª etapa, em Maceió, em outubro de 2018, segundo a organização.",
+    "comparacao": []
+  },
+  "contexto": "Mais de 2.300 inscrições foram de atletas que declararam estar fazendo o primeiro triathlon. As inscrições femininas passam de 3 mil desde 2019.",
+  "por_que_importa": "Fora a Long Distance, os formatos vão do Mini Sprint (400 m, 10 km e 2,5 km) à olímpica (1,5 km, 40 km e 10 km), com revezamento. Bom caminho para quem quer estrear.",
+  "o_que_observar": "Aracaju, em abril, será a 50ª etapa do circuito. A etapa de João Pessoa recebe inscrições pela Ticket Sports, enquanto houver vagas."
+}

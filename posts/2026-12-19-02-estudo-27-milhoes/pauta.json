@@ -1,0 +1,27 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "Sci (MDPI), 19/09/2026",
+  "fontes": ["Seffrin, Knechtle e outros, Sci (MDPI), 19/09/2026"],
+  "capa": {
+    "prefixo": "Estudo · 2002 a 2026",
+    "numero": "2,7 mi",
+    "unidade": "de resultados de Ironman e 70.3",
+    "manchete": "Quanto tempo leva um Ironman? 2,7 milhões de resultados respondem",
+    "dados": [
+      {"rotulo": "Ironman", "valor": "12:25:37"},
+      {"rotulo": "70.3", "valor": "5:53:16"},
+      {"rotulo": "Terminaram", "valor": "82,7%"}
+    ]
+  },
+  "fato": "Pesquisadores do Brasil, da Suíça e da Grécia reuniram 2.706.922 resultados de mais de 1.500 provas IRONMAN e 70.3, de 2002 até março de 2026.",
+  "numero": {
+    "valor": "12:25:37",
+    "legenda": "Tempo mediano de quem terminou um Ironman completo na base. No 70.3, a mediana é 5:53:16.",
+    "comparacao": []
+  },
+  "contexto": "Nas transições, a mediana do Ironman é 7:49 na T1 e 6:27 na T2. No 70.3, 5:46 e 4:14. Dos registros, 82,7% terminaram, 6,5% abandonaram e 10% não largaram.",
+  "por_que_importa": "Mediana é o tempo do meio: metade chegou antes, metade depois. É uma régua para quem vai estrear e quer ver onde o próprio tempo se encaixa.",
+  "o_que_observar": "Limites: o tamanho da transição muda de prova para prova, 2026 entrou só até março e o sexo foi deduzido da categoria. Homens são 77,5% dos registros."
+}

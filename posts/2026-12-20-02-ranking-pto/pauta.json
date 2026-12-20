@@ -1,0 +1,35 @@
+{
+  "tipo": "noticia",
+  "editoria": "Resultados",
+  "estilo": "split",
+  "fonte": "PTO, Triathlete, TRI247",
+  "fontes": [
+    "PTO World Rankings (14/12/2026)",
+    "Triathlete (10/2026)",
+    "TRI247 (11 e 12/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Ranking mundial da PTO · 14/12/2026",
+    "numero": "100,58",
+    "unidade": "pontos de Hayden Wilde",
+    "manchete": "Wilde e Knibb lideram o ranking mundial da PTO",
+    "dados": [
+      {"rotulo": "Wilde", "valor": "1º"},
+      {"rotulo": "Priester", "valor": "2º"},
+      {"rotulo": "Blummenfelt", "valor": "3º"}
+    ]
+  },
+  "fato": "No ranking mundial da PTO, a associação dos triatletas profissionais, atualizado em 14/12, o neozelandês Hayden Wilde lidera com 100,58 pontos. Entre as mulheres, a americana Taylor Knibb, com 99,87.",
+  "numero": {
+    "valor": "1,12",
+    "legenda": "ponto separa Knibb (99,87) da suíça Julie Derron (98,75), campeã do T100 em 2026.",
+    "comparacao": [
+      {"rotulo": "Taylor-Brown", "valor": 96.19},
+      {"rotulo": "Derron", "valor": 98.75},
+      {"rotulo": "Knibb", "valor": 99.87}
+    ]
+  },
+  "contexto": "Knibb venceu o Mundial de Ironman em Kona, em outubro. Derron e Wilde levaram os títulos do T100 nas finais do Catar, em 11 e 12/12.",
+  "por_que_importa": "Os dois líderes chegaram lá por caminhos diferentes: Knibb pelo Ironman completo, Wilde pelas provas de 100 km do T100. No masculino, Priester (95,11) e Blummenfelt (94,97) vêm atrás.",
+  "o_que_observar": "O top 10 masculino tem três alemães: Priester, Rico Bogen e Jonas Schomburg. O feminino tem três suíças: Derron, Alanis Siffert e Imogen Simmonds."
+}

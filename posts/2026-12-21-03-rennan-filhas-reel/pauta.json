@@ -1,0 +1,41 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "raia",
+  "fonte": "Terra/Estadão Conteúdo, O Tempo, Super Rádio Tupi",
+  "fontes": [
+    "Terra/Estadão Conteúdo (19/12/2026)",
+    "O Tempo (19/12/2026)",
+    "Super Rádio Tupi (19/12/2026)",
+    "Metrópoles (18/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Troféu Brasil de Triathlon · Santos (SP) · 13/12",
+    "numero": "2",
+    "unidade": "filhas na reta final",
+    "manchete": "Ele caiu na bike e cruzou a chegada com as filhas",
+    "dados": [
+      {
+        "rotulo": "Natação",
+        "valor": "1,5 km"
+      },
+      {
+        "rotulo": "Bike",
+        "valor": "40 km"
+      },
+      {
+        "rotulo": "Corrida",
+        "valor": "10 km"
+      }
+    ]
+  },
+  "fato": "Rennan Carsten terminou a etapa de Santos do Troféu Brasil de mãos dadas com as filhas, de 8 e 3 anos, que a mulher dele levou ao percurso.",
+  "numero": {
+    "valor": "37",
+    "legenda": "anos tem Rennan, que caiu na bike, machucou o braço e ainda perdeu tempo com um problema no pneu dianteiro.",
+    "comparacao": []
+  },
+  "contexto": "Kyllian Santos Almeida vinha logo atrás e desacelerou para não passar. \"Nunca passou pela minha cabeça ultrapassar\", disse ao ge.",
+  "por_que_importa": "Rennan pensou em desistir depois da queda. O vídeo da chegada, postado em 16/12, viralizou no Instagram e virou notícia em todo o país.",
+  "o_que_observar": "Na legenda do vídeo, Rennan escreveu: \"Compartilhar essa paixão com elas me faz ainda melhor!\""
+}

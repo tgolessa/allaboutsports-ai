@@ -1,0 +1,39 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Slowtwitch, PTO",
+  "fontes": [
+    "Slowtwitch (20/12/2026)",
+    "PTO, resultados de Kona e do Mundial de 70.3 (consultados em 20 e 21/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Slowtwitch · triatletas do ano · 20/12/2026",
+    "numero": "8:36:29",
+    "unidade": "a vitória de Knibb em Kona",
+    "manchete": "Taylor Knibb é eleita a triatleta do ano pela Slowtwitch",
+    "dados": [
+      {
+        "rotulo": "Kona",
+        "valor": "1ª"
+      },
+      {
+        "rotulo": "70.3 Nice",
+        "valor": "1ª"
+      },
+      {
+        "rotulo": "T100 Gold Coast",
+        "valor": "1ª"
+      }
+    ]
+  },
+  "fato": "A Slowtwitch escolheu a americana Taylor Knibb, de 28 anos, como triatleta do ano e como a melhor da longa distância. Na distância curta, a francesa Cassandre Beaugrand, campeã olímpica.",
+  "numero": {
+    "valor": "3:05",
+    "legenda": "Vantagem de Knibb sobre a alemã Laura Philipp em Kona, em 10/10. A suíça Julie Derron foi a 3ª, 9:56 atrás.",
+    "comparacao": []
+  },
+  "contexto": "Knibb venceu o Mundial de 70.3 em Nice (4:19:24) e o de Ironman em Kona. Pela lista da Slowtwitch, também ganhou o T100 de Gold Coast e o 70.3 Oceanside.",
+  "por_que_importa": "Ela levou os dois títulos mundiais do IRONMAN no mesmo ano, o de 70.3 e o de Ironman. Philipp, Derron e Solveig Løvseth foram citadas como as outras candidatas.",
+  "o_que_observar": "Segundo a Slowtwitch, Beaugrand também bateu recordes franceses na corrida, como os 10 km em 30:52. Na curta, Taylor-Brown, Beth Potter e Tilda Månsson completam a lista."
+}

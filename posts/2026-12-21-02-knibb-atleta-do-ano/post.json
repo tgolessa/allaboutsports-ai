@@ -1,8 +1,20 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "publicar_em": "2026-12-21T12:30:00-03:00",
   "tipo": "noticia",
   "estilo": "lava",
   "legenda": "Kona em 8:36:29 e o Mundial de 70.3 em Nice: Taylor Knibb é a triatleta do ano para a Slowtwitch.\n\nNa lista publicada em 20/12, a americana, de 28 anos, foi escolhida a melhor do ano e a melhor da longa distância. Em Kona, em 10/10, ela terminou 3:05 à frente de Laura Philipp e 9:56 à frente de Julie Derron. Em Nice, venceu em 4:19:24. Na distância curta, a escolhida foi a francesa Cassandre Beaugrand, campeã olímpica, que segundo a Slowtwitch ainda bateu recordes franceses na corrida, como os 10 km em 30:52.\n\nConcorda com a escolha ou daria para outra? 👇\n\nFontes: Slowtwitch (20/12/2026), PTO (resultados de Kona e do Mundial de 70.3).\n\n#triathlon #triatlo #ironman #kona #ironman703 #t100",
-  "imagens": ["imagens/01.jpg", "imagens/02.jpg", "imagens/03.jpg", "imagens/04.jpg", "imagens/05.jpg", "imagens/06.jpg", "imagens/07.jpg"]
+  "imagens": [
+    "imagens/01.jpg",
+    "imagens/02.jpg",
+    "imagens/03.jpg",
+    "imagens/04.jpg",
+    "imagens/05.jpg",
+    "imagens/06.jpg",
+    "imagens/07.jpg"
+  ],
+  "media_id": "18000159012028349",
+  "link": "https://www.instagram.com/p/DhONh3LjPHA/",
+  "publicado_em": "2026-12-21T19:18:25+0000",
+  "story_id": "18071790659795175"
 }

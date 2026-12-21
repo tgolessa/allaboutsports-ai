@@ -1,0 +1,39 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "21/12",
+  "itens": [
+    {
+      "titulo_curto": "70.3 Goiânia: 1º lote até amanhã",
+      "titulo": "1º lote do 70.3 Goiânia acaba amanhã, às 15h",
+      "resumo": "A estreia é em 18/7/2027. O 1º lote custa R$ 3.650 mais taxas e vale até terça (22/12), às 15h. Depois, o 2º lote passa a R$ 3.750.",
+      "numero": "R$ 3.650",
+      "editoria": "Inscrições",
+      "fonte": "Unlimited Sports"
+    },
+    {
+      "titulo_curto": "EUA: 144 medalhas no ano",
+      "titulo": "USA Triathlon fecha 2026 com 144 medalhas da elite",
+      "resumo": "Foram 62 ouros, 43 pratas e 39 bronzes, com 6 títulos mundiais. Taylor Knibb levou o Mundial de 70.3 e o de Ironman no mesmo ano.",
+      "numero": "144",
+      "editoria": "Resultados",
+      "fonte": "USA Triathlon (21/12/2026)"
+    },
+    {
+      "titulo_curto": "Knibb é a triatleta do ano",
+      "titulo": "Slowtwitch elege Taylor Knibb a triatleta do ano",
+      "resumo": "A americana venceu Kona em 8:36:29 e o Mundial de 70.3 em Nice. Na distância curta, a escolhida foi a francesa Cassandre Beaugrand, campeã olímpica.",
+      "numero": "8:36:29",
+      "editoria": "Bastidores",
+      "fonte": "Slowtwitch (20/12/2026)"
+    },
+    {
+      "titulo_curto": "Hidalgo no top 20 do ano",
+      "titulo": "Vitória de Hidalgo em Abu Dhabi entre as mais lidas de 2026",
+      "resumo": "O Triathlon Today começou a contagem das 20 matérias mais lidas do ano. A vitória do brasileiro na etapa da WTCS em Abu Dhabi ficou em 19º.",
+      "numero": "19º",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Today (21/12/2026)"
+    }
+  ]
+}

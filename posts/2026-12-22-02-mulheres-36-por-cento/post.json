@@ -1,5 +1,5 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "publicar_em": "2026-12-22T12:30:00-03:00",
   "tipo": "noticia",
   "estilo": "split",
@@ -12,5 +12,9 @@
     "imagens/05.jpg",
     "imagens/06.jpg",
     "imagens/07.jpg"
-  ]
+  ],
+  "media_id": "18262721614308648",
+  "link": "https://www.instagram.com/p/DhQ9p2CD4qp/",
+  "publicado_em": "2026-12-22T20:57:22+0000",
+  "story_id": "18114394607351042"
 }

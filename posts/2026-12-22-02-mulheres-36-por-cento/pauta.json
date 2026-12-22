@@ -1,0 +1,49 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "split",
+  "fonte": "Unlimited Sports, via Atleta Pro e Máquina do Esporte",
+  "fontes": [
+    "Atleta Pro (18/12/2026)",
+    "Máquina do Esporte (17/12/2026)",
+    "Brasil Inovador (20/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Estudo da Unlimited Sports · 2023 a 2026",
+    "numero": "36%",
+    "unidade": "mais mulheres inscritas",
+    "manchete": "Inscrições de mulheres no IRONMAN e Triday crescem 36%",
+    "dados": [
+      {
+        "rotulo": "Mulheres",
+        "valor": "+36%"
+      },
+      {
+        "rotulo": "Total",
+        "valor": "+24%"
+      },
+      {
+        "rotulo": "Fatia feminina",
+        "valor": "19,4%"
+      }
+    ]
+  },
+  "fato": "Somando IRONMAN Brasil, IRONMAN 70.3 e Triday Series, as inscrições de mulheres cresceram 36% de 2023 a 2026, segundo estudo da Unlimited Sports, organizadora das provas. O total subiu 24%.",
+  "numero": {
+    "valor": "662",
+    "legenda": "das 2.503 inscrições a mais no período foram de mulheres. A fatia feminina passou de 17,7% para 19,4% do total.",
+    "comparacao": [
+      {
+        "rotulo": "Total (2.503)",
+        "valor": 2503
+      },
+      {
+        "rotulo": "Mulheres (662)",
+        "valor": 662
+      }
+    ]
+  },
+  "contexto": "O Triday Series puxou a alta: as mulheres passaram de 24% para 31% dos inscritos. No IRONMAN Brasil, de 13% para 14%; no 70.3, de 18% para 19%.",
+  "por_que_importa": "Na longa distância, a mudança foi pequena: no IRONMAN Brasil, 86% dos inscritos ainda são homens. Somando os três circuitos, quatro em cada cinco.",
+  "o_que_observar": "Na mesma pesquisa, com 1.451 atletas, 47,3% disseram ganhar mais de R$ 20 mil por mês e a faixa de treino mais comum foi de 11 a 15 horas semanais."
+}

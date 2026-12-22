@@ -1,0 +1,55 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "raia",
+  "data": "22/12",
+  "itens": [
+    {
+      "titulo_curto": "Wilde é o triatleta do ano",
+      "titulo": "Slowtwitch elege Hayden Wilde o triatleta do ano",
+      "resumo": "O neozelandês venceu o Mundial de 70.3 em Nice (3:50:51) e a final do T100 no Catar (2:57:04). Na distância curta, o escolhido foi o australiano Matt Hauser.",
+      "numero": "2:57:04",
+      "editoria": "Bastidores",
+      "fonte": "Slowtwitch (22/12/2026)"
+    },
+    {
+      "titulo_curto": "Paratri: 18 provas em 2027",
+      "titulo": "Paratriathlon terá 18 provas em 13 países em 2027",
+      "resumo": "A World Triathlon incluiu cinco provas novas. A classificação para Los Angeles 2028 vai de 15/6/2027 a 14/6/2028, e o Mundial será em Hamburgo, de 10 a 12/9.",
+      "numero": "18",
+      "editoria": "Provas",
+      "fonte": "World Triathlon (21/12/2026)"
+    },
+    {
+      "titulo_curto": "Mulheres: +36% de inscrições",
+      "titulo": "Inscrições de mulheres crescem 36% nas provas da Unlimited",
+      "resumo": "Somando IRONMAN Brasil, IRONMAN 70.3 e Triday Series, de 2023 a 2026, segundo estudo da organizadora. O total subiu 24%, e a fatia feminina foi de 17,7% para 19,4%.",
+      "numero": "+36%",
+      "editoria": "Bastidores",
+      "fonte": "Unlimited Sports, via Máquina do Esporte"
+    },
+    {
+      "titulo_curto": "CBTri: confira seu resultado",
+      "titulo": "CBTri publica resultados e rankings de 2026",
+      "resumo": "A consulta é em resultados.triathlonbrasil.org.br/hub, sem cadastro. Achou erro? Faça o apontamento na página da prova até 15/1/2027. Depois, os resultados valem como finais.",
+      "numero": "15/1",
+      "editoria": "Resultados",
+      "fonte": "CBTri (18/12/2026)"
+    },
+    {
+      "titulo_curto": "Wilde é 5º no ciclocross",
+      "titulo": "Wilde, Frodeno e Van Riel trocam o tri pelo ciclocross",
+      "resumo": "Na Turbo Cross, em Hofstade (Bélgica), nesta terça (22/12), Hayden Wilde terminou em 5º. Jan Frodeno foi o 10º, e Marten Van Riel, o 13º.",
+      "numero": "5º",
+      "editoria": "Bastidores",
+      "fonte": "Tri Sport e CyclingFlash (22/12/2026)"
+    },
+    {
+      "titulo_curto": "Vácuo dos pros: de 12 m a 20 m",
+      "titulo": "Retrospectiva: em 2026, o vácuo dos pros passou a 20 m",
+      "resumo": "A Tri Sport começou a retrospectiva do ano. Em janeiro, o IRONMAN ampliou a zona de vácuo dos pros de 12 m para 20 m, no full e no 70.3. Amadores seguem com 12 m.",
+      "numero": "20 m",
+      "editoria": "Provas",
+      "fonte": "Tri Sport (22/12/2026)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Triathlete (21/12/2026)",
+  "fontes": [
+    "Triathlete (21/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Triathlete · participação nos EUA",
+    "numero": "+4,6%",
+    "unidade": "finishers IRONMAN",
+    "manchete": "Nos EUA, IRONMAN cresce 4,6% e Hyrox mais que dobra",
+    "dados": [
+      {
+        "rotulo": "IRONMAN",
+        "valor": "63.900"
+      },
+      {
+        "rotulo": "Por 70.3",
+        "valor": "~1.800"
+      },
+      {
+        "rotulo": "Hyrox",
+        "valor": "266.800"
+      }
+    ]
+  },
+  "fato": "Segundo levantamento da Triathlete, as provas IRONMAN nos EUA tiveram 63.900 finishers em 2026, alta de 4,6%. A média chegou a quase 1.800 por 70.3, a maior já registrada.",
+  "numero": {
+    "valor": "10",
+    "legenda": "provas IRONMAN nos EUA já esgotadas, contra 3 nesta época do ano passado, segundo a empresa.",
+    "comparacao": [
+      {
+        "rotulo": "Ano passado: 3",
+        "valor": 3
+      },
+      {
+        "rotulo": "Agora: 10",
+        "valor": 10
+      }
+    ]
+  },
+  "contexto": "Nas provas sancionadas pela USA Triathlon fora do IRONMAN, a projeção é de queda de 2,4%: cerca de 220 mil finishers em 861 provas.",
+  "por_que_importa": "O Hyrox, prova indoor de corrida e exercícios funcionais, cresceu mais de 150% nos EUA em 2026: 266.800 finishers em 14 provas.",
+  "o_que_observar": "Os números contam quem terminou, não inscritos, e ainda não incluem as provas do fim de 2026. O pico do triathlon americano foi em 2011, com 507 mil finishers."
+}

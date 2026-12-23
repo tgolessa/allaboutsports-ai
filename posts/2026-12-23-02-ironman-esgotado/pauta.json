@@ -1,0 +1,51 @@
+{
+  "tipo": "noticia",
+  "editoria": "Inscrições",
+  "estilo": "split",
+  "fonte": "Slowtwitch (22/12/2026)",
+  "fontes": [
+    "Slowtwitch (22/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Slowtwitch · inscrições 2027",
+    "numero": "4",
+    "unidade": "caminhos",
+    "manchete": "Esgotou? Quatro caminhos para entrar num IRONMAN lotado",
+    "dados": [
+      {
+        "rotulo": "Fundação",
+        "valor": "2x"
+      },
+      {
+        "rotulo": "Team IMF",
+        "valor": "US$ 4.050"
+      },
+      {
+        "rotulo": "XC",
+        "valor": "US$ 9 mil"
+      }
+    ]
+  },
+  "fato": "Para 2027, os IRONMAN de Hamburgo, Kalmar e Copenhague já esgotaram, e mais de 20 provas 70.3 na Europa estão lotadas, segundo a Slowtwitch.",
+  "numero": {
+    "valor": "US$ 9 mil",
+    "legenda": "é o preço aproximado do IRONMAN XC num full: vaga garantida mesmo em prova esgotada. No Texas, o pacote inclui hotel e área VIP.",
+    "comparacao": [
+      {
+        "rotulo": "Fundação (Lake Placid): US$ 2.244",
+        "valor": 2244
+      },
+      {
+        "rotulo": "Team IMF (meta do full): US$ 4.050",
+        "valor": 4050
+      },
+      {
+        "rotulo": "XC (full): cerca de US$ 9 mil",
+        "valor": 9000
+      }
+    ]
+  },
+  "contexto": "Fundação IRONMAN: paga-se o dobro, e metade vira doação. Team IMF, o time da fundação: arrecadar US$ 4.050 no full ou US$ 2.050 no 70.3. Novo em 2027: meta dividida em dupla.",
+  "por_que_importa": "Muito brasileiro mira prova nos EUA ou na Europa. Conhecer essas portas ajuda a não perder a temporada, mas todas custam bem mais que a inscrição comum.",
+  "o_que_observar": "O Team IMF vale só para provas nos EUA e no Canadá. Segundo a Slowtwitch, as vagas já acabaram no IRONMAN Texas, no IRONMAN California e no 70.3 Mont-Tremblant."
+}

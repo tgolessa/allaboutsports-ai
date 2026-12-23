@@ -1,0 +1,63 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "raia",
+  "data": "23/12",
+  "itens": [
+    {
+      "titulo_curto": "T50: título mundial em uma prova",
+      "titulo": "Mundial do T50 será decidido numa prova só, em Hamburgo",
+      "resumo": "No T50 (o antigo WTCS, da distância curta), leva o título quem cruzar primeiro em Hamburgo, em 11 e 12/9/2027. A prova vale 1.250 pontos; as demais etapas, 1.000.",
+      "numero": "1.250",
+      "editoria": "Provas",
+      "fonte": "Slowtwitch e Tri-Today (23/12/2026)"
+    },
+    {
+      "titulo_curto": "IRONMAN esgotado: 4 caminhos",
+      "titulo": "Esgotou? Quatro caminhos para entrar num IRONMAN lotado",
+      "resumo": "Hamburgo, Kalmar e Copenhague 2027 já lotaram, segundo a Slowtwitch. Restam a inscrição da Fundação IRONMAN (o dobro do preço), o Team IMF, a versão em dupla e o IRONMAN XC.",
+      "numero": "4",
+      "editoria": "Inscrições",
+      "fonte": "Slowtwitch (22/12/2026)"
+    },
+    {
+      "titulo_curto": "Quem faz Ironman no Brasil",
+      "titulo": "Quem faz Ironman no Brasil: renda alta e pós-graduação",
+      "resumo": "Na pesquisa da Unlimited Sports com 1.451 atletas, 47,3% ganham mais de R$ 20 mil por mês e 66,1% têm pós-graduação. O treino mais comum: de 11 a 15 horas semanais.",
+      "numero": "47,3%",
+      "editoria": "Bastidores",
+      "fonte": "Unlimited Sports, via Máquina do Esporte"
+    },
+    {
+      "titulo_curto": "LA28: Tertsch e Vilaça na frente",
+      "titulo": "Rumo a LA28: Lisa Tertsch e Vasco Vilaça lideram",
+      "resumo": "A alemã e o português estão no topo do ranking individual de classificação olímpica, segundo a Triathlon Magazine Canada. A janela de classificação vai até 18/5/2028.",
+      "numero": "",
+      "editoria": "Resultados",
+      "fonte": "Triathlon Magazine Canada (22/12/2026)"
+    },
+    {
+      "titulo_curto": "EUA: IRONMAN +4,6%, Hyrox +150%",
+      "titulo": "Nos EUA, IRONMAN cresce 4,6% e Hyrox mais que dobra",
+      "resumo": "Segundo a Triathlete, as provas IRONMAN no país tiveram 63.900 finishers em 2026. O Hyrox cresceu mais de 150%, para 266.800. Dez provas IRONMAN já esgotaram para 2027.",
+      "numero": "+4,6%",
+      "editoria": "Bastidores",
+      "fonte": "Triathlete (21/12/2026)"
+    },
+    {
+      "titulo_curto": "Charles-Barclay revê Kona",
+      "titulo": "Lucy Charles-Barclay revê o DNF em Kona e mira 2027",
+      "resumo": "A britânica abandonou de novo no Energy Lab, como em 2025. Operou um tendão da perna em janeiro, venceu Lanzarote e agora corre no Zwift enquanto planeja 2027.",
+      "numero": "",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Magazine Canada (23/12/2026)"
+    },
+    {
+      "titulo_curto": "Laidlow lança filme da temporada",
+      "titulo": "Sam Laidlow lança documentário de quase 1 hora sobre 2026",
+      "resumo": "O francês, campeão mundial de IRONMAN em 2023, manteve a tradição de fim de ano e publicou no YouTube o filme da temporada, que a Tri-Today define como de extremos.",
+      "numero": "",
+      "editoria": "Bastidores",
+      "fonte": "Tri-Today (23/12/2026)"
+    }
+  ]
+}

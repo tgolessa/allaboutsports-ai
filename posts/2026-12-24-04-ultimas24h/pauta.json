@@ -1,0 +1,39 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "24/12",
+  "itens": [
+    {
+      "titulo_curto": "Circuito 2027 tem 3 etapas no Brasil",
+      "titulo": "Florianópolis, Rio e Fortaleza no circuito mundial de 2027",
+      "resumo": "O calendário do Triathlon World Tour (T100 e T50, a antiga WTCS) tem 62 provas. No Brasil: Florianópolis (17 e 18/4), Rio (14 e 15/8) e Fortaleza (28 e 29/8).",
+      "numero": "62",
+      "editoria": "Provas",
+      "fonte": "World Triathlon (23/12/2026)"
+    },
+    {
+      "titulo_curto": "Catar recebe as finais até 2029",
+      "titulo": "Catar recebe as finais do circuito mundial até 2029",
+      "resumo": "Acordo de três anos da Visit Qatar com a PTO, dona do T100, leva a Doha a final do T50 (26 e 27/11/2027) e o Mundial do T100 (3 e 4/12).",
+      "numero": "3 anos",
+      "editoria": "Provas",
+      "fonte": "The Peninsula, QNA e Sportcal (24/12/2026)"
+    },
+    {
+      "titulo_curto": "Antártida terá triatlo de 100 km",
+      "titulo": "Antártida deve receber seu primeiro triatlo em 2027",
+      "resumo": "Segundo a Folhapress, cerca de 20 atletas devem nadar 1 km em água perto de 0°C, pedalar 66 km de mountain bike e correr 33 km, entre 26/2 e 8/3/2027.",
+      "numero": "100 km",
+      "editoria": "Provas",
+      "fonte": "Folhapress, via Bem Paraná (23/12/2026)"
+    },
+    {
+      "titulo_curto": "Kona 2027: 2 rotas para o amador",
+      "titulo": "Kona 2027: as duas rotas para a vaga amadora",
+      "resumo": "Segundo a TrainerRoad, o amador chega ao Mundial de 9/10/2027 vencendo a categoria numa classificatória ou pelo tempo ajustado à idade (Kona Standard), no Performance Pool.",
+      "numero": "2",
+      "editoria": "Inscrições",
+      "fonte": "TrainerRoad (atualizado em 25/11/2026)"
+    }
+  ]
+}

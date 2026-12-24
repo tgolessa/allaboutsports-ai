@@ -1,0 +1,47 @@
+{
+  "tipo": "noticia",
+  "editoria": "Inscrições",
+  "estilo": "lava",
+  "fonte": "TrainerRoad (atualizado em 25/11/2026)",
+  "fontes": [
+    "TrainerRoad (atualizado em 25/11/2026)"
+  ],
+  "capa": {
+    "prefixo": "TrainerRoad · Kona 2027",
+    "numero": "2",
+    "unidade": "caminhos até Kona",
+    "manchete": "Kona 2027: as duas rotas para a vaga amadora",
+    "dados": [
+      {
+        "rotulo": "Kona",
+        "valor": "9/10/27"
+      },
+      {
+        "rotulo": "Temporada desde",
+        "valor": "22/8/26"
+      },
+      {
+        "rotulo": "Rotas",
+        "valor": "2"
+      }
+    ]
+  },
+  "fato": "Segundo a TrainerRoad, o amador chega a Kona, em 9/10/2027, de dois jeitos: vencendo a categoria numa prova classificatória ou com tempo perto do Kona Standard, no Performance Pool.",
+  "numero": {
+    "valor": "0,9401",
+    "legenda": "é o fator do Kona Standard para homens de 45 a 49 anos. Ele ajusta o tempo de prova pela idade para comparar atletas de categorias diferentes.",
+    "comparacao": [
+      {
+        "rotulo": "Homens 30-34: 1,0000",
+        "valor": 100
+      },
+      {
+        "rotulo": "Homens 45-49: 0,9401",
+        "valor": 94.01
+      }
+    ]
+  },
+  "contexto": "Valem as provas de distância completa da temporada 2027, que começou no IRONMAN Tallinn, em 22/8/2026. Desde novembro de 2025, as vagas são separadas entre homens e mulheres.",
+  "por_que_importa": "Quem não vence a categoria ainda pode ir a Kona pelo tempo ajustado à idade. Conhecer o fator da sua faixa ajuda a entender suas chances na prova escolhida.",
+  "o_que_observar": "Segundo a TrainerRoad, ainda não é público se os fatores mudam para 2027. As regras oficiais ficam no site do IRONMAN."
+}

@@ -1,0 +1,47 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "peito",
+  "fonte": "World Triathlon (23/12/2026)",
+  "fontes": [
+    "World Triathlon (23/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "World Triathlon · calendário 2027",
+    "numero": "62",
+    "unidade": "provas no circuito",
+    "manchete": "Circuito mundial de 2027 tem 62 provas, 3 no Brasil",
+    "dados": [
+      {
+        "rotulo": "Florianópolis",
+        "valor": "17-18/4"
+      },
+      {
+        "rotulo": "Rio",
+        "valor": "14-15/8"
+      },
+      {
+        "rotulo": "Fortaleza",
+        "valor": "28-29/8"
+      }
+    ]
+  },
+  "fato": "A World Triathlon divulgou em 23/12 o calendário de 2027 do Triathlon World Tour, que reúne o T100 e o T50 (a antiga WTCS, de distância olímpica): 62 provas.",
+  "numero": {
+    "valor": "US$ 5 mi",
+    "legenda": "em prêmios no T50 em 2027, o maior valor da história da distância curta, segundo a World Triathlon.",
+    "comparacao": [
+      {
+        "rotulo": "Etapa T50: US$ 200 mil",
+        "valor": 200
+      },
+      {
+        "rotulo": "Etapa T50 Cup: US$ 60 mil",
+        "valor": 60
+      }
+    ]
+  },
+  "contexto": "O título mundial do T50 sai numa prova só, em Hamburgo, em 11 e 12/9. A temporada fecha em Doha, no Catar: final do T50 em 26 e 27/11 e Mundial do T100 em 3 e 4/12.",
+  "por_que_importa": "Florianópolis (17 e 18/4), Rio (14 e 15/8, etapa T50 Cup) e Fortaleza (28 e 29/8) estão no calendário. Dá para ver a elite mundial de perto sem sair do país.",
+  "o_que_observar": "A semana final em Doha vira um festival de 9 dias, com provas para o público: natação, corrida, aquathlon, duathlon e revezamento. O comunicado não detalha como se inscrever."
+}

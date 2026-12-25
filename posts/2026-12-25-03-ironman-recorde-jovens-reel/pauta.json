@@ -1,0 +1,30 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "split",
+  "fonte": "Slowtwitch (24/12/2026)",
+  "fontes": ["Slowtwitch, números do IRONMAN (24/12/2026)", "the5krunner (24/12/2026)"],
+  "capa": {
+    "prefixo": "Slowtwitch · balanço do IRONMAN 2026",
+    "numero": "300 mil",
+    "unidade": "inscritos em Ironman e 70.3",
+    "manchete": "IRONMAN bate recorde puxado por quem tem menos de 30",
+    "dados": [
+      {"rotulo": "Inscritos", "valor": "+15%"},
+      {"rotulo": "Sub-30", "valor": "+40%"},
+      {"rotulo": "Idade média", "valor": "38"}
+    ]
+  },
+  "fato": "Segundo o IRONMAN, via Slowtwitch (24/12), Ironman e 70.3 passaram de 300 mil inscritos em 2026, alta de 15% sobre 2025. O recorde anterior, de 2019, tinha mais de 270 mil.",
+  "numero": {
+    "valor": "40%",
+    "legenda": "foi a alta de atletas com menos de 30 anos em 2026. Segundo o IRONMAN, 80% deles eram estreantes.",
+    "comparacao": [
+      {"rotulo": "Sub-30 em 2025: +35%", "valor": 35},
+      {"rotulo": "Sub-30 em 2026: +40%", "valor": 40}
+    ]
+  },
+  "contexto": "A idade média global caiu de 41 anos, em 2019, para 38 em 2026. E mais de 58 mil mulheres largaram em 2026, recorde, segundo a empresa.",
+  "por_que_importa": "Para 2027, 56 provas já esgotaram, 75% a mais que nesta época do ano passado. Quem mira Ironman ou 70.3 tem menos tempo para decidir.",
+  "o_que_observar": "O IRONMAN não divulga o método das contas. O site the5krunner apontou que a alta de mulheres não fecha com os números anteriores."
+}

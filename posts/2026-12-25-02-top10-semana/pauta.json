@@ -1,0 +1,18 @@
+{
+  "tipo": "semanal",
+  "estilo": "raia",
+  "semana": 52,
+  "periodo": "21–25 DEZ 2026",
+  "noticias": [
+    {"titulo_curto": "Circuito 2027 tem 3 etapas no Brasil", "titulo": "Circuito mundial de 2027 tem 62 provas, 3 no Brasil", "resumo": "O Triathlon World Tour, que reúne T100 e T50 (a antiga WTCS), passa por Florianópolis (17 e 18/4), Rio (14 e 15/8) e Fortaleza (28 e 29/8).", "numero": "62", "editoria": "Provas", "fonte": "World Triathlon"},
+    {"titulo_curto": "Mundial do T50 numa prova só", "titulo": "Título mundial do T50 sai numa prova única, em Hamburgo", "resumo": "Leva o título quem vencer em Hamburgo, em 11 e 12/9/2027. A temporada fecha em Doha, no Catar, com o Mundial do T100 em 3 e 4/12.", "numero": "11/9", "editoria": "Provas", "fonte": "World Triathlon"},
+    {"titulo_curto": "Mulheres: +36% de inscrições", "titulo": "Inscrições de mulheres crescem 36% nas provas da Unlimited", "resumo": "Somando IRONMAN Brasil, 70.3 e Triday Series, de 2023 a 2026, segundo estudo da organizadora. No IRONMAN Brasil, 86% dos inscritos ainda são homens.", "numero": "+36%", "editoria": "Bastidores", "fonte": "Unlimited Sports"},
+    {"titulo_curto": "Quem faz Ironman no Brasil", "titulo": "Quem faz Ironman no Brasil: renda alta e pós-graduação", "resumo": "Na pesquisa com 1.451 atletas, 47,3% ganham mais de R$ 20 mil por mês e 66,1% têm pós-graduação. O treino mais comum: de 11 a 15 horas semanais.", "numero": "47,3%", "editoria": "Bastidores", "fonte": "Unlimited Sports, via Máquina do Esporte"},
+    {"titulo_curto": "Knibb e Wilde, triatletas do ano", "titulo": "Slowtwitch elege Taylor Knibb e Hayden Wilde os triatletas do ano", "resumo": "Knibb venceu Kona (8:36:29) e o Mundial de 70.3. Wilde levou o Mundial de 70.3 e a final do T100. Na curta, Beaugrand e Matt Hauser.", "numero": "8:36:29", "editoria": "Bastidores", "fonte": "Slowtwitch"},
+    {"titulo_curto": "CBTri: confira seu resultado", "titulo": "CBTri publica resultados e rankings de 2026", "resumo": "A consulta é em resultados.triathlonbrasil.org.br/hub, sem cadastro. Achou erro? Aponte na página da prova até 15/1/2027.", "numero": "15/1", "editoria": "Resultados", "fonte": "CBTri"},
+    {"titulo_curto": "IRONMAN esgotado: 4 caminhos", "titulo": "Esgotou? Quatro caminhos para entrar num IRONMAN lotado", "resumo": "Hamburgo, Kalmar e Copenhague 2027 já lotaram. Restam a Fundação IRONMAN (o dobro do preço), o Team IMF, a versão em dupla e o IRONMAN XC.", "numero": "4", "editoria": "Inscrições", "fonte": "Slowtwitch"},
+    {"titulo_curto": "Kona 2027: 2 rotas amadoras", "titulo": "Kona 2027: as duas rotas para a vaga amadora", "resumo": "Segundo a TrainerRoad, o amador chega ao Mundial de 9/10/2027 vencendo a categoria numa classificatória ou pelo tempo ajustado à idade, o Kona Standard.", "numero": "2", "editoria": "Inscrições", "fonte": "TrainerRoad"},
+    {"titulo_curto": "Paratri: 18 provas em 2027", "titulo": "Paratriathlon terá 18 provas em 13 países em 2027", "resumo": "São cinco provas novas. A classificação para Los Angeles 2028 vai de 15/6/2027 a 14/6/2028, e o Mundial será em Hamburgo, de 10 a 12/9.", "numero": "18", "editoria": "Provas", "fonte": "World Triathlon"},
+    {"titulo_curto": "Caiu na bike, chegou com as filhas", "titulo": "Rennan Carsten caiu na bike e cruzou a chegada com as filhas", "resumo": "Na etapa de Santos do Troféu Brasil, ele terminou de mãos dadas com as filhas, de 8 e 3 anos. O vídeo da chegada viralizou.", "numero": "2", "editoria": "Bastidores", "fonte": "Estadão Conteúdo, O Tempo"}
+  ]
+}

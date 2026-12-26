@@ -1,0 +1,30 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Triathlon Magazine Canada (22/12/2026)",
+  "fontes": [
+    "Triathlon Magazine Canada (22/12/2026)",
+    "TRI247 (06/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "IRONMAN Western Australia · 2026",
+    "numero": "200 W",
+    "unidade": "no começo do pedal, com dor no nervo",
+    "manchete": "Com dor no nervo, Laundry foi 3º e mira Kona",
+    "dados": [
+      {"rotulo": "Tempo", "valor": "7:36:37"},
+      {"rotulo": "Chegada", "valor": "3º"},
+      {"rotulo": "Saiu da água", "valor": "16º"}
+    ]
+  },
+  "fato": "O canadense Jackson Laundry, de 33 anos, foi 3º no IRONMAN Western Australia, em 7:36:37, atrás de Jelle Geens (7:33:09) e Nick Thompson (7:34:34).",
+  "numero": {
+    "valor": "3:12",
+    "legenda": "era a desvantagem dele para os líderes ao sair da água, em 16º. Mesmo assim, chegou à T2 cerca de 90 segundos na frente.",
+    "comparacao": []
+  },
+  "contexto": "Uma dor no nervo, do glúteo ao posterior da coxa, travou o início do pedal. Ele contou que só conseguia empurrar uns 200 watts e estima ter perdido dois minutos.",
+  "por_que_importa": "Segundo a revista, a vaga para Kona 2027 já está garantida. Ele abre a temporada no IRONMAN Nova Zelândia, atrás de pontos do Pro Series, o circuito pro do IRONMAN.",
+  "o_que_observar": "Laundry ainda não decidiu se vai ao Mundial de 70.3, em Chattanooga. Diz que isso pode custar em Kona pelo menos um minuto, talvez de três a oito."
+}

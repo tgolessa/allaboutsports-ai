@@ -1,0 +1,33 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "Sports Medicine and Health Science (aceito em 01/12/2026)",
+  "fontes": [
+    "Kipp e Joyner, Sports Medicine and Health Science (aceito em 01/12/2026)",
+    "Mougin e outros, Sports Medicine (agosto/2026)"
+  ],
+  "capa": {
+    "prefixo": "Revisão · Mayo Clinic",
+    "numero": "3",
+    "unidade": "pilares do desempenho de endurance",
+    "manchete": "Um século de campeões: o que define o atleta de endurance",
+    "dados": [
+      {"rotulo": "VO2máx", "valor": "65-76%"},
+      {"rotulo": "Economia", "valor": "20-24%"},
+      {"rotulo": "Fração", "valor": "4-11%"}
+    ]
+  },
+  "fato": "Shalaya Kipp e Michael Joyner, da Mayo Clinic (EUA), revisaram cem anos de dados de campeões de endurance. O artigo foi aceito em 1º/12/2026 pela Sports Medicine and Health Science.",
+  "numero": {
+    "valor": "84,4",
+    "legenda": "era o VO2máx de Steve Prefontaine, em ml/kg/min. Frank Shorter tinha 71,3, e os dois correram os 10.000 m quase no mesmo tempo: 27:43,6 e 27:45,9.",
+    "comparacao": [
+      {"rotulo": "Shorter: 71,3", "valor": 71.3},
+      {"rotulo": "Prefontaine: 84,4", "valor": 84.4}
+    ]
+  },
+  "contexto": "Num estudo com 888 corredores e ciclistas, do amador ao nível mundial, o VO2máx explicou de 65% a 76% das diferenças de desempenho, a economia de 20% a 24% e a fração usada de 4% a 11%.",
+  "por_que_importa": "VO2máx alto ajuda, mas não decide tudo. A economia pesa e pode melhorar com os anos: Paula Radcliffe ganhou cerca de 15% de economia de corrida em 11 anos.",
+  "o_que_observar": "É uma revisão, ainda em versão pré-publicação. O estudo dos 888 mediu o desempenho no laboratório, não em prova, e nenhum dos dados citados é de triatletas."
+}

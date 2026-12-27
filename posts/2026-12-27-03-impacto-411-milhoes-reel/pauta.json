@@ -1,0 +1,56 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "split",
+  "fonte": "Unlimited Sports, via Máquina do Esporte e Atleta Pro",
+  "fontes": [
+    "Unlimited Sports, via Máquina do Esporte (17/12/2026)",
+    "Atleta Pro (18/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Unlimited Sports · balanço de 2026",
+    "numero": "R$ 411 mi",
+    "unidade": "movimentados em 7 provas",
+    "manchete": "Ironman e 70.3 movimentaram R$ 411 milhões no Brasil",
+    "dados": [
+      {
+        "rotulo": "Provas",
+        "valor": "7"
+      },
+      {
+        "rotulo": "Cidades",
+        "valor": "6"
+      },
+      {
+        "rotulo": "Inscrições",
+        "valor": "11,6 mil"
+      }
+    ]
+  },
+  "fato": "Segundo levantamento da Unlimited Sports, organizadora das provas no Brasil, os 7 Ironman e 70.3 de 2026 movimentaram R$ 411,4 milhões em 6 cidades.",
+  "numero": {
+    "valor": "R$ 207 mi",
+    "legenda": "em Florianópolis: R$ 144 milhões do IRONMAN Brasil e R$ 63 milhões do 70.3.",
+    "comparacao": [
+      {
+        "rotulo": "Aracaju: R$ 45,5 mi",
+        "valor": 45.5
+      },
+      {
+        "rotulo": "São Paulo: R$ 54 mi",
+        "valor": 54
+      },
+      {
+        "rotulo": "Rio: R$ 54 mi",
+        "valor": 54
+      },
+      {
+        "rotulo": "Florianópolis: R$ 207 mi",
+        "valor": 207
+      }
+    ]
+  },
+  "contexto": "Rio e São Paulo ficaram com R$ 54 milhões cada. Aracaju teve R$ 45,5 milhões, Brasília R$ 25,8 milhões e Curitiba R$ 25,1 milhões.",
+  "por_que_importa": "Números assim pesam quando uma cidade decide receber uma prova. Goiânia estreia em 18/7/2027, e o prefeito Sandro Mabel fala em cerca de R$ 35 milhões.",
+  "o_que_observar": "São estimativas da própria organizadora. Nem a Máquina do Esporte nem a Atleta Pro descrevem o método usado no cálculo."
+}

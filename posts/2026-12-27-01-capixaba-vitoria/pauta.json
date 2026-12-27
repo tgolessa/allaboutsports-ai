@@ -1,0 +1,13 @@
+{
+  "tipo": "nota",
+  "editoria": "Inscrições",
+  "estilo": "peito",
+  "fonte": "Capixaba de Ferro",
+  "fontes": ["Capixaba de Ferro (site e regulamento Sprint/Standard 2027, consultados em 27/12/2026)", "Unlimited Sports (IRONMAN 70.3 Curitiba)"],
+  "prefixo": "Domingo, 21/3/2027 · Vitória (ES)",
+  "numero": "R$ 695",
+  "unidade": "Sprint, mais taxas",
+  "manchete": "Capixaba de Ferro: inscrições abertas para Vitória, em março",
+  "contexto": "A etapa de 21/3/2027, na Praia de Camburi, em Vitória (ES), tem Sprint e Standard. Segundo o regulamento, o Sprint custa R$ 695 e o Standard, R$ 825, mais taxas.",
+  "por_que_importa": "O limite é de 1.000 vagas, com inscrição até 14/3. Cai no mesmo domingo do IRONMAN 70.3 Curitiba. Em Guarapari, o organizador marcou Standard e Half em 1/8 e o Full em 19/9."
+}

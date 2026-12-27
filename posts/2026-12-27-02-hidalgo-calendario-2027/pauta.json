@@ -1,0 +1,40 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Olimpíada Todo Dia, Tri Sport",
+  "fontes": [
+    "Olimpíada Todo Dia (25/12/2026)",
+    "Olimpíada Todo Dia (28/11/2026)",
+    "Tri Sport (03/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Olimpíada Todo Dia · 25/12/2026",
+    "numero": "7",
+    "unidade": "provas no plano de 2027",
+    "manchete": "Do Pan de Lima ao evento-teste: o 2027 de Hidalgo",
+    "dados": [
+      {
+        "rotulo": "Março",
+        "valor": "Abu Dhabi"
+      },
+      {
+        "rotulo": "Agosto · Pan",
+        "valor": "Lima"
+      },
+      {
+        "rotulo": "Setembro",
+        "valor": "Final"
+      }
+    ]
+  },
+  "fato": "Segundo o Olimpíada Todo Dia (25/12), Miguel Hidalgo abre 2027 em Abu Dhabi, no fim de março. Depois vêm Samarcanda (Uzbequistão) em abril, Roma em junho e o evento-teste olímpico em julho.",
+  "numero": {
+    "valor": "49:02",
+    "legenda": "foi o tempo da vitória no sprint da WTCS de Abu Dhabi, em 13/11. Em 2026, ele ainda foi prata em Yokohama e em Alghero.",
+    "comparacao": []
+  },
+  "contexto": "Em agosto, ele defende nos Jogos Pan-Americanos de Lima o ouro conquistado em Santiago 2023. Em setembro, vêm a Grande Final do Mundial e a etapa de Weihai, na China.",
+  "por_que_importa": "É o último ano cheio antes de LA 2028, quando ele terá 27 anos. A pré-temporada será na Espanha, em janeiro e fevereiro, com períodos em altitude antes de cada prova.",
+  "o_que_observar": "Em novembro, ao mesmo site, ele disse querer um calendário focado em virar um atleta melhor, e não em buscar pontos. A vaga olímpica ainda não é oficial."
+}

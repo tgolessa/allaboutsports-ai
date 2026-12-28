@@ -1,0 +1,30 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "Rouvy, via endurance.biz, BikeBiz e tri-mag.de",
+  "fontes": ["Rouvy, via endurance.biz (17/12/2026)", "BikeBiz (17/12/2026)", "tri-mag.de (25/12/2026)"],
+  "capa": {
+    "prefixo": "Rouvy · balanço de 2026",
+    "numero": "40%",
+    "unidade": "mais tempo no rolo",
+    "manchete": "Triatletas pedalaram 40% mais no rolo, diz a Rouvy",
+    "dados": [
+      {"rotulo": "Usuários", "valor": "460 mil"},
+      {"rotulo": "Minutos", "valor": "724 mi"},
+      {"rotulo": "Estruturados", "valor": "1 em 4"}
+    ]
+  },
+  "fato": "Segundo o balanço da Rouvy, app de ciclismo virtual, triatletas passaram 40% mais tempo pedalando em casa que os outros usuários, de novembro de 2025 a novembro de 2026.",
+  "numero": {
+    "valor": "37%",
+    "legenda": "de quem pedalou no rolo no inverno seguiu nele no verão de 2026, na Europa e na América do Norte. Em 2022, eram 23%.",
+    "comparacao": [
+      {"rotulo": "2022", "valor": 23},
+      {"rotulo": "2026", "valor": 37}
+    ]
+  },
+  "contexto": "Foram mais de 460 mil usuários e 724 milhões de minutos pedalados. Mais de um em cada quatro treinos foi estruturado ou teste de FTP.",
+  "por_que_importa": "Entre quem testou o FTP ao menos duas vezes, com quatro semanas ou mais de intervalo, 64% melhoraram. O ganho mediano foi de 15 W, cerca de 7%.",
+  "o_que_observar": "São dados da própria empresa, sem revisão independente. O pico de uso foi às terças, às 18h, e o número de mulheres cresceu cerca de 42%."
+}

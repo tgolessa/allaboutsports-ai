@@ -1,0 +1,51 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Triathlon Magazine Canada",
+  "fontes": [
+    "Triathlon Magazine Canada (27/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Triathlon Magazine Canada · 27/12/2026",
+    "numero": "1.696",
+    "unidade": "km de prova em 2026",
+    "manchete": "Hirsch fez quase o dobro dos km de Wilde",
+    "dados": [
+      {
+        "rotulo": "Hirsch",
+        "valor": "11 provas"
+      },
+      {
+        "rotulo": "Wilde",
+        "valor": "12 provas"
+      },
+      {
+        "rotulo": "Draper",
+        "valor": "11 provas"
+      }
+    ]
+  },
+  "fato": "Segundo a Triathlon Magazine Canada, o alemão Wilhelm Hirsch, de 28 anos, fez 11 provas em 2026: 4 Ironman, 3 70.3, 3 T100 e o Mundial de Longa Distância.",
+  "numero": {
+    "valor": "94%",
+    "legenda": "a mais em quilômetros que Hayden Wilde, que fez 12 provas, quase todas mais curtas: cerca de 872 km somados.",
+    "comparacao": [
+      {
+        "rotulo": "Wilde: 872 km",
+        "valor": 872
+      },
+      {
+        "rotulo": "Draper: 1.314 km",
+        "valor": 1314
+      },
+      {
+        "rotulo": "Hirsch: 1.696 km",
+        "valor": 1696
+      }
+    ]
+  },
+  "contexto": "Hirsch nadou 29,9 km, pedalou 1.350 km e correu 316,1 km em prova. O britânico Will Draper, de 26 anos, também fez 11 provas e somou 1.314,4 km.",
+  "por_que_importa": "Um amador que faz um Ironman e dois 70.3 no ano soma cerca de 452 km de prova. Hirsch fez quase quatro vezes isso, entre abril e dezembro.",
+  "o_que_observar": "Wilde, o mais ativo em número de provas, venceu o Mundial de 70.3 e foi bicampeão do T100. A revista promete para hoje a contagem das mulheres."
+}

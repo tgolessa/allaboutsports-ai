@@ -1,0 +1,39 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "split",
+  "data": "28/12",
+  "itens": [
+    {
+      "titulo_curto": "Mundial volta a ser em prova única",
+      "titulo": "Mundial de 2027 será decidido em uma prova, em Hamburgo",
+      "resumo": "O título mundial do circuito T50 (a antiga WTCS) sai de uma só prova, em 11 e 12/9/2027. O português Vasco Vilaça, campeão de 2026, defende o título lá.",
+      "numero": "1 prova",
+      "editoria": "Provas",
+      "fonte": "Lusa, via Record, e Dia de Jogo (28/12/2026)"
+    },
+    {
+      "titulo_curto": "Retrospectiva: Hidalgo nº 1 do mundo",
+      "titulo": "Retrospectiva 2026: junho, o mês de Hidalgo nº 1 do mundo",
+      "resumo": "A Tri Sport relembra: na primeira semana de junho, Miguel Hidalgo virou nº 1 do ranking da World Triathlon, com 6.703,27 pontos, à frente de Matt Hauser e Vilaça.",
+      "numero": "nº 1",
+      "editoria": "Resultados",
+      "fonte": "Tri Sport (28/12/2026)"
+    },
+    {
+      "titulo_curto": "Hirsch somou 1.696 km de prova",
+      "titulo": "Hirsch fez 1.696 km de prova em 2026",
+      "resumo": "Segundo a Triathlon Magazine Canada, o alemão Wilhelm Hirsch fez 11 provas no ano, 4 delas Ironman. Hayden Wilde fez 12, mais curtas, e somou cerca de 872 km.",
+      "numero": "1.696 km",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Magazine Canada (27/12/2026)"
+    },
+    {
+      "titulo_curto": "La Paz, na Argentina, em janeiro",
+      "titulo": "Triatlo Internacional de La Paz será em 15 e 16/1",
+      "resumo": "A prova em Entre Ríos, na Argentina, tem distância olímpica sem vácuo (2,2 km, 40 km e 10 km) e sprint com vácuo (1 km, 20 km e 5 km). Natação no rio Paraná.",
+      "numero": "15 e 16/1",
+      "editoria": "Provas",
+      "fonte": "Análisis Digital (28/12/2026)"
+    }
+  ]
+}

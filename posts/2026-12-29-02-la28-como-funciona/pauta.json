@@ -1,0 +1,39 @@
+{
+  "tipo": "noticia",
+  "editoria": "Provas",
+  "estilo": "split",
+  "fonte": "Triathlon Magazine Canada, Tri Sport",
+  "fontes": [
+    "Triathlon Magazine Canada (22/12/2026)",
+    "Tri Sport (03/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Triathlon Magazine Canada · 22/12/2026",
+    "numero": "21",
+    "unidade": "vagas por gênero no ranking individual",
+    "manchete": "LA 2028: como funciona a corrida pela vaga olímpica",
+    "dados": [
+      {
+        "rotulo": "Prazo",
+        "valor": "18/5/2028"
+      },
+      {
+        "rotulo": "Resultados que contam",
+        "valor": "12"
+      },
+      {
+        "rotulo": "Por país",
+        "valor": "2 ou 3"
+      }
+    ]
+  },
+  "fato": "A classificação para Los Angeles abriu em 18/5/2026 e fecha em 18/5/2028. Contam os 12 melhores resultados de cada atleta, no máximo 7 em cada período de 12 meses.",
+  "numero": {
+    "valor": "40%",
+    "legenda": "das vagas vão para o país-sede e para o revezamento misto. EUA e França, campeã mundial do revezamento em 2026, já têm 2 por gênero.",
+    "comparacao": []
+  },
+  "contexto": "Pelo ranking individual saem 21 vagas por gênero. Cada país leva até 2, ou até 3 se tiver três atletas entre os 30 primeiros no fechamento.",
+  "por_que_importa": "A vaga é do país, não do atleta. Segundo a Tri Sport (03/12), Miguel Hidalgo era o 6º do ranking de classificação olímpica no início de dezembro.",
+  "o_que_observar": "Hoje lideram a alemã Lisa Tertsch e o português Vasco Vilaça. Mais 2 vagas por gênero saem do Mundial de revezamento misto de 2027."
+}

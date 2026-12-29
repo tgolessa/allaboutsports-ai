@@ -1,0 +1,39 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Triathlon Magazine Canada, TRI247",
+  "fontes": [
+    "Triathlon Magazine Canada (23/12/2026)",
+    "TRI247 (19/10/2026)"
+  ],
+  "capa": {
+    "prefixo": "Lucy Charles-Barclay · Grã-Bretanha · Kona",
+    "numero": "2 DNF",
+    "unidade": "seguidos em Kona",
+    "manchete": "Charles-Barclay: em Kona, ou você vence ou se arrasta",
+    "dados": [
+      {
+        "rotulo": "2023",
+        "valor": "Campeã"
+      },
+      {
+        "rotulo": "2025",
+        "valor": "DNF"
+      },
+      {
+        "rotulo": "2026",
+        "valor": "DNF"
+      }
+    ]
+  },
+  "fato": "Em vídeo no YouTube, comentado pela Triathlon Magazine Canada (23/12), a britânica revê o abandono em Kona: de novo no Energy Lab, quase no mesmo ponto de 2025.",
+  "numero": {
+    "valor": "3 min",
+    "legenda": "atrás de Taylor Knibb, a futura campeã, na T2. Segundo o TRI247, Lucy saiu da água em primeiro.",
+    "comparacao": []
+  },
+  "contexto": "Ela operou um tendão da panturrilha (plantar delgado) em janeiro e começou o ano atrasada. Mesmo assim, venceu em Lanzarote e correu Roth.",
+  "por_que_importa": "Lucy diz que o otimismo a cegou: com o treino que fez em 2026, um top 5 já seria uma boa meta. Em 2023, ela venceu, mas quase destruiu o corpo.",
+  "o_que_observar": "Ainda não há plano para 2027. Por ora, ela treina com o marido e técnico, Reece, corre com os cachorros e faz provas no Zwift."
+}

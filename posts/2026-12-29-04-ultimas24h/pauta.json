@@ -1,0 +1,47 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "raia",
+  "data": "29/12",
+  "itens": [
+    {
+      "titulo_curto": "Blummenfelt deixa a Cadex",
+      "titulo": "Blummenfelt encerra parceria de seis anos com a Cadex",
+      "resumo": "Segundo a Front Pack Sports, o norueguês, campeão olímpico em Tóquio e mundial de Ironman em 2022, deixa a marca. O novo patrocinador de bike ainda não foi anunciado.",
+      "numero": "6 anos",
+      "editoria": "Bastidores",
+      "fonte": "Front Pack Sports (29/12/2026)"
+    },
+    {
+      "titulo_curto": "Lahna cruzou os EUA em triathlon",
+      "titulo": "Mohamed Lahna cruzou os EUA em um triathlon solidário",
+      "resumo": "O paratriatleta, prata em Paris 2024, nadou ao redor de Manhattan, pedalou até Las Vegas e correu até Los Angeles: mais de 5.300 km. Arrecadou cerca de US$ 176 mil.",
+      "numero": "5.300 km",
+      "editoria": "Bastidores",
+      "fonte": "Challenged Athletes Foundation (29/12/2026)"
+    },
+    {
+      "titulo_curto": "Pohle somou 1.355 km de prova",
+      "titulo": "Pohle fez 11 provas em 2026, mas foi a que mais rodou",
+      "resumo": "Na contagem da Triathlon Magazine Canada, a alemã Caroline Pohle venceu 5 provas e estreou no Ironman em Roth. Nicole van der Kaay largou 13 vezes e somou 860 km.",
+      "numero": "1.355 km",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Magazine Canada (28/12/2026)"
+    },
+    {
+      "titulo_curto": "Charles-Barclay revê Kona",
+      "titulo": "Lucy Charles-Barclay revê o segundo DNF seguido em Kona",
+      "resumo": "Em vídeo no YouTube, a britânica conta que abandonou de novo no Energy Lab. Para ela, o otimismo cegou: com o treino de 2026, top 5 seria boa meta.",
+      "numero": "2 DNF",
+      "editoria": "Bastidores",
+      "fonte": "Triathlon Magazine Canada (23/12/2026)"
+    },
+    {
+      "titulo_curto": "Benito volta a treinar sem dor",
+      "titulo": "Antonio Benito começa 2027 sem dor após tratar tendões",
+      "resumo": "3º no Ironman Frankfurt em 2026, ele fez 11 provas internacionais no ano. Tratou uma sobrecarga no tibial posterior com plasma rico em plaquetas e voltou a treinar.",
+      "numero": "11 provas",
+      "editoria": "Treino",
+      "fonte": "Triatlon Channel (29/12/2026)"
+    }
+  ]
+}

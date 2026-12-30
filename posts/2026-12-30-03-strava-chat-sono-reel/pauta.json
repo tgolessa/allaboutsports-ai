@@ -1,0 +1,40 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "raia",
+  "fonte": "Wareable, the5krunner, Gadgets & Wearables",
+  "fontes": [
+    "Wareable (17/12/2026)",
+    "the5krunner (17/12/2026)",
+    "Gadgets & Wearables (18/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Strava · teste desde 16/12/2026",
+    "numero": "30 dias",
+    "unidade": "de dados de sono e recuperação",
+    "manchete": "Strava testa chat de IA que cruza treino e sono",
+    "dados": [
+      {
+        "rotulo": "Teste",
+        "valor": "16/12"
+      },
+      {
+        "rotulo": "Idioma",
+        "valor": "inglês"
+      },
+      {
+        "rotulo": "Ampliação",
+        "valor": "jan/2027"
+      }
+    ]
+  },
+  "fato": "O Strava abriu em 16/12 o teste de um chat com IA para um grupo pequeno de assinantes, no iPhone e no Android, com o celular configurado em inglês.",
+  "numero": {
+    "valor": "30 dias",
+    "legenda": "é o limite: o chat lê só o último mês de sono, VFC (variabilidade da frequência cardíaca) e FC de repouso, via Apple Health ou Health Connect.",
+    "comparacao": []
+  },
+  "contexto": "Dá para perguntar se o pace caiu por perda de forma ou por percurso com mais subida, ou pedir um treino que caiba em 75 minutos, segundo o Strava.",
+  "por_que_importa": "O dado de sono pode vir de outro aparelho: Garmin no treino e anel no sono, por exemplo. O chat não diagnostica lesão nem diz se dá para treinar com dor.",
+  "o_que_observar": "Segundo a Wareable, ele vai substituir o Athlete Intelligence, o resumo por IA que o app já faz, em janeiro. No Reddit, a reação foi negativa, segundo o the5krunner."
+}

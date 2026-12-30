@@ -1,0 +1,30 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "split",
+  "fonte": "Paçoca com Cebola, Jornal União",
+  "fontes": [
+    "Paçoca com Cebola (03/12/2026)",
+    "Jornal União (03/09/2026)"
+  ],
+  "capa": {
+    "prefixo": "Beatriz Ribeiro · 25 anos · Londrina (PR)",
+    "numero": "3",
+    "unidade": "vagas internacionais para 2027",
+    "manchete": "Estreou em fevereiro e fechou 2026 com 3 vagas internacionais",
+    "dados": [
+      {"rotulo": "Brasileiro Standard", "valor": "2:19:59"},
+      {"rotulo": "Challenge Floripa", "valor": "4:40:36"},
+      {"rotulo": "1ª prova", "valor": "fev/2026"}
+    ]
+  },
+  "fato": "A londrinense Beatriz Ribeiro, de 25 anos, começou a treinar as três modalidades juntas em janeiro de 2026. A primeira prova veio em fevereiro, com um mês de preparo.",
+  "numero": {
+    "valor": "4:20",
+    "legenda": "de vantagem sobre a 2ª colocada da categoria 25-29 no Brasileiro Standard, em Brasília, em 30/8: 2:19:59 contra 2:24:19.",
+    "comparacao": []
+  },
+  "contexto": "Antes, foram sete anos de natação em piscina. Em agosto, ela também venceu o Brasileiro de Duathlon, que deu vaga para o Mundial de julho de 2027, em Edmonton (Canadá).",
+  "por_que_importa": "Na estreia em meia distância, no Challenge Florianópolis (29/11), venceu a categoria em 4:40:36, mesmo queimada por uma água-viva na natação. A 2ª chegou 4:51 depois.",
+  "o_que_observar": "Em 2027: The Championship, do circuito Challenge, em 23/5, em Šamorín (Eslováquia); o Mundial de Duathlon, em julho; e o Mundial de Triathlon, em Hamburgo, de 8 a 12/9."
+}

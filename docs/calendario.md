@@ -30,7 +30,8 @@ O agente diário consulta este arquivo para planejar a semana e mantém a tabela
 | 11 e 12/09/2027 | Mundial do T50 (prova única) | Hamburgo (Alemanha) | [World Triathlon, 23/12/2026](https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals) |
 | 26/11 a 04/12/2027 | Triathlon World Tour Finals: final do T50 (26 e 27/11) e Mundial do T100 (3 e 4/12) | Doha (Catar) | [World Triathlon, 23/12/2026](https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals) |
 | 2027 (62 provas) | Calendário 2027 do Triathlon World Tour (T100 e T50) | vários | [World Triathlon, 23/12/2026](https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals), [Triathlon Magazine Canada](https://triathlonmagazine.ca/feature/2027-triathlon-world-tour-calendar-unveiled/) |
-| a confirmar | IRONMAN 70.3 Sergipe e IRONMAN 70.3 Fortaleza em 2027 | Aracaju (SE), Fortaleza (CE) | [Unlimited Sports, página inicial, consultada em 05/12/2026](https://unlimitedsports.com.br/) |
+| 21/11/2027 | IRONMAN 70.3 Sergipe | Aracaju (SE), Atalaia | [Unlimited Sports, página inicial, consultada em 29/12/2026](https://unlimitedsports.com.br/), [Atleta Pro, 29/12/2026](https://www.atletapro.com.br/quanto-custa-ironman-brasil/) |
+| a confirmar | IRONMAN 70.3 Fortaleza em 2027 (não aparece na lista de 2027 da Unlimited Sports em 29/12/2026) | Fortaleza (CE) | [Unlimited Sports, página inicial, consultada em 29/12/2026](https://unlimitedsports.com.br/) |
 
 ## Inscrições
 

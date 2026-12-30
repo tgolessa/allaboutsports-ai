@@ -1,0 +1,39 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "lava",
+  "data": "30/12",
+  "itens": [
+    {
+      "titulo_curto": "T50: título mundial em prova única",
+      "titulo": "A partir de 2027, o título mundial do T50 sai de uma só prova",
+      "resumo": "O campeão do T50, novo nome do WTCS, será quem vencer em Hamburgo, em 11 e 12/9. Doha fecha a temporada em 26 e 27/11. Prêmios passam de US$ 5 milhões.",
+      "numero": "1 prova",
+      "editoria": "Provas",
+      "fonte": "TRI247 (30/12/2026)"
+    },
+    {
+      "titulo_curto": "70.3 Sergipe 2027 abre em 20/01",
+      "titulo": "Inscrições do 70.3 Sergipe 2027 abrem em 20 de janeiro",
+      "resumo": "A prova de Aracaju, em 21/11, abre ao público em 20/01, às 15h, com 1º lote a R$ 3.200. A pré-venda para clientes Nubank Ultravioleta começa em 19/01, às 14h.",
+      "numero": "R$ 3.200",
+      "editoria": "Inscrições",
+      "fonte": "Unlimited Sports (site, 30/12/2026); Atleta Pro (29/12/2026)"
+    },
+    {
+      "titulo_curto": "Beatriz Ribeiro e as 3 vagas",
+      "titulo": "Beatriz Ribeiro estreou em fevereiro e fechou 2026 com 3 vagas",
+      "resumo": "A londrinense de 25 anos venceu a 25-29 no Brasileiro Standard, em 2:19:59, e no Challenge Florianópolis, em 4:40:36. Em 2027, tem vagas para dois mundiais e o The Championship.",
+      "numero": "3 vagas",
+      "editoria": "Bastidores",
+      "fonte": "Paçoca com Cebola (03/12/2026); Jornal União (03/09/2026)"
+    },
+    {
+      "titulo_curto": "Strava testa chat de IA com sono",
+      "titulo": "Strava testa chat de IA que cruza seus treinos com o sono",
+      "resumo": "Desde 16/12, um grupo pequeno de assinantes com o celular em inglês testa o chat, que lê 30 dias de sono, VFC e FC de repouso. Segundo a Wareable, amplia em janeiro.",
+      "numero": "30 dias",
+      "editoria": "Treino",
+      "fonte": "Wareable (17/12/2026); the5krunner (17/12/2026)"
+    }
+  ]
+}

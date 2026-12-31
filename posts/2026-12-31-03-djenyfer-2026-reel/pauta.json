@@ -1,0 +1,40 @@
+{
+  "tipo": "noticia",
+  "editoria": "Resultados",
+  "estilo": "peito",
+  "fonte": "NSC Total, SCTODODIA, Olimpíada Todo Dia",
+  "fontes": [
+    "NSC Total (10/08/2026)",
+    "SCTODODIA (28/04/2026)",
+    "Olimpíada Todo Dia (16/09/2026)"
+  ],
+  "capa": {
+    "prefixo": "Djenyfer Arnold · São Bento do Sul (SC)",
+    "numero": "3:55:41",
+    "unidade": "no 70.3 Brasília, recorde brasileiro",
+    "manchete": "Djenyfer Arnold fecha 2026 com recorde brasileiro no 70.3",
+    "dados": [
+      {
+        "rotulo": "70.3 Brasília",
+        "valor": "3:55:41"
+      },
+      {
+        "rotulo": "70.3 Rio",
+        "valor": "4:14:15"
+      },
+      {
+        "rotulo": "Sul-Americanos",
+        "valor": "1:00:20"
+      }
+    ]
+  },
+  "fato": "Em 26/4, no 70.3 Brasília, a catarinense venceu a elite em 3:55:41, recorde brasileiro na distância. Segundo a organização, foi a 4ª melhor marca feminina do mundo.",
+  "numero": {
+    "valor": "5:52",
+    "legenda": "foi quanto ela tirou do próprio tempo em Brasília: em 2025, tinha vencido lá em 4:01:33.",
+    "comparacao": []
+  },
+  "contexto": "Em 9/8, venceu o 70.3 Rio de Janeiro em 4:14:15, 10:29 à frente de Pâmella Oliveira, e garantiu vaga no Mundial de 70.3 de 2027, em Chattanooga (EUA).",
+  "por_que_importa": "Ela não largou o olímpico: em 16/9, foi prata nos Jogos Sul-Americanos de Santa Fé (Argentina), em 1:00:20, 30 segundos atrás da campeã, da Colômbia.",
+  "o_que_observar": "Datas de 2027: o 70.3 Brasília é em 18/4, e o Mundial de 70.3, em Chattanooga, em 28 e 29/8, com a vaga dela já garantida."
+}

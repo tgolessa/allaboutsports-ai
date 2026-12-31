@@ -1,0 +1,39 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Slowtwitch",
+  "fontes": [
+    "Slowtwitch (30/12/2026)",
+    "World Triathlon (23/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Retrospectiva 2026 · segundo a Slowtwitch",
+    "numero": "6",
+    "unidade": "polêmicas que dividiram o triathlon",
+    "manchete": "As seis brigas que marcaram o triathlon em 2026",
+    "dados": [
+      {
+        "rotulo": "Enquete Hyrox",
+        "valor": "82% contra"
+      },
+      {
+        "rotulo": "Nice sem prova",
+        "valor": "4.500"
+      },
+      {
+        "rotulo": "Título T100",
+        "valor": "1 prova"
+      }
+    ]
+  },
+  "fato": "A lista da Slowtwitch: o sprint de Hauser sobre Vilaça, a parceria com o Hyrox, o dinheiro do T100, o calor, a suspensão de Joe Skipper e a volta da Rússia.",
+  "numero": {
+    "valor": "82%",
+    "legenda": "dos votos na enquete de Alex Yee no Instagram foram contra a parceria da World Triathlon com o Hyrox, anunciada em 28/10.",
+    "comparacao": []
+  },
+  "contexto": "Na final do WTCS, em Pontevedra, o australiano Matt Hauser venceu Vasco Vilaça no sprint. O português, já campeão mundial, chamou a disputa de antidesportiva. O resultado foi mantido.",
+  "por_que_importa": "O calor pegou o amador: no fim de junho, as autoridades cancelaram o IRONMAN e o 70.3 de Nice, com cerca de 4.500 atletas, e Frankfurt encurtou a bike para 125 km.",
+  "o_que_observar": "Em 2027, o título do T100 sai de uma prova única no Catar, com US$ 1,5 milhão em jogo. O do T50 também será decidido em um dia, em Hamburgo."
+}

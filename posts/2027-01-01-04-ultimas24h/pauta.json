@@ -1,0 +1,47 @@
+{
+  "tipo": "ultimas24h",
+  "estilo": "raia",
+  "data": "01/01",
+  "itens": [
+    {
+      "titulo_curto": "Brasileiro de Sprint abre em 27/02",
+      "titulo": "Brasileiro de Sprint 2027 abre em 27/02, em Cumbuco (CE)",
+      "resumo": "A 1ª etapa tem inscrições até 28/01, limite de 350 atletas e R$ 400 para filiados. Segundo o Olimpíada Todo Dia, o circuito termina em 21/11, em São Bernardo do Campo.",
+      "numero": "27/02",
+      "editoria": "Provas",
+      "fonte": "Olimpíada Todo Dia (01/01/2027); Sympla (inscrições)"
+    },
+    {
+      "titulo_curto": "Novo código antidoping vale hoje",
+      "titulo": "Novo Código Mundial Antidoping está em vigor desde hoje",
+      "resumo": "Quem admitir a infração em até 20 dias tem 25% de redução em punições abaixo de 4 anos: 2 anos viram 18 meses. A ITA julga casos da World Triathlon e do IRONMAN.",
+      "numero": "-25%",
+      "editoria": "Bastidores",
+      "fonte": "Slowtwitch (15/12/2026)"
+    },
+    {
+      "titulo_curto": "Vilaça mira o bi e LA28",
+      "titulo": "Campeão mundial, Vasco Vilaça quer o bi em 2027 e o ouro em LA28",
+      "resumo": "O português, campeão mundial em 2026, defende o título em Hamburgo, em 11 e 12/09, prova única que decide o Mundial. O grande objetivo são os Jogos de Los Angeles.",
+      "numero": "11/09",
+      "editoria": "Bastidores",
+      "fonte": "RTP (31/12/2026); Lusa (28/12/2026); World Triathlon"
+    },
+    {
+      "titulo_curto": "Paratriathlon: corrida a LA28",
+      "titulo": "Classificação do paratriathlon para LA28 começa em 15/06",
+      "resumo": "O calendário 2027 tem 18 provas internacionais em 13 países e Mundial em Hamburgo, de 10 a 12/09. Segundo o Olimpíada Todo Dia, o Brasileiro de Paratriatlo é em 31/07, em Pirassununga (SP).",
+      "numero": "18 provas",
+      "editoria": "Provas",
+      "fonte": "Olimpíada Todo Dia (01/01/2027); World Triathlon (21/12/2026)"
+    },
+    {
+      "titulo_curto": "16 pros pararam em 2026",
+      "titulo": "Kona, ouro olímpico e um Brownlee: as despedidas de 2026",
+      "resumo": "A Slowtwitch listou 16 aposentadorias. Vincent Luis venceu Kona em 7:47:27 e parou. Flora Duffy se despediu em julho. Patrick Lange faz a última prova em Roth, em 2027.",
+      "numero": "16",
+      "editoria": "Bastidores",
+      "fonte": "Slowtwitch (31/12/2026)"
+    }
+  ]
+}

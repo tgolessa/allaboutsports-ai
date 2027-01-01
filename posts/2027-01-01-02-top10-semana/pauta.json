@@ -1,0 +1,18 @@
+{
+  "tipo": "semanal",
+  "estilo": "split",
+  "semana": 53,
+  "periodo": "28 DEZ 2026 – 1º JAN 2027",
+  "noticias": [
+    {"titulo_curto": "70.3 Sergipe: inscrições em 20/1", "titulo": "70.3 Sergipe ganha data e abre inscrições em 20 de janeiro", "resumo": "A prova de Aracaju é em 21/11/2027. Ao público, as inscrições abrem em 20/1, às 15h, com 1º lote a R$ 3.200. A pré-venda Nubank Ultravioleta começa em 19/1, às 14h.", "numero": "R$ 3.200", "editoria": "Inscrições", "fonte": "Unlimited Sports"},
+    {"titulo_curto": "Djenyfer: recorde no 70.3", "titulo": "Djenyfer Arnold fecha 2026 com o recorde brasileiro no 70.3", "resumo": "Venceu o 70.3 Brasília em 3:55:41 e o 70.3 Rio em 4:14:15, com vaga para o Mundial de 70.3 de 2027, em Chattanooga (EUA).", "numero": "3:55:41", "editoria": "Resultados", "fonte": "NSC Total, SCTODODIA"},
+    {"titulo_curto": "Estreou em fevereiro, 3 vagas", "titulo": "Beatriz Ribeiro estreou em fevereiro e fechou 2026 com 3 vagas", "resumo": "A londrinense de 25 anos venceu a 25-29 no Brasileiro Standard, em 2:19:59, e no Challenge Florianópolis, em 4:40:36. Tem vaga para dois mundiais e o The Championship.", "numero": "3", "editoria": "Bastidores", "fonte": "Paçoca com Cebola, Jornal União"},
+    {"titulo_curto": "Lista antidoping 2027 já vale", "titulo": "Lista de substâncias proibidas de 2027 vale desde hoje", "resumo": "A WADA muda o texto sobre canabinoides e glicocorticoides. Semaglutida e tirzepatida seguem como em 2026. Quem compete e usa remédio contínuo deve conferir.", "numero": "1º/1", "editoria": "Bastidores", "fonte": "World Triathlon"},
+    {"titulo_curto": "As 6 polêmicas de 2026", "titulo": "As seis brigas que marcaram o triathlon em 2026", "resumo": "Na lista da Slowtwitch: o sprint de Hauser sobre Vilaça, a parceria com o Hyrox, o dinheiro do T100, o calor, a suspensão de Joe Skipper e a volta da Rússia.", "numero": "6", "editoria": "Bastidores", "fonte": "Slowtwitch"},
+    {"titulo_curto": "Hirsch rodou 1.696 km em prova", "titulo": "Hirsch e Pohle, os pros que mais rodaram em 2026", "resumo": "Segundo a Triathlon Magazine Canada, o alemão Wilhelm Hirsch somou 1.696 km em 11 provas. Entre as mulheres, a alemã Caroline Pohle fez 1.355 km, também em 11.", "numero": "1.696 km", "editoria": "Bastidores", "fonte": "Triathlon Magazine Canada"},
+    {"titulo_curto": "LA 2028: como vale a vaga", "titulo": "LA 2028: como funciona a corrida pela vaga olímpica", "resumo": "A janela vai até 18/5/2028 e contam os 12 melhores resultados. São 21 vagas por gênero pelo ranking, e a vaga é do país, não do atleta.", "numero": "21", "editoria": "Provas", "fonte": "Triathlon Magazine Canada, Tri Sport"},
+    {"titulo_curto": "Lucy revê o 2º DNF em Kona", "titulo": "Lucy Charles-Barclay revê o segundo abandono seguido em Kona", "resumo": "Em vídeo, a britânica conta que parou de novo no Energy Lab. Para ela, o otimismo cegou: com o treino de 2026, um top 5 já seria boa meta.", "numero": "2 DNF", "editoria": "Bastidores", "fonte": "Triathlon Magazine Canada"},
+    {"titulo_curto": "Triatletas: 40% mais no rolo", "titulo": "Triatletas pedalaram 40% mais no rolo, diz a Rouvy", "resumo": "Segundo o balanço do app, triatletas passaram 40% mais tempo no rolo que os outros usuários. Entre quem repetiu o teste de FTP, 64% melhoraram.", "numero": "40%", "editoria": "Treino", "fonte": "Rouvy, via endurance.biz"},
+    {"titulo_curto": "Strava testa chat de IA", "titulo": "Strava testa chat de IA que cruza treino e sono", "resumo": "Desde 16/12, um grupo pequeno de assinantes com o celular em inglês testa o chat, que lê 30 dias de sono, VFC e FC de repouso.", "numero": "30 dias", "editoria": "Treino", "fonte": "Wareable, the5krunner"}
+  ]
+}

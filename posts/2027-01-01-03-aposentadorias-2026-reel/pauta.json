@@ -1,0 +1,31 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "lava",
+  "fonte": "Slowtwitch",
+  "fontes": [
+    "Slowtwitch (31/12/2026)",
+    "World Triathlon (15/07/2026)",
+    "Hawaii News Now (10/10/2026)"
+  ],
+  "capa": {
+    "prefixo": "Retrospectiva 2026 · segundo a Slowtwitch",
+    "numero": "16",
+    "unidade": "pros encerraram a carreira em 2026",
+    "manchete": "Campeões de Kona e Tóquio entre os que pararam em 2026",
+    "dados": [
+      {"rotulo": "Luis em Kona", "valor": "7:47:27"},
+      {"rotulo": "Duffy, ouro", "valor": "Tóquio"},
+      {"rotulo": "Lange para em", "valor": "Roth 2027"}
+    ]
+  },
+  "fato": "A Slowtwitch (31/12) listou 16 pros que encerraram a carreira em 2026. O francês Vincent Luis venceu Kona na estreia, em 7:47:27, e parou como tinha anunciado.",
+  "numero": {
+    "valor": "1º",
+    "legenda": "francês a vencer o Mundial de Ironman em Kona, segundo a Hawaii News Now. Luis, de 37 anos, também tem o bronze do revezamento misto em Tóquio.",
+    "comparacao": []
+  },
+  "contexto": "Flora Duffy anunciou o adeus em 15/7. Deu às Bermudas o primeiro ouro olímpico da história, em Tóquio, e tem quatro títulos mundiais. Em Paris 2024, foi 5ª.",
+  "por_que_importa": "Jonny Brownlee, ouro no revezamento misto em Tóquio, também parou. Uma lesão tirou dele a prova de despedida, no Supertri de Jersey.",
+  "o_que_observar": "Patrick Lange, tricampeão em Kona, já anunciou que a última prova como pro será em Roth, em 2027. A mais nova da lista, a australiana Milan Agnew, parou aos 27."
+}

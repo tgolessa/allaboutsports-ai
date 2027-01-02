@@ -1,5 +1,5 @@
 {
-  "status": "aprovado",
+  "status": "publicado",
   "publicar_em": "2027-01-01T20:00:00-03:00",
   "tipo": "ultimas24h",
   "estilo": "raia",
@@ -10,5 +10,9 @@
     "imagens/03.jpg",
     "imagens/04.jpg",
     "imagens/05.jpg"
-  ]
+  ],
+  "media_id": "18383787151244342",
+  "link": "https://www.instagram.com/p/DhrQ4bkiR9b/",
+  "publicado_em": "2027-01-02T02:05:43+0000",
+  "story_id": "18188541142434326"
 }

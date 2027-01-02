@@ -1,0 +1,29 @@
+{
+  "tipo": "noticia",
+  "editoria": "Bastidores",
+  "estilo": "peito",
+  "fonte": "Triathlon Today",
+  "fontes": [
+    "Triathlon Today (31/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Segundo a Triathlon Today · 31/12/2026",
+    "numero": "12:40",
+    "unidade": "de Ironman dentro do GTA 6",
+    "manchete": "Francês faz um Ironman inteiro dentro do GTA 6",
+    "dados": [
+      {"rotulo": "Natação", "valor": "1:19"},
+      {"rotulo": "Bike", "valor": "7:11"},
+      {"rotulo": "Maratona", "valor": "4:10"}
+    ]
+  },
+  "fato": "O triatleta francês Victor Cadet completou a distância de um Ironman no videogame GTA 6, com o personagem Jason: 3,8 km de natação, 180 km de bike e a maratona.",
+  "numero": {
+    "valor": "1:19",
+    "legenda": "para os 3,8 km de natação. Ele nadou 1,9 km em linha reta e voltou, segundo a Triathlon Today.",
+    "comparacao": []
+  },
+  "contexto": "Depois vieram 7:11 nos 180 km de bike e 4:10 na maratona. O vídeo está no perfil dele no Instagram, @victorcadet_.",
+  "por_que_importa": "Na brincadeira, ele reclamou da prova: quase nenhum público, ruas abertas ao trânsito. E pediu uma linha de chegada mais caprichada.",
+  "o_que_observar": "Os 12:40 caberiam no corte de 17 horas de um Ironman de verdade. A matéria não diz como ele controlou o personagem nem se o vídeo foi editado."
+}

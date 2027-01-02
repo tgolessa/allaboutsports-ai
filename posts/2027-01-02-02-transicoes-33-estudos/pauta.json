@@ -1,0 +1,29 @@
+{
+  "tipo": "noticia",
+  "editoria": "Treino",
+  "estilo": "split",
+  "fonte": "Journal of Functional Morphology and Kinesiology",
+  "fontes": [
+    "Journal of Functional Morphology and Kinesiology, Plakias e outros (19/12/2026)"
+  ],
+  "capa": {
+    "prefixo": "Revisão · Chipre, Croácia e Grécia · 19/12/2026",
+    "numero": "33",
+    "unidade": "estudos sobre as transições",
+    "manchete": "Perna pesada depois da bike: o que dizem 33 estudos",
+    "dados": [
+      {"rotulo": "Publicada", "valor": "19/12"},
+      {"rotulo": "Provas", "valor": "curtas"},
+      {"rotulo": "Amostras", "valor": "pequenas"}
+    ]
+  },
+  "fato": "Pesquisadores do Chipre, da Croácia e da Grécia revisaram 33 estudos sobre o que acontece com o corpo nas transições do triathlon de distância curta, como sprint e olímpico.",
+  "numero": {
+    "valor": "-12%",
+    "legenda": "no consumo de oxigênio no limiar ventilatório, de 58 para 51 mL/kg/min, depois de nadar e pedalar, em 6 triatletas treinados (estudo de De Vito e colegas).",
+    "comparacao": []
+  },
+  "contexto": "O efeito varia. Em 7 triatletas de elite, a economia de corrida mudou só 0,5% após bike leve e 0,2% após bike forte, comparada à corrida isolada. Diferença não significativa.",
+  "por_que_importa": "Em outro estudo, com 31 triatletas de elite, o custo energético da corrida depois da bike subiu 5,8% nas juniores e caiu 1,6% nas seniores.",
+  "o_que_observar": "Segundo os autores, ritmo, vácuo e controle da intensidade podem ajudar a etapa seguinte, mas o efeito muda de atleta para atleta. Amostras pequenas e quase só masculinas."
+}
